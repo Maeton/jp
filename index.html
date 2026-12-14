@@ -15,7 +15,7 @@
           }
         }
       }
-    }
+    };
   </script>
   <style>
     body {
@@ -72,7 +72,7 @@
         ES
       </button>
 
-      <button type="button" id="audio-toggle" onclick="toggleAudioMode()" class="text-zinc-400 hover:text-zinc-700 transition cursor-pointer ml-0.5 p-1" title="Toggle auto audio">
+      <button type="button" id="audio-toggle" onclick="toggleAudioMode()" class="text-zinc-400 hover:text-zinc-700 transition cursor-pointer ml-0.5 p-1" title="Toggle sound effects">
         <svg id="icon-sound-on" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14"/>
         </svg>
@@ -154,14 +154,14 @@
   </main>
 
   <!-- ======================================================================= -->
-  <!-- VISTA 1: KANA (208 SÍMBOLOS PUROS)                                      -->
+  <!-- VISTA 1: KANA (208 SÍMBOLOS PUROS + TABLA INFERIOR COMPLETA)             -->
   <!-- ======================================================================= -->
   <main id="view-kana" class="hidden w-full max-w-2xl my-auto flex flex-col items-center justify-center text-center px-2 pt-4 pb-8">
     <div class="mb-7 flex items-center justify-center relative">
-      <span id="kana-display" onclick="speakCurrentKana()" class="font-jp font-bold text-[124px] sm:text-[140px] leading-none text-[#111827] tracking-tight select-none cursor-pointer transition-colors duration-200 hover:opacity-85">
+      <span id="kana-display" class="font-jp font-bold text-[124px] sm:text-[140px] leading-none text-[#111827] tracking-tight select-none transition-colors duration-200">
         あ
       </span>
-      <button type="button" onclick="speakCurrentKana()" class="ml-3 p-2 text-zinc-300 hover:text-zinc-600 transition cursor-pointer rounded-full" title="Listen">
+      <button type="button" onclick="speakCurrentKana()" class="ml-3 p-2 text-zinc-300 hover:text-zinc-600 transition cursor-pointer rounded-full" title="Escuchar pronunciación">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/>
         </svg>
@@ -260,10 +260,10 @@
 
     <div class="mb-6 flex flex-col items-center justify-center w-full">
       <div class="inline-flex items-center justify-center gap-2">
-        <p id="phrase-display" onclick="speakCurrentPhrase()" class="font-jp font-bold text-3xl sm:text-5xl leading-snug text-[#111827] tracking-tight select-none cursor-pointer transition-colors duration-200 hover:opacity-85">
+        <p id="phrase-display" class="font-jp font-bold text-3xl sm:text-5xl leading-snug text-[#111827] tracking-tight select-none transition-colors duration-200">
           おはよう
         </p>
-        <button type="button" onclick="speakCurrentPhrase()" class="p-2 text-zinc-300 hover:text-zinc-600 transition cursor-pointer rounded-full shrink-0" title="Listen">
+        <button type="button" onclick="speakCurrentPhrase()" class="p-2 text-zinc-300 hover:text-zinc-600 transition cursor-pointer rounded-full shrink-0" title="Escuchar pronunciación">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/>
           </svg>
@@ -347,10 +347,10 @@
 
     <div class="mb-6 flex flex-col items-center justify-center w-full">
       <div class="inline-flex items-center justify-center gap-2">
-        <div id="grammar-sentence-display" onclick="speakCurrentGrammar()" class="font-jp font-bold text-2xl sm:text-4xl leading-relaxed text-[#111827] tracking-tight select-none cursor-pointer transition-opacity hover:opacity-80 flex flex-wrap items-center justify-center gap-1.5">
+        <div id="grammar-sentence-display" class="font-jp font-bold text-2xl sm:text-4xl leading-relaxed text-[#111827] tracking-tight select-none transition-opacity flex flex-wrap items-center justify-center gap-1.5">
           うち <span class="px-2.5 py-0.5 rounded-xl bg-zinc-200/80 text-zinc-500 text-xl sm:text-2xl">?</span> みずを のみます
         </div>
-        <button type="button" onclick="speakCurrentGrammar()" class="p-2 text-zinc-300 hover:text-zinc-600 transition cursor-pointer rounded-full shrink-0" title="Listen">
+        <button type="button" onclick="speakCurrentGrammar()" class="p-2 text-zinc-300 hover:text-zinc-600 transition cursor-pointer rounded-full shrink-0" title="Escuchar pronunciación">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/>
           </svg>
@@ -442,7 +442,7 @@
 
   <script>
     // =========================================================================
-    // 0. CONSTANTES GLOBALES, NORMALIZADOR FONÉTICO, CAMPANA DING! Y VOZ
+    // 0. CONSTANTES GLOBALES, NORMALIZADOR FONÉTICO, DING! Y VOZ MANUAL
     // =========================================================================
     const KANA_STORAGE_KEY = "kana_srs_v3";
     const PHRASES_V3_STORAGE_KEY = "kana_phrases_v3_200";
@@ -489,7 +489,7 @@
           particles: "<b>Partículas clave:</b> <b>は (wa)</b> tema · <b>が (ga)</b> sujeto · <b>を (o)</b> objeto directo · <b>に (ni)</b> destino/tiempo · <b>で (de)</b> lugar de acción · <b>と (to)</b> compañía.",
           sov: "<b>Orden SOV:</b> En japonés el <b>verbo siempre va al final</b>. Escribe los bloques en orden japonés para encajarlos.",
           tense: "<b>Tiempos corteses (-masu):</b> Presente <b>〜ます</b> · Negativo <b>〜ません</b> · Pasado <b>〜ました</b> · Querer <b>〜たいです</b>.",
-          dialogue: "<b>Diálogos naturales:</b> Escucha la pregunta en japonés y escribe la respuesta natural en letras occidentales.",
+          dialogue: "<b>Diálogos naturales:</b> Lee o escucha la pregunta en japonés y escribe la respuesta natural en letras occidentales.",
           stems: "<b>Raíces verbales (Godan / Ichidan):</b> みます→<b>んで</b> · きます→<b>いて</b> · およぎます→<b>いで</b> · まちます/かいます→<b>って</b> · はなします→<b>して</b>.",
           te_form: "<b>Forma -te:</b> Conecta acciones (<i>y luego...</i>), pide favores con <b>〜てください</b> o pide permiso con <b>〜てもいいですか</b>.",
           informal: "<b>Registro informal:</b> Habla con amigos o entiende anime pasando de <b>〜ます</b> a forma diccionario, pasado corto (<b>〜た / 〜だ</b>) o negativo (<b>〜ない</b>)."
@@ -537,7 +537,7 @@
           particles: "<b>Core Particles:</b> <b>は (wa)</b> topic · <b>が (ga)</b> subject · <b>を (o)</b> direct object · <b>に (ni)</b> target/time · <b>で (de)</b> action place · <b>と (to)</b> together with.",
           sov: "<b>SOV Word Order:</b> In Japanese the <b>verb always goes at the end</b>. Type the chunks in Japanese order.",
           tense: "<b>Polite Tenses (-masu):</b> Present <b>〜ます</b> · Negative <b>〜ません</b> · Past <b>〜ました</b> · Want <b>〜たいです</b>.",
-          dialogue: "<b>Natural Dialogues:</b> Listen to the Japanese question and type the natural reply in western letters.",
+          dialogue: "<b>Natural Dialogues:</b> Read or listen to the Japanese question and type the natural reply in western letters.",
           stems: "<b>Verb Stems (Godan / Ichidan):</b> mimasu→<b>nde</b> · kimasu→<b>ite</b> · oyogimasu→<b>ide</b> · machimasu/kaimasu→<b>tte</b> · hanashimasu→<b>shite</b>.",
           te_form: "<b>-te Form:</b> Chain actions (<i>and then...</i>), make polite requests with <b>〜てください</b>, or ask permission with <b>〜てもいいですか</b>.",
           informal: "<b>Casual Speech:</b> Talk with friends or follow anime by shifting <b>〜ます</b> to dictionary form, casual past (<b>〜ta / 〜da</b>), or negative (<b>〜nai</b>)."
@@ -636,6 +636,7 @@
     window.addEventListener("pointerdown", unlockAudioEngine, { passive: true });
     window.addEventListener("keydown", unlockAudioEngine, { passive: true });
 
+    // Campana limpia DING! al acertar
     function playDingSound() {
       if (!audioEnabled) return;
       try {
@@ -662,6 +663,7 @@
       } catch (e) {}
     }
 
+    // Doble pulso grave al fallar
     function playErrorTunTun() {
       try {
         if (navigator.vibrate) navigator.vibrate([45, 40, 75]);
@@ -714,226 +716,329 @@
     }
 
     let activeUtterance = null;
-    const ROMAJI_FOR_KANA = new Map();
+    function stopJapaneseSpeech() {
+      if ("speechSynthesis" in window) {
+        try {
+          window.speechSynthesis.cancel();
+        } catch (e) {}
+      }
+      activeUtterance = null;
+    }
 
-    function speakJapanese(text, rate = 0.96) {
-      if (!audioEnabled || !text || !("speechSynthesis" in window)) return;
+    // Voz japonesa: SOLO se dispara cuando el usuario toca manualmente un altavoz o ficha
+    function speakJapanese(text, rate = 0.96, isManualClick = false) {
+      if (!isManualClick || !text) return;
+      if (!("speechSynthesis" in window)) return;
       try {
-        window.speechSynthesis.cancel();
-        if (window.speechSynthesis.paused) window.speechSynthesis.resume();
-        const u = new SpeechSynthesisUtterance(text);
-        activeUtterance = u;
-        u.lang = "ja-JP";
-        if (!cachedJaVoice) {
-          const voices = window.speechSynthesis.getVoices();
-          cachedJaVoice = voices.find(v => v.lang === "ja-JP") || voices.find(v => v.lang && v.lang.startsWith("ja")) || null;
-        }
-        if (cachedJaVoice) u.voice = cachedJaVoice;
-        u.volume = 1;
-        u.rate = rate;
-        u.onend = () => { activeUtterance = null; };
-        u.onerror = () => { activeUtterance = null; };
-        window.speechSynthesis.speak(u);
+        stopJapaneseSpeech();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = "ja-JP";
+        utter.rate = rate;
+        if (cachedJaVoice) utter.voice = cachedJaVoice;
+        activeUtterance = utter;
+        utter.onend = () => { activeUtterance = null; };
+        utter.onerror = () => { activeUtterance = null; };
+        window.speechSynthesis.speak(utter);
       } catch (e) {}
     }
 
-    function toggleAudioMode() {
-      audioEnabled = !audioEnabled;
-      updateAudioToggleUI();
-      if (audioEnabled) {
-        unlockAudioEngine();
-        playDingSound();
-      }
+    function speakCurrentKana() {
+      if (currentKanaCard) speakJapanese(currentKanaCard.kana, 0.92, true);
     }
 
-    function updateAudioToggleUI() {
-      const iconOn = document.getElementById("icon-sound-on");
-      const iconOff = document.getElementById("icon-sound-off");
-      if (iconOn) iconOn.classList.toggle("hidden", !audioEnabled);
-      if (iconOff) iconOff.classList.toggle("hidden", audioEnabled);
+    function speakCurrentPhrase() {
+      if (currentPhraseCard) speakJapanese(currentPhraseCard.jp, 0.96, true);
     }
 
-    function toggleUiLanguage() {
-      uiLang = uiLang === "es" ? "en" : "es";
-      try { localStorage.setItem(LANG_STORAGE_KEY, uiLang); } catch (e) {}
-      applyStaticTranslations();
-      refreshActiveViewTexts();
+    function speakCurrentGrammar() {
+      if (!currentGrammarCard) return;
+      const text = currentGrammarCard.spoken || currentGrammarCard.fullJp;
+      speakJapanese(text, 0.95, true);
+    }
+
+    function showUnlockNotification(text) {
+      const pill = document.getElementById("unlock-pill");
+      if (!pill) return;
+      pill.textContent = text;
+      pill.classList.remove("opacity-0", "-translate-y-1");
+      pill.classList.add("opacity-100", "translate-y-0");
+      clearTimeout(unlockPillTimer);
+      unlockPillTimer = setTimeout(() => {
+        pill.classList.remove("opacity-100", "translate-y-0");
+        pill.classList.add("opacity-0", "-translate-y-1");
+      }, 2800);
     }
 
     function updateDots(box) {
-      const colors = ["bg-zinc-200", "bg-amber-400", "bg-emerald-500", "bg-emerald-600"];
+      const b = Math.max(0, Math.min(3, box));
       for (let i = 1; i <= 3; i++) {
         const dot = document.getElementById(`dot-${i}`);
         if (!dot) continue;
-        dot.className = `w-1.5 h-1.5 rounded-full transition-colors ${box >= i ? colors[Math.min(box, 3)] : "bg-zinc-200"}`;
+        if (i <= b) {
+          dot.className = b >= 2
+            ? "w-1.5 h-1.5 rounded-full bg-emerald-500 transition-colors"
+            : "w-1.5 h-1.5 rounded-full bg-amber-400 transition-colors";
+        } else {
+          dot.className = "w-1.5 h-1.5 rounded-full bg-zinc-200 transition-colors";
+        }
       }
-    }
-
-    function showUnlockPill(msg) {
-      const pill = document.getElementById("unlock-pill");
-      if (!pill) return;
-      pill.textContent = msg;
-      pill.classList.remove("opacity-0", "-translate-y-1");
-      pill.classList.add("opacity-100", "translate-y-0");
-      if (unlockPillTimer) clearTimeout(unlockPillTimer);
-      unlockPillTimer = setTimeout(() => {
-        pill.classList.add("opacity-0", "-translate-y-1");
-        pill.classList.remove("opacity-100", "translate-y-0");
-      }, 2800);
     }
 
     // =========================================================================
     // 1. DATOS Y MOTOR DE KANA (208 SÍMBOLOS)
     // =========================================================================
-    const KANA_BLOCKS = [
-      { script: "Hiragana", items: [
-        { kana: "あ", romaji: ["a"], hintEs: "Vocal 'a' cursiva con cruz arriba.", hintEn: "Vowel 'a' with a cross on top." },
-        { kana: "い", romaji: ["i"], hintEs: "Dos trazos verticales curvos.", hintEn: "Two curved vertical strokes." },
-        { kana: "う", romaji: ["u"], hintEs: "Trazo inclinado arriba y curva abajo.", hintEn: "Small dash on top and curve below." },
-        { kana: "え", romaji: ["e"], hintEs: "Parece una Z fluida con acento.", hintEn: "Looks like a flowing Z with a top stroke." },
-        { kana: "お", romaji: ["o"], hintEs: "Similar a あ pero con punto suelto a la derecha.", hintEn: "Like あ with a detached dot on the right." },
-        { kana: "か", romaji: ["ka"], hintEs: "Fila K + a.", hintEn: "K-row + a." },
-        { kana: "き", romaji: ["ki"], hintEs: "Dos barras cruzadas y curva inferior.", hintEn: "Two horizontal bars crossed with a curve." },
-        { kana: "く", romaji: ["ku"], hintEs: "Parece un signo '<'.", hintEn: "Looks like a '<' sign." },
-        { kana: "け", romaji: ["ke"], hintEs: "Tres trazos como una puerta.", hintEn: "Three strokes like a gate." },
-        { kana: "こ", romaji: ["ko"], hintEs: "Dos líneas horizontales cortas.", hintEn: "Two short horizontal lines." },
-        { kana: "さ", romaji: ["sa"], hintEs: "Como き pero con una sola barra.", hintEn: "Like き with a single horizontal bar." },
-        { kana: "し", romaji: ["shi", "si"], hintEs: "Forma de anzuelo.", hintEn: "Shaped like a fishhook." },
-        { kana: "す", romaji: ["su"], hintEs: "Bucle en el centro del trazo vertical.", hintEn: "Loop in the middle of the vertical line." },
-        { kana: "せ", romaji: ["se"], hintEs: "Sílaba se.", hintEn: "Syllable se." },
-        { kana: "そ", romaji: ["so"], hintEs: "Zigzag continuo.", hintEn: "Continuous zigzag." },
-        { kana: "た", romaji: ["ta"], hintEs: "Parece 'ta' estilizado.", hintEn: "Looks like stylized 'ta'." },
-        { kana: "ち", romaji: ["chi", "ti"], hintEs: "Parece el número 5.", hintEn: "Looks like the number 5." },
-        { kana: "つ", romaji: ["tsu", "tu"], hintEs: "Cresta de una ola.", hintEn: "Crest of a wave." },
-        { kana: "て", romaji: ["te"], hintEs: "Curva amplia hacia abajo.", hintEn: "Wide curve downward." },
-        { kana: "と", romaji: ["to"], hintEs: "Espina clavada.", hintEn: "A thorn." },
-        { kana: "な", romaji: ["na"], hintEs: "Cruz y nudo abajo.", hintEn: "Cross and knot below." },
-        { kana: "に", romaji: ["ni"], hintEs: "Trazo vertical + こ.", hintEn: "Vertical line + こ." },
-        { kana: "ぬ", romaji: ["nu"], hintEs: "Dos trazos entrelazados con bucle.", hintEn: "Two intertwined strokes with a loop." },
-        { kana: "ね", romaji: ["ne"], hintEs: "Vertical + zigzag + bucle.", hintEn: "Vertical + zigzag + loop." },
-        { kana: "の", romaji: ["no"], hintEs: "Espiral en un trazo.", hintEn: "Single-stroke spiral." },
-        { kana: "は", romaji: ["ha"], hintEs: "Vertical + barra y bucle.", hintEn: "Vertical + bar and loop." },
-        { kana: "ひ", romaji: ["hi"], hintEs: "Parece una sonrisa.", hintEn: "Looks like a smile." },
-        { kana: "ふ", romaji: ["fu", "hu"], hintEs: "Monte Fuji con dos puntos.", hintEn: "Mount Fuji with two side dots." },
-        { kana: "へ", romaji: ["he"], hintEs: "Montaña simple.", hintEn: "Simple mountain peak." },
-        { kana: "ほ", romaji: ["ho"], hintEs: "Como は con doble barra.", hintEn: "Like は with a double horizontal bar." },
-        { kana: "ま", romaji: ["ma"], hintEs: "Doble barra y bucle abajo.", hintEn: "Double bar and loop below." },
-        { kana: "み", romaji: ["mi"], hintEs: "Número 21 estilizado.", hintEn: "Stylized number 21." },
-        { kana: "む", romaji: ["mu"], hintEs: "Bucle + punto a la derecha.", hintEn: "Loop + dot on the right." },
-        { kana: "め", romaji: ["me"], hintEs: "Como ぬ sin el bucle final.", hintEn: "Like ぬ without the final loop." },
-        { kana: "も", romaji: ["mo"], hintEs: "Anzuelo con dos barras.", hintEn: "Hook crossed by two bars." },
-        { kana: "や", romaji: ["ya"], hintEs: "Fila Y + a.", hintEn: "Y-row + a." },
-        { kana: "ゆ", romaji: ["yu"], hintEs: "Pez estilizado.", hintEn: "Stylized fish." },
-        { kana: "よ", romaji: ["yo"], hintEs: "Barra corta + bucle.", hintEn: "Short bar + loop." },
-        { kana: "ら", romaji: ["ra"], hintEs: "Punto arriba y curva.", hintEn: "Top dash and curve." },
-        { kana: "り", romaji: ["ri"], hintEs: "Dos trazos verticales suaves.", hintEn: "Two soft vertical strokes." },
-        { kana: "る", romaji: ["ru"], hintEs: "Termina en bucle cerrado.", hintEn: "Ends with a closed loop." },
-        { kana: "れ", romaji: ["re"], hintEs: "Vertical + zigzag abierto.", hintEn: "Vertical + open zigzag." },
-        { kana: "ろ", romaji: ["ro"], hintEs: "Como る sin bucle.", hintEn: "Like る without the loop." },
-        { kana: "わ", romaji: ["wa"], hintEs: "Vertical + curva amplia.", hintEn: "Vertical + wide curve." },
-        { kana: "を", romaji: ["wo", "o"], hintEs: "Partícula de objeto (suena 'o').", hintEn: "Object particle (pronounced 'o')." },
-        { kana: "ん", romaji: ["n"], hintEs: "Consonante nasal final.", hintEn: "Final nasal consonant." }
-      ]},
-      { script: "Katakana", items: [
-        { kana: "ア", romaji: ["a"], hintEs: "Katakana a.", hintEn: "Katakana a." },
-        { kana: "イ", romaji: ["i"], hintEs: "Katakana i.", hintEn: "Katakana i." },
-        { kana: "ウ", romaji: ["u"], hintEs: "Katakana u.", hintEn: "Katakana u." },
-        { kana: "エ", romaji: ["e"], hintEs: "Parece una 'I' mayúscula.", hintEn: "Looks like a capital 'I'." },
-        { kana: "オ", romaji: ["o"], hintEs: "Katakana o.", hintEn: "Katakana o." },
-        { kana: "カ", romaji: ["ka"], hintEs: "Versión angular de か.", hintEn: "Angular version of か." },
-        { kana: "キ", romaji: ["ki"], hintEs: "Dos barras y diagonal.", hintEn: "Two bars and diagonal." },
-        { kana: "ク", romaji: ["ku"], hintEs: "Katakana ku.", hintEn: "Katakana ku." },
-        { kana: "ケ", romaji: ["ke"], hintEs: "Katakana ke.", hintEn: "Katakana ke." },
-        { kana: "コ", romaji: ["ko"], hintEs: "Esquina cuadrada.", hintEn: "Square corner." },
-        { kana: "サ", romaji: ["sa"], hintEs: "Katakana sa.", hintEn: "Katakana sa." },
-        { kana: "シ", romaji: ["shi", "si"], hintEs: "Dos puntos apilados + subida.", hintEn: "Two stacked dots + upward stroke." },
-        { kana: "ス", romaji: ["su"], hintEs: "Katakana su.", hintEn: "Katakana su." },
-        { kana: "セ", romaji: ["se"], hintEs: "Versión angular de せ.", hintEn: "Angular version of せ." },
-        { kana: "ソ", romaji: ["so"], hintEs: "Un punto + bajada.", hintEn: "One dot + downward stroke." },
-        { kana: "タ", romaji: ["ta"], hintEs: "Katakana ta.", hintEn: "Katakana ta." },
-        { kana: "チ", romaji: ["chi", "ti"], hintEs: "Katakana chi.", hintEn: "Katakana chi." },
-        { kana: "ツ", romaji: ["tsu", "tu"], hintEs: "Dos puntos al lado + bajada.", hintEn: "Two side-by-side dots + downward stroke." },
-        { kana: "テ", romaji: ["te"], hintEs: "Katakana te.", hintEn: "Katakana te." },
-        { kana: "ト", romaji: ["to"], hintEs: "Poste con rama.", hintEn: "Post with branch." },
-        { kana: "ナ", romaji: ["na"], hintEs: "Cruz curva.", hintEn: "Curved cross." },
-        { kana: "ニ", romaji: ["ni"], hintEs: "Dos líneas horizontales.", hintEn: "Two horizontal lines." },
-        { kana: "ヌ", romaji: ["nu"], hintEs: "Katakana nu.", hintEn: "Katakana nu." },
-        { kana: "ネ", romaji: ["ne"], hintEs: "Katakana ne.", hintEn: "Katakana ne." },
-        { kana: "ノ", romaji: ["no"], hintEs: "Una diagonal.", hintEn: "Single diagonal stroke." },
-        { kana: "ハ", romaji: ["ha"], hintEs: "Dos trazos abiertos.", hintEn: "Two open strokes." },
-        { kana: "ヒ", romaji: ["hi"], hintEs: "Katakana hi.", hintEn: "Katakana hi." },
-        { kana: "フ", romaji: ["fu", "hu"], hintEs: "Ángulo superior derecho.", hintEn: "Top-right corner." },
-        { kana: "ヘ", romaji: ["he"], hintEs: "Igual que en hiragana.", hintEn: "Same as hiragana." },
-        { kana: "ホ", romaji: ["ho"], hintEs: "Cruz con dos pies.", hintEn: "Cross with two feet." },
-        { kana: "マ", romaji: ["ma"], hintEs: "Katakana ma.", hintEn: "Katakana ma." },
-        { kana: "ミ", romaji: ["mi"], hintEs: "Tres líneas diagonales.", hintEn: "Three diagonal lines." },
-        { kana: "ム", romaji: ["mu"], hintEs: "Triángulo abierto.", hintEn: "Open triangle." },
-        { kana: "メ", romaji: ["me"], hintEs: "Equis estilizada.", hintEn: "Stylized X." },
-        { kana: "モ", romaji: ["mo"], hintEs: "Versión recta de も.", hintEn: "Straight version of も." },
-        { kana: "ヤ", romaji: ["ya"], hintEs: "Versión angular de や.", hintEn: "Angular version of や." },
-        { kana: "ユ", romaji: ["yu"], hintEs: "Katakana yu.", hintEn: "Katakana yu." },
-        { kana: "ヨ", romaji: ["yo"], hintEs: "E invertida.", hintEn: "Reversed E." },
-        { kana: "ラ", romaji: ["ra"], hintEs: "Katakana ra.", hintEn: "Katakana ra." },
-        { kana: "リ", romaji: ["ri"], hintEs: "Dos líneas verticales.", hintEn: "Two vertical lines." },
-        { kana: "ル", romaji: ["ru"], hintEs: "Katakana ru.", hintEn: "Katakana ru." },
-        { kana: "レ", romaji: ["re"], hintEs: "Gancho derecho.", hintEn: "Right hook." },
-        { kana: "ロ", romaji: ["ro"], hintEs: "Cuadrado.", hintEn: "Square." },
-        { kana: "ワ", romaji: ["wa"], hintEs: "Katakana wa.", hintEn: "Katakana wa." },
-        { kana: "ヲ", romaji: ["wo", "o"], hintEs: "Katakana wo.", hintEn: "Katakana wo." },
-        { kana: "ン", romaji: ["n"], hintEs: "Un punto + subida.", hintEn: "One dot + upward stroke." }
-      ]},
-      { script: "Dakuten", items: [
-        { kana: "が", romaji: ["ga"] }, { kana: "ぎ", romaji: ["gi"] }, { kana: "ぐ", romaji: ["gu"] }, { kana: "げ", romaji: ["ge"] }, { kana: "ご", romaji: ["go"] },
-        { kana: "ざ", romaji: ["za"] }, { kana: "じ", romaji: ["ji", "zi"] }, { kana: "ず", romaji: ["zu"] }, { kana: "ぜ", romaji: ["ze"] }, { kana: "ぞ", romaji: ["zo"] },
-        { kana: "だ", romaji: ["da"] }, { kana: "ぢ", romaji: ["ji", "di"] }, { kana: "づ", romaji: ["zu", "du"] }, { kana: "で", romaji: ["de"] }, { kana: "ど", romaji: ["do"] },
-        { kana: "ば", romaji: ["ba"] }, { kana: "び", romaji: ["bi"] }, { kana: "ぶ", romaji: ["bu"] }, { kana: "べ", romaji: ["be"] }, { kana: "ぼ", romaji: ["bo"] },
-        { kana: "ぱ", romaji: ["pa"] }, { kana: "ぴ", romaji: ["pi"] }, { kana: "ぷ", romaji: ["pu"] }, { kana: "ぺ", romaji: ["pe"] }, { kana: "ぽ", romaji: ["po"] },
-        { kana: "ガ", romaji: ["ga"] }, { kana: "ギ", romaji: ["gi"] }, { kana: "グ", romaji: ["gu"] }, { kana: "ゲ", romaji: ["ge"] }, { kana: "ゴ", romaji: ["go"] },
-        { kana: "ザ", romaji: ["za"] }, { kana: "ジ", romaji: ["ji", "zi"] }, { kana: "ズ", romaji: ["zu"] }, { kana: "ゼ", romaji: ["ze"] }, { kana: "ゾ", romaji: ["zo"] },
-        { kana: "ダ", romaji: ["da"] }, { kana: "ヂ", romaji: ["ji", "di"] }, { kana: "ヅ", romaji: ["zu", "du"] }, { kana: "デ", romaji: ["de"] }, { kana: "ド", romaji: ["do"] },
-        { kana: "バ", romaji: ["ba"] }, { kana: "ビ", romaji: ["bi"] }, { kana: "ブ", romaji: ["bu"] }, { kana: "ベ", romaji: ["be"] }, { kana: "ボ", romaji: ["bo"] },
-        { kana: "パ", romaji: ["pa"] }, { kana: "ピ", romaji: ["pi"] }, { kana: "プ", romaji: ["pu"] }, { kana: "ペ", romaji: ["pe"] }, { kana: "ポ", romaji: ["po"] }
-      ]},
-      { script: "Yōon", items: [
-        { kana: "きゃ", romaji: ["kya"] }, { kana: "きゅ", romaji: ["kyu"] }, { kana: "きょ", romaji: ["kyo"] },
-        { kana: "しゃ", romaji: ["sha", "sya"] }, { kana: "しゅ", romaji: ["shu", "syu"] }, { kana: "しょ", romaji: ["sho", "syo"] },
-        { kana: "ちゃ", romaji: ["cha", "tya"] }, { kana: "ちゅ", romaji: ["chu", "tyu"] }, { kana: "ちょ", romaji: ["cho", "tyo"] },
-        { kana: "にゃ", romaji: ["nya"] }, { kana: "にゅ", romaji: ["nyu"] }, { kana: "にょ", romaji: ["nyo"] },
-        { kana: "ひゃ", romaji: ["hya"] }, { kana: "ひゅ", romaji: ["hyu"] }, { kana: "ひょ", romaji: ["hyo"] },
-        { kana: "みゃ", romaji: ["mya"] }, { kana: "みゅ", romaji: ["myu"] }, { kana: "みょ", romaji: ["myo"] },
-        { kana: "りゃ", romaji: ["rya"] }, { kana: "りゅ", romaji: ["ryu"] }, { kana: "りょ", romaji: ["ryo"] },
-        { kana: "ぎゃ", romaji: ["gya"] }, { kana: "ぎゅ", romaji: ["gyu"] }, { kana: "ぎょ", romaji: ["gyo"] },
-        { kana: "じゃ", romaji: ["ja", "zya"] }, { kana: "じゅ", romaji: ["ju", "zyu"] }, { kana: "じょ", romaji: ["jo", "zyo"] },
-        { kana: "びゃ", romaji: ["bya"] }, { kana: "びゅ", romaji: ["byu"] }, { kana: "びょ", romaji: ["byo"] },
-        { kana: "ぴゃ", romaji: ["pya"] }, { kana: "ぴゅ", romaji: ["pyu"] }, { kana: "ぴょ", romaji: ["pyo"] },
-        { kana: "キャ", romaji: ["kya"] }, { kana: "キュ", romaji: ["kyu"] }, { kana: "キョ", romaji: ["kyo"] },
-        { kana: "シャ", romaji: ["sha", "sya"] }, { kana: "シュ", romaji: ["shu", "syu"] }, { kana: "ショ", romaji: ["sho", "syo"] },
-        { kana: "チャ", romaji: ["cha", "tya"] }, { kana: "チュ", romaji: ["chu", "tyu"] }, { kana: "チョ", romaji: ["cho", "tyo"] },
-        { kana: "ニャ", romaji: ["nya"] }, { kana: "ニュ", romaji: ["nyu"] }, { kana: "ニョ", romaji: ["nyo"] },
-        { kana: "ヒャ", romaji: ["hya"] }, { kana: "ヒュ", romaji: ["hyu"] }, { kana: "ヒョ", romaji: ["hyo"] },
-        { kana: "ミャ", romaji: ["mya"] }, { kana: "ミュ", romaji: ["myu"] }, { kana: "ミョ", romaji: ["myo"] },
-        { kana: "リャ", romaji: ["rya"] }, { kana: "リュ", romaji: ["ryu"] }, { kana: "リョ", romaji: ["ryo"] },
-        { kana: "ギャ", romaji: ["gya"] }, { kana: "ギュ", romaji: ["gyu"] }, { kana: "ギョ", romaji: ["gyo"] },
-        { kana: "ジャ", romaji: ["ja", "zya"] }, { kana: "ジュ", romaji: ["ju", "zyu"] }, { kana: "ジョ", romaji: ["jo", "zyo"] },
-        { kana: "ビャ", romaji: ["bya"] }, { kana: "ビュ", romaji: ["byu"] }, { kana: "ビョ", romaji: ["byo"] },
-        { kana: "ピャ", romaji: ["pya"] }, { kana: "ピュ", romaji: ["pyu"] }, { kana: "ピョ", romaji: ["pyo"] }
-      ]}
-    ];
+    const KANA_DATA = [
+      // Hiragana Básico (46)
+      { kana: "あ", romaji: ["a"], group: "hiragana", hint: "Vocal 'a' (como en casa)" },
+      { kana: "い", romaji: ["i"], group: "hiragana", hint: "Vocal 'i' (como en isla)" },
+      { kana: "う", romaji: ["u"], group: "hiragana", hint: "Vocal 'u' suave" },
+      { kana: "え", romaji: ["e"], group: "hiragana", hint: "Vocal 'e' (como en eco)" },
+      { kana: "お", romaji: ["o"], group: "hiragana", hint: "Vocal 'o' (como en oso)" },
 
-    const ALL_KANA_LIST = [];
-    KANA_BLOCKS.forEach(b => b.items.forEach(it => {
-      it._normRomaji = buildPreNormalized(it.romaji);
-      ROMAJI_FOR_KANA.set(it.kana, it.romaji[0]);
-      ALL_KANA_LIST.push({ ...it, script: b.script });
-    }));
-    const TOTAL_KANA_COUNT = ALL_KANA_LIST.length; // 208
+      { kana: "か", romaji: ["ka"], group: "hiragana", hint: "Fila K + a" },
+      { kana: "き", romaji: ["ki"], group: "hiragana", hint: "Fila K + i" },
+      { kana: "く", romaji: ["ku"], group: "hiragana", hint: "Fila K + u" },
+      { kana: "け", romaji: ["ke"], group: "hiragana", hint: "Fila K + e" },
+      { kana: "こ", romaji: ["ko"], group: "hiragana", hint: "Fila K + o" },
+
+      { kana: "さ", romaji: ["sa"], group: "hiragana", hint: "Fila S + a" },
+      { kana: "し", romaji: ["shi", "si"], group: "hiragana", hint: "Sonido 'shi' (como en show)" },
+      { kana: "す", romaji: ["su"], group: "hiragana", hint: "Fila S + u" },
+      { kana: "せ", romaji: ["se"], group: "hiragana", hint: "Fila S + e" },
+      { kana: "そ", romaji: ["so"], group: "hiragana", hint: "Fila S + o" },
+
+      { kana: "た", romaji: ["ta"], group: "hiragana", hint: "Fila T + a" },
+      { kana: "ち", romaji: ["chi", "ti"], group: "hiragana", hint: "Sonido 'chi' (como en chico)" },
+      { kana: "つ", romaji: ["tsu", "tu"], group: "hiragana", hint: "Sonido 'tsu'" },
+      { kana: "て", romaji: ["te"], group: "hiragana", hint: "Fila T + e" },
+      { kana: "と", romaji: ["to"], group: "hiragana", hint: "Fila T + o" },
+
+      { kana: "な", romaji: ["na"], group: "hiragana", hint: "Fila N + a" },
+      { kana: "に", romaji: ["ni"], group: "hiragana", hint: "Fila N + i" },
+      { kana: "ぬ", romaji: ["nu"], group: "hiragana", hint: "Fila N + u" },
+      { kana: "ね", romaji: ["ne"], group: "hiragana", hint: "Fila N + e" },
+      { kana: "の", romaji: ["no"], group: "hiragana", hint: "Fila N + o" },
+
+      { kana: "は", romaji: ["ha"], group: "hiragana", hint: "Fila H + a (h aspirada)" },
+      { kana: "ひ", romaji: ["hi"], group: "hiragana", hint: "Fila H + i" },
+      { kana: "ふ", romaji: ["fu", "hu"], group: "hiragana", hint: "Sonido suave 'fu'" },
+      { kana: "へ", romaji: ["he"], group: "hiragana", hint: "Fila H + e" },
+      { kana: "ほ", romaji: ["ho"], group: "hiragana", hint: "Fila H + o" },
+
+      { kana: "ま", romaji: ["ma"], group: "hiragana", hint: "Fila M + a" },
+      { kana: "み", romaji: ["mi"], group: "hiragana", hint: "Fila M + i" },
+      { kana: "む", romaji: ["mu"], group: "hiragana", hint: "Fila M + u" },
+      { kana: "め", romaji: ["me"], group: "hiragana", hint: "Fila M + e" },
+      { kana: "も", romaji: ["mo"], group: "hiragana", hint: "Fila M + o" },
+
+      { kana: "や", romaji: ["ya"], group: "hiragana", hint: "Fila Y + a" },
+      { kana: "ゆ", romaji: ["yu"], group: "hiragana", hint: "Fila Y + u" },
+      { kana: "よ", romaji: ["yo"], group: "hiragana", hint: "Fila Y + o" },
+
+      { kana: "ら", romaji: ["ra"], group: "hiragana", hint: "R suave japonesa + a" },
+      { kana: "り", romaji: ["ri"], group: "hiragana", hint: "R suave japonesa + i" },
+      { kana: "る", romaji: ["ru"], group: "hiragana", hint: "R suave japonesa + u" },
+      { kana: "れ", romaji: ["re"], group: "hiragana", hint: "R suave japonesa + e" },
+      { kana: "ろ", romaji: ["ro"], group: "hiragana", hint: "R suave japonesa + o" },
+
+      { kana: "わ", romaji: ["wa"], group: "hiragana", hint: "Fila W + a" },
+      { kana: "を", romaji: ["wo", "o"], group: "hiragana", hint: "Partícula objeto (suena 'o')" },
+      { kana: "ん", romaji: ["n", "nn"], group: "hiragana", hint: "Consonante nasal 'n'" },
+
+      // Katakana Básico (46)
+      { kana: "ア", romaji: ["a"], group: "katakana", hint: "Katakana 'a'" },
+      { kana: "イ", romaji: ["i"], group: "katakana", hint: "Katakana 'i'" },
+      { kana: "ウ", romaji: ["u"], group: "katakana", hint: "Katakana 'u'" },
+      { kana: "エ", romaji: ["e"], group: "katakana", hint: "Katakana 'e'" },
+      { kana: "オ", romaji: ["o"], group: "katakana", hint: "Katakana 'o'" },
+
+      { kana: "カ", romaji: ["ka"], group: "katakana", hint: "Katakana 'ka'" },
+      { kana: "キ", romaji: ["ki"], group: "katakana", hint: "Katakana 'ki'" },
+      { kana: "ク", romaji: ["ku"], group: "katakana", hint: "Katakana 'ku'" },
+      { kana: "ケ", romaji: ["ke"], group: "katakana", hint: "Katakana 'ke'" },
+      { kana: "コ", romaji: ["ko"], group: "katakana", hint: "Katakana 'ko'" },
+
+      { kana: "サ", romaji: ["sa"], group: "katakana", hint: "Katakana 'sa'" },
+      { kana: "シ", romaji: ["shi", "si"], group: "katakana", hint: "Katakana 'shi'" },
+      { kana: "ス", romaji: ["su"], group: "katakana", hint: "Katakana 'su'" },
+      { kana: "セ", romaji: ["se"], group: "katakana", hint: "Katakana 'se'" },
+      { kana: "ソ", romaji: ["so"], group: "katakana", hint: "Katakana 'so'" },
+
+      { kana: "タ", romaji: ["ta"], group: "katakana", hint: "Katakana 'ta'" },
+      { kana: "チ", romaji: ["chi", "ti"], group: "katakana", hint: "Katakana 'chi'" },
+      { kana: "ツ", romaji: ["tsu", "tu"], group: "katakana", hint: "Katakana 'tsu'" },
+      { kana: "テ", romaji: ["te"], group: "katakana", hint: "Katakana 'te'" },
+      { kana: "ト", romaji: ["to"], group: "katakana", hint: "Katakana 'to'" },
+
+      { kana: "ナ", romaji: ["na"], group: "katakana", hint: "Katakana 'na'" },
+      { kana: "ニ", romaji: ["ni"], group: "katakana", hint: "Katakana 'ni'" },
+      { kana: "ヌ", romaji: ["nu"], group: "katakana", hint: "Katakana 'nu'" },
+      { kana: "ネ", romaji: ["ne"], group: "katakana", hint: "Katakana 'ne'" },
+      { kana: "ノ", romaji: ["no"], group: "katakana", hint: "Katakana 'no'" },
+
+      { kana: "ハ", romaji: ["ha"], group: "katakana", hint: "Katakana 'ha'" },
+      { kana: "ヒ", romaji: ["hi"], group: "katakana", hint: "Katakana 'hi'" },
+      { kana: "フ", romaji: ["fu", "hu"], group: "katakana", hint: "Katakana 'fu'" },
+      { kana: "ヘ", romaji: ["he"], group: "katakana", hint: "Katakana 'he'" },
+      { kana: "ホ", romaji: ["ho"], group: "katakana", hint: "Katakana 'ho'" },
+
+      { kana: "マ", romaji: ["ma"], group: "katakana", hint: "Katakana 'ma'" },
+      { kana: "ミ", romaji: ["mi"], group: "katakana", hint: "Katakana 'mi'" },
+      { kana: "ム", romaji: ["mu"], group: "katakana", hint: "Katakana 'mu'" },
+      { kana: "メ", romaji: ["me"], group: "katakana", hint: "Katakana 'me'" },
+      { kana: "モ", romaji: ["mo"], group: "katakana", hint: "Katakana 'mo'" },
+
+      { kana: "ヤ", romaji: ["ya"], group: "katakana", hint: "Katakana 'ya'" },
+      { kana: "ユ", romaji: ["yu"], group: "katakana", hint: "Katakana 'yu'" },
+      { kana: "ヨ", romaji: ["yo"], group: "katakana", hint: "Katakana 'yo'" },
+
+      { kana: "ラ", romaji: ["ra"], group: "katakana", hint: "Katakana 'ra'" },
+      { kana: "リ", romaji: ["ri"], group: "katakana", hint: "Katakana 'ri'" },
+      { kana: "ル", romaji: ["ru"], group: "katakana", hint: "Katakana 'ru'" },
+      { kana: "レ", romaji: ["re"], group: "katakana", hint: "Katakana 're'" },
+      { kana: "ロ", romaji: ["ro"], group: "katakana", hint: "Katakana 'ro'" },
+
+      { kana: "ワ", romaji: ["wa"], group: "katakana", hint: "Katakana 'wa'" },
+      { kana: "ヲ", romaji: ["wo", "o"], group: "katakana", hint: "Katakana 'wo'" },
+      { kana: "ン", romaji: ["n", "nn"], group: "katakana", hint: "Katakana 'n'" },
+
+      // Dakuten y Handakuten (50)
+      { kana: "が", romaji: ["ga"], group: "dakuten", hint: "か + dakuten (゛) → ga" },
+      { kana: "ぎ", romaji: ["gi"], group: "dakuten", hint: "き + dakuten (゛) → gi" },
+      { kana: "ぐ", romaji: ["gu"], group: "dakuten", hint: "く + dakuten (゛) → gu" },
+      { kana: "げ", romaji: ["ge"], group: "dakuten", hint: "け + dakuten (゛) → ge" },
+      { kana: "ご", romaji: ["go"], group: "dakuten", hint: "こ + dakuten (゛) → go" },
+
+      { kana: "ざ", romaji: ["za"], group: "dakuten", hint: "さ + dakuten (゛) → za" },
+      { kana: "じ", romaji: ["ji", "zi"], group: "dakuten", hint: "し + dakuten (゛) → ji" },
+      { kana: "ず", romaji: ["zu"], group: "dakuten", hint: "す + dakuten (゛) → zu" },
+      { kana: "ぜ", romaji: ["ze"], group: "dakuten", hint: "せ + dakuten (゛) → ze" },
+      { kana: "ぞ", romaji: ["zo"], group: "dakuten", hint: "そ + dakuten (゛) → zo" },
+
+      { kana: "だ", romaji: ["da"], group: "dakuten", hint: "た + dakuten (゛) → da" },
+      { kana: "ぢ", romaji: ["ji", "di"], group: "dakuten", hint: "ち + dakuten (゛) → ji" },
+      { kana: "づ", romaji: ["zu", "du"], group: "dakuten", hint: "つ + dakuten (゛) → zu" },
+      { kana: "で", romaji: ["de"], group: "dakuten", hint: "て + dakuten (゛) → de" },
+      { kana: "ど", romaji: ["do"], group: "dakuten", hint: "と + dakuten (゛) → do" },
+
+      { kana: "ば", romaji: ["ba"], group: "dakuten", hint: "は + dakuten (゛) → ba" },
+      { kana: "び", romaji: ["bi"], group: "dakuten", hint: "ひ + dakuten (゛) → bi" },
+      { kana: "ぶ", romaji: ["bu"], group: "dakuten", hint: "ふ + dakuten (゛) → bu" },
+      { kana: "べ", romaji: ["be"], group: "dakuten", hint: "へ + dakuten (゛) → be" },
+      { kana: "ぼ", romaji: ["bo"], group: "dakuten", hint: "ほ + dakuten (゛) → bo" },
+
+      { kana: "ぱ", romaji: ["pa"], group: "dakuten", hint: "は + handakuten (゜) → pa" },
+      { kana: "ぴ", romaji: ["pi"], group: "dakuten", hint: "ひ + handakuten (゜) → pi" },
+      { kana: "ぷ", romaji: ["pu"], group: "dakuten", hint: "ふ + handakuten (゜) → pu" },
+      { kana: "ぺ", romaji: ["pe"], group: "dakuten", hint: "へ + handakuten (゜) → pe" },
+      { kana: "ぽ", romaji: ["po"], group: "dakuten", hint: "ほ + handakuten (゜) → po" },
+
+      { kana: "ガ", romaji: ["ga"], group: "dakuten", hint: "Katakana ga" },
+      { kana: "ギ", romaji: ["gi"], group: "dakuten", hint: "Katakana gi" },
+      { kana: "グ", romaji: ["gu"], group: "dakuten", hint: "Katakana gu" },
+      { kana: "ゲ", romaji: ["ge"], group: "dakuten", hint: "Katakana ge" },
+      { kana: "ゴ", romaji: ["go"], group: "dakuten", hint: "Katakana go" },
+
+      { kana: "ザ", romaji: ["za"], group: "dakuten", hint: "Katakana za" },
+      { kana: "ジ", romaji: ["ji", "zi"], group: "dakuten", hint: "Katakana ji" },
+      { kana: "ズ", romaji: ["zu"], group: "dakuten", hint: "Katakana zu" },
+      { kana: "ゼ", romaji: ["ze"], group: "dakuten", hint: "Katakana ze" },
+      { kana: "ゾ", romaji: ["zo"], group: "dakuten", hint: "Katakana zo" },
+
+      { kana: "ダ", romaji: ["da"], group: "dakuten", hint: "Katakana da" },
+      { kana: "ヂ", romaji: ["ji", "di"], group: "dakuten", hint: "Katakana ji" },
+      { kana: "ヅ", romaji: ["zu", "du"], group: "dakuten", hint: "Katakana zu" },
+      { kana: "デ", romaji: ["de"], group: "dakuten", hint: "Katakana de" },
+      { kana: "ド", romaji: ["do"], group: "dakuten", hint: "Katakana do" },
+
+      { kana: "バ", romaji: ["ba"], group: "dakuten", hint: "Katakana ba" },
+      { kana: "ビ", romaji: ["bi"], group: "dakuten", hint: "Katakana bi" },
+      { kana: "ブ", romaji: ["bu"], group: "dakuten", hint: "Katakana bu" },
+      { kana: "ベ", romaji: ["be"], group: "dakuten", hint: "Katakana be" },
+      { kana: "ボ", romaji: ["bo"], group: "dakuten", hint: "Katakana bo" },
+
+      { kana: "パ", romaji: ["pa"], group: "dakuten", hint: "Katakana pa" },
+      { kana: "ピ", romaji: ["pi"], group: "dakuten", hint: "Katakana pi" },
+      { kana: "プ", romaji: ["pu"], group: "dakuten", hint: "Katakana pu" },
+      { kana: "ペ", romaji: ["pe"], group: "dakuten", hint: "Katakana pe" },
+      { kana: "ポ", romaji: ["po"], group: "dakuten", hint: "Katakana po" },
+
+      // Combinados Yōon (66)
+      { kana: "きゃ", romaji: ["kya"], group: "yoon", hint: "き + や pequeña → kya" },
+      { kana: "きゅ", romaji: ["kyu"], group: "yoon", hint: "き + ゆ pequeña → kyu" },
+      { kana: "きょ", romaji: ["kyo"], group: "yoon", hint: "き + よ pequeña → kyo" },
+      { kana: "しゃ", romaji: ["sha", "sya"], group: "yoon", hint: "し + や pequeña → sha" },
+      { kana: "しゅ", romaji: ["shu", "syu"], group: "yoon", hint: "し + ゆ pequeña → shu" },
+      { kana: "しょ", romaji: ["sho", "syo"], group: "yoon", hint: "し + よ pequeña → sho" },
+      { kana: "ちゃ", romaji: ["cha", "tya"], group: "yoon", hint: "ち + や pequeña → cha" },
+      { kana: "ちゅ", romaji: ["chu", "tyu"], group: "yoon", hint: "ち + ゆ pequeña → chu" },
+      { kana: "ちょ", romaji: ["cho", "tyo"], group: "yoon", hint: "ち + よ pequeña → cho" },
+      { kana: "にゃ", romaji: ["nya"], group: "yoon", hint: "に + や pequeña → nya" },
+      { kana: "にゅ", romaji: ["nyu"], group: "yoon", hint: "に + ゆ pequeña → nyu" },
+      { kana: "にょ", romaji: ["nyo"], group: "yoon", hint: "に + よ pequeña → nyo" },
+      { kana: "ひゃ", romaji: ["hya"], group: "yoon", hint: "ひ + や pequeña → hya" },
+      { kana: "ひゅ", romaji: ["hyu"], group: "yoon", hint: "ひ + ゆ pequeña → hyu" },
+      { kana: "ひょ", romaji: ["hyo"], group: "yoon", hint: "ひ + よ pequeña → hyo" },
+      { kana: "みゃ", romaji: ["mya"], group: "yoon", hint: "み + や pequeña → mya" },
+      { kana: "みゅ", romaji: ["myu"], group: "yoon", hint: "み + ゆ pequeña → myu" },
+      { kana: "みょ", romaji: ["myo"], group: "yoon", hint: "み + よ pequeña → myo" },
+      { kana: "りゃ", romaji: ["rya"], group: "yoon", hint: "り + や pequeña → rya" },
+      { kana: "りゅ", romaji: ["ryu"], group: "yoon", hint: "り + ゆ pequeña → ryu" },
+      { kana: "りょ", romaji: ["ryo"], group: "yoon", hint: "り + よ pequeña → ryo" },
+      { kana: "ぎゃ", romaji: ["gya"], group: "yoon", hint: "ぎ + や pequeña → gya" },
+      { kana: "ぎゅ", romaji: ["gyu"], group: "yoon", hint: "ぎ + ゆ pequeña → gyu" },
+      { kana: "ぎょ", romaji: ["gyo"], group: "yoon", hint: "ぎ + よ pequeña → gyo" },
+      { kana: "じゃ", romaji: ["ja", "jya", "zya"], group: "yoon", hint: "じ + や pequeña → ja" },
+      { kana: "じゅ", romaji: ["ju", "jyu", "zyu"], group: "yoon", hint: "じ + ゆ pequeña → ju" },
+      { kana: "じょ", romaji: ["jo", "jyo", "zyo"], group: "yoon", hint: "じ + よ pequeña → jo" },
+      { kana: "びゃ", romaji: ["bya"], group: "yoon", hint: "び + や pequeña → bya" },
+      { kana: "びゅ", romaji: ["byu"], group: "yoon", hint: "び + ゆ pequeña → byu" },
+      { kana: "びょ", romaji: ["byo"], group: "yoon", hint: "び + よ pequeña → byo" },
+      { kana: "ぴゃ", romaji: ["pya"], group: "yoon", hint: "ぴ + や pequeña → pya" },
+      { kana: "ぴゅ", romaji: ["pyu"], group: "yoon", hint: "ぴ + ゆ pequeña → pyu" },
+      { kana: "ぴょ", romaji: ["pyo"], group: "yoon", hint: "ぴ + よ pequeña → pyo" },
+
+      { kana: "キャ", romaji: ["kya"], group: "yoon", hint: "Katakana kya" },
+      { kana: "キュ", romaji: ["kyu"], group: "yoon", hint: "Katakana kyu" },
+      { kana: "キョ", romaji: ["kyo"], group: "yoon", hint: "Katakana kyo" },
+      { kana: "シャ", romaji: ["sha", "sya"], group: "yoon", hint: "Katakana sha" },
+      { kana: "シュ", romaji: ["shu", "syu"], group: "yoon", hint: "Katakana shu" },
+      { kana: "ショ", romaji: ["sho", "syo"], group: "yoon", hint: "Katakana sho" },
+      { kana: "チャ", romaji: ["cha", "tya"], group: "yoon", hint: "Katakana cha" },
+      { kana: "チュ", romaji: ["chu", "tyu"], group: "yoon", hint: "Katakana chu" },
+      { kana: "チョ", romaji: ["cho", "tyo"], group: "yoon", hint: "Katakana cho" },
+      { kana: "ニャ", romaji: ["nya"], group: "yoon", hint: "Katakana nya" },
+      { kana: "ニュ", romaji: ["nyu"], group: "yoon", hint: "Katakana nyu" },
+      { kana: "ニョ", romaji: ["nyo"], group: "yoon", hint: "Katakana nyo" },
+      { kana: "ヒャ", romaji: ["hya"], group: "yoon", hint: "Katakana hya" },
+      { kana: "ヒュ", romaji: ["hyu"], group: "yoon", hint: "Katakana hyu" },
+      { kana: "ヒョ", romaji: ["hyo"], group: "yoon", hint: "Katakana hyo" },
+      { kana: "ミャ", romaji: ["mya"], group: "yoon", hint: "Katakana mya" },
+      { kana: "ミュ", romaji: ["myu"], group: "yoon", hint: "Katakana myu" },
+      { kana: "ミョ", romaji: ["myo"], group: "yoon", hint: "Katakana myo" },
+      { kana: "リャ", romaji: ["rya"], group: "yoon", hint: "Katakana rya" },
+      { kana: "リュ", romaji: ["ryu"], group: "yoon", hint: "Katakana ryu" },
+      { kana: "リョ", romaji: ["ryo"], group: "yoon", hint: "Katakana ryo" },
+      { kana: "ギャ", romaji: ["gya"], group: "yoon", hint: "Katakana gya" },
+      { kana: "ギュ", romaji: ["gyu"], group: "yoon", hint: "Katakana gyu" },
+      { kana: "ギョ", romaji: ["gyo"], group: "yoon", hint: "Katakana gyo" },
+      { kana: "ジャ", romaji: ["ja", "jya", "zya"], group: "yoon", hint: "Katakana ja" },
+      { kana: "ジュ", romaji: ["ju", "jyu", "zyu"], group: "yoon", hint: "Katakana ju" },
+      { kana: "ジョ", romaji: ["jo", "jyo", "zyo"], group: "yoon", hint: "Katakana jo" },
+      { kana: "ビャ", romaji: ["bya"], group: "yoon", hint: "Katakana bya" },
+      { kana: "ビュ", romaji: ["byu"], group: "yoon", hint: "Katakana byu" },
+      { kana: "ビョ", romaji: ["byo"], group: "yoon", hint: "Katakana byo" },
+      { kana: "ピャ", romaji: ["pya"], group: "yoon", hint: "Katakana pya" },
+      { kana: "ピュ", romaji: ["pyu"], group: "yoon", hint: "Katakana pyu" },
+      { kana: "ピョ", romaji: ["pyo"], group: "yoon", hint: "Katakana pyo" }
+    ];
 
     let kanaState = { unlockedCount: 5, boxes: {}, goodCount: 0, totalCount: 0 };
     let currentKanaCard = null;
-    let kanaPhase = "answering"; // answering | revealed
-    let kanaSaveTimer = null;
+    let kanaPhase = "question";
     let kanaAutoNextTimer = null;
-    let inlineKanaResetPending = false;
+    let inlineResetPending = false;
+    let inlineResetTimer = null;
 
     function loadKanaState() {
       try {
@@ -941,7 +1046,7 @@
         if (raw) {
           const parsed = JSON.parse(raw);
           kanaState = {
-            unlockedCount: Math.max(5, Math.min(TOTAL_KANA_COUNT, parsed.unlockedCount || 5)),
+            unlockedCount: Math.max(5, Math.min(KANA_DATA.length, parsed.unlockedCount || 5)),
             boxes: parsed.boxes || {},
             goodCount: parsed.goodCount || 0,
             totalCount: parsed.totalCount || 0
@@ -951,161 +1056,252 @@
     }
 
     function saveKanaState() {
-      if (kanaSaveTimer) clearTimeout(kanaSaveTimer);
-      kanaSaveTimer = setTimeout(flushKanaSave, 350);
-    }
-
-    function flushKanaSave() {
-      try { localStorage.setItem(KANA_STORAGE_KEY, JSON.stringify(kanaState)); } catch (e) {}
+      try {
+        localStorage.setItem(KANA_STORAGE_KEY, JSON.stringify(kanaState));
+      } catch (e) {}
     }
 
     function getKanaBox(kana) {
       return kanaState.boxes[kana] || 0;
     }
 
-    function getActiveKanaDeck() {
-      return ALL_KANA_LIST.slice(0, kanaState.unlockedCount);
+    function maybeUnlockMoreKana() {
+      if (kanaState.unlockedCount >= KANA_DATA.length) return;
+      const active = KANA_DATA.slice(0, kanaState.unlockedCount);
+      const mastered = active.filter(c => getKanaBox(c.kana) >= 2).length;
+      if (mastered / active.length >= 0.80) {
+        const prev = kanaState.unlockedCount;
+        kanaState.unlockedCount = Math.min(KANA_DATA.length, kanaState.unlockedCount + 5);
+        const added = kanaState.unlockedCount - prev;
+        if (added > 0) {
+          showUnlockNotification(`+${added} ${t("unlockedMsg").toLowerCase()} Kana`);
+        }
+      }
     }
 
-    function getKanaHintText(card) {
-      if (!card) return "";
-      const h = uiLang === "en" ? card.hintEn : card.hintEs;
-      return h ? `${card.romaji[0]} — ${h}` : `${card.script} · ${card.romaji.join(" / ")}`;
+    function updateKanaHeader() {
+      if (activeTab !== "kana") return;
+      const groupNames = {
+        hiragana: "Hiragana",
+        katakana: "Katakana",
+        dakuten: "Dakuten",
+        yoon: "Yōon"
+      };
+      const grp = currentKanaCard ? (groupNames[currentKanaCard.group] || "Kana") : "Kana";
+      document.getElementById("script-label").textContent = grp;
+      document.getElementById("deck-count").textContent = `${kanaState.unlockedCount}/${KANA_DATA.length} ${t("activeWord")}`;
+      document.getElementById("score-counter").textContent = `${kanaState.goodCount}/${kanaState.totalCount}`;
+      updateDots(currentKanaCard ? getKanaBox(currentKanaCard.kana) : 0);
     }
 
     function renderInlineKanaChart() {
-      const deck = getActiveKanaDeck();
-      const activeSet = new Set(deck.map(c => c.kana));
-      const mastered = deck.filter(d => getKanaBox(d.kana) >= 2).length;
+      const grids = {
+        hiragana: document.getElementById("grid-hiragana"),
+        katakana: document.getElementById("grid-katakana"),
+        dakuten: document.getElementById("grid-dakuten"),
+        yoon: document.getElementById("grid-yoon")
+      };
+      if (!grids.hiragana) return;
+
+      Object.values(grids).forEach(g => { if (g) g.innerHTML = ""; });
+
+      const activeSet = new Set(KANA_DATA.slice(0, kanaState.unlockedCount).map(c => c.kana));
+      const masteredTotal = KANA_DATA.filter(c => getKanaBox(c.kana) >= 2).length;
+
       const summaryEl = document.getElementById("inline-kana-summary");
       if (summaryEl) {
-        const M = UI_I18N[uiLang].modal;
-        summaryEl.textContent = `${deck.length} ${M.ofLabel} ${TOTAL_KANA_COUNT} ${t("activeWord")} · ${mastered} ${t("masteredWord")}`;
+        summaryEl.textContent = `${kanaState.unlockedCount} ${t("modal").ofLabel} ${KANA_DATA.length} ${t("activeWord")} · ${masteredTotal} ${t("masteredWord")}`;
       }
 
-      const mapIds = {
-        Hiragana: "grid-hiragana",
-        Katakana: "grid-katakana",
-        Dakuten: "grid-dakuten",
-        Yōon: "grid-yoon"
-      };
-      KANA_BLOCKS.forEach(block => {
-        const grid = document.getElementById(mapIds[block.script]);
-        if (!grid) return;
-        grid.innerHTML = block.items.map(it => {
-          const unlocked = activeSet.has(it.kana);
-          const box = getKanaBox(it.kana);
-          const cls = !unlocked
-            ? "bg-zinc-50 text-zinc-300 border-zinc-100"
-            : box >= 2
-              ? "bg-emerald-50 text-emerald-700 border-emerald-200"
-              : box === 1
-                ? "bg-amber-50 text-amber-700 border-amber-200"
-                : "bg-white text-zinc-700 border-zinc-200";
-          return `<div onclick="speakJapanese('${it.kana}', 0.92)" class="rounded-xl border py-1.5 px-1 text-center cursor-pointer transition hover:opacity-80 ${cls}">
-            <div class="font-jp text-sm font-bold leading-tight">${it.kana}</div>
-            <div class="text-[10px] opacity-75">${unlocked ? it.romaji[0] : "·"}</div>
-          </div>`;
-        }).join("");
+      KANA_DATA.forEach(item => {
+        const container = grids[item.group];
+        if (!container) return;
+        const isUnlocked = activeSet.has(item.kana);
+        const box = getKanaBox(item.kana);
+
+        const cell = document.createElement("button");
+        cell.type = "button";
+        cell.onclick = () => speakJapanese(item.kana, 0.92, true);
+        cell.title = `${item.kana} — ${item.romaji[0]}`;
+
+        let styleCls = "bg-zinc-100/70 text-zinc-300 border-transparent";
+        if (isUnlocked) {
+          if (box >= 2) {
+            styleCls = "bg-emerald-50 text-emerald-700 border-emerald-200 font-semibold";
+          } else if (box === 1) {
+            styleCls = "bg-amber-50 text-amber-700 border-amber-200 font-medium";
+          } else {
+            styleCls = "bg-white text-zinc-700 border-zinc-200";
+          }
+        }
+
+        cell.className = `flex flex-col items-center justify-center py-1.5 px-1 rounded-xl border text-center transition hover:scale-105 cursor-pointer ${styleCls}`;
+        cell.innerHTML = `
+          <span class="font-jp text-base sm:text-lg leading-tight">${item.kana}</span>
+          <span class="text-[10px] leading-tight mt-0.5 opacity-75">${item.romaji[0]}</span>
+        `;
+        container.appendChild(cell);
       });
     }
 
     function handleInlineKanaReset() {
-      const M = UI_I18N[uiLang].modal;
       const btn = document.getElementById("btn-reset-kana-inline");
-      if (!inlineKanaResetPending) {
-        inlineKanaResetPending = true;
-        btn.textContent = M.resetConfirm;
-        btn.className = "text-[11px] font-semibold text-rose-600 transition cursor-pointer";
-        setTimeout(() => {
-          if (inlineKanaResetPending) {
-            inlineKanaResetPending = false;
-            btn.textContent = uiLang === "en" ? "Reset" : "Reiniciar";
-            btn.className = "text-[11px] text-zinc-400 hover:text-rose-600 transition cursor-pointer";
-          }
+      if (!btn) return;
+      if (!inlineResetPending) {
+        inlineResetPending = true;
+        btn.textContent = t("modal").resetConfirm;
+        btn.classList.add("text-rose-600", "font-semibold");
+        clearTimeout(inlineResetTimer);
+        inlineResetTimer = setTimeout(() => {
+          inlineResetPending = false;
+          btn.textContent = uiLang === "en" ? "Reset" : "Reiniciar";
+          btn.classList.remove("text-rose-600", "font-semibold");
         }, 3000);
-        return;
-      }
-      inlineKanaResetPending = false;
-      btn.textContent = uiLang === "en" ? "Reset" : "Reiniciar";
-      btn.className = "text-[11px] text-zinc-400 hover:text-rose-600 transition cursor-pointer";
-      kanaState = { unlockedCount: 5, boxes: {}, goodCount: 0, totalCount: 0 };
-      flushKanaSave();
-      pickNextKanaCard();
-    }
-
-    function updateKanaHeader() {
-      const deck = getActiveKanaDeck();
-      document.getElementById("script-label").textContent = currentKanaCard ? currentKanaCard.script : "Hiragana";
-      document.getElementById("deck-count").textContent = `${deck.length}/${TOTAL_KANA_COUNT}`;
-      document.getElementById("score-counter").textContent = `${kanaState.goodCount}/${kanaState.totalCount}`;
-      if (currentKanaCard) updateDots(getKanaBox(currentKanaCard.kana));
-      renderInlineKanaChart();
-    }
-
-    function maybeUnlockMoreKana() {
-      if (kanaState.unlockedCount >= TOTAL_KANA_COUNT) return;
-      const deck = getActiveKanaDeck();
-      const mastered = deck.filter(c => getKanaBox(c.kana) >= 2).length;
-      if (mastered / deck.length >= 0.8) {
-        const prev = kanaState.unlockedCount;
-        kanaState.unlockedCount = Math.min(TOTAL_KANA_COUNT, kanaState.unlockedCount + 5);
-        const added = kanaState.unlockedCount - prev;
-        if (added > 0) showUnlockPill(`+${added} ${t("tabKana")}`);
+      } else {
+        clearTimeout(inlineResetTimer);
+        inlineResetPending = false;
+        btn.textContent = uiLang === "en" ? "Reset" : "Reiniciar";
+        btn.classList.remove("text-rose-600", "font-semibold");
+        kanaState = { unlockedCount: 5, boxes: {}, goodCount: 0, totalCount: 0 };
+        saveKanaState();
+        currentKanaCard = null;
+        pickNextKanaCard();
+        renderInlineKanaChart();
+        updateRoadProgress();
       }
     }
 
     function pickNextKanaCard() {
-      if (kanaAutoNextTimer) {
-        clearTimeout(kanaAutoNextTimer);
-        kanaAutoNextTimer = null;
-      }
-      const deck = getActiveKanaDeck();
-      const pool = [];
-      deck.forEach(card => {
-        const box = getKanaBox(card.kana);
-        const weight = box === 0 ? 6 : box === 1 ? 3.5 : box === 2 ? 1.4 : 0.6;
-        const repeats = Math.max(1, Math.round(weight * 2));
-        for (let i = 0; i < repeats; i++) pool.push(card);
+      clearTimeout(kanaAutoNextTimer);
+      stopJapaneseSpeech();
+      kanaPhase = "question";
+
+      const pool = KANA_DATA.slice(0, kanaState.unlockedCount);
+      const weights = pool.map(c => {
+        const box = getKanaBox(c.kana);
+        let w = box === 0 ? 6 : (box === 1 ? 3.5 : (box === 2 ? 1.4 : 0.6));
+        if (currentKanaCard && c.kana === currentKanaCard.kana && pool.length > 1) w *= 0.12;
+        return w;
       });
-      let chosen = pool[Math.floor(Math.random() * pool.length)];
-      if (deck.length > 1 && currentKanaCard && chosen.kana === currentKanaCard.kana) {
-        const alt = deck.filter(c => c.kana !== currentKanaCard.kana);
-        chosen = alt[Math.floor(Math.random() * alt.length)];
+      const totalW = weights.reduce((a, b) => a + b, 0);
+      let r = Math.random() * totalW;
+      let chosen = pool[0];
+      for (let i = 0; i < pool.length; i++) {
+        r -= weights[i];
+        if (r <= 0) {
+          chosen = pool[i];
+          break;
+        }
       }
       currentKanaCard = chosen;
-      kanaPhase = "answering";
 
       const disp = document.getElementById("kana-display");
-      disp.textContent = chosen.kana;
-      disp.className = "font-jp font-bold text-[124px] sm:text-[140px] leading-none text-[#111827] tracking-tight select-none cursor-pointer transition-colors duration-200 hover:opacity-85";
-
       const inp = document.getElementById("answer-input");
-      inp.value = "";
+      const fbMain = document.getElementById("feedback-main");
+      const fbSub = document.getElementById("feedback-sub");
+      const btnNext = document.getElementById("btn-next-inline");
+
+      disp.textContent = chosen.kana;
+      disp.className = "font-jp font-bold text-[124px] sm:text-[140px] leading-none text-[#111827] tracking-tight select-none transition-colors duration-200";
+
       inp.disabled = false;
+      inp.value = "";
       inp.className = "w-full text-center text-[26px] font-medium text-[#111827] placeholder:text-zinc-300 py-2 px-2 bg-transparent border-0 border-b-2 border-[#D1D5DB] focus:border-[#111827] focus:outline-none rounded-none transition-colors duration-150";
 
-      document.getElementById("feedback-main").textContent = "·";
-      document.getElementById("feedback-main").className = "text-sm font-medium text-transparent select-none";
-      document.getElementById("feedback-sub").textContent = "";
-      document.getElementById("feedback-sub").className = "text-xs text-zinc-500 mt-1 max-w-xs leading-relaxed";
-      document.getElementById("btn-next-inline").classList.add("hidden");
+      fbMain.textContent = "·";
+      fbMain.className = "text-sm font-medium text-transparent select-none";
+      fbSub.textContent = "";
+      fbSub.className = "text-xs text-zinc-500 mt-1 max-w-xs leading-relaxed";
+      btnNext.classList.add("hidden");
 
       updateKanaHeader();
-      inp.focus();
+      renderInlineKanaChart();
+      if (activeTab === "kana") {
+        setTimeout(() => inp.focus(), 10);
+      }
     }
 
-    function speakCurrentKana() {
-      if (currentKanaCard) speakJapanese(currentKanaCard.kana, 0.92);
+    function completeKanaSuccess() {
+      if (!currentKanaCard || kanaPhase === "revealed") return;
+      kanaPhase = "revealed";
+      const k = currentKanaCard.kana;
+      kanaState.boxes[k] = Math.min(3, getKanaBox(k) + 1);
+      kanaState.goodCount++;
+      kanaState.totalCount++;
+      maybeUnlockMoreKana();
+      saveKanaState();
+
+      stopJapaneseSpeech();
+      playDingSound();
+
+      const disp = document.getElementById("kana-display");
+      const inp = document.getElementById("answer-input");
+      const fbMain = document.getElementById("feedback-main");
+
+      disp.className = "font-jp font-bold text-[124px] sm:text-[140px] leading-none text-emerald-600 tracking-tight select-none transition-colors duration-200";
+      inp.classList.remove("border-[#D1D5DB]", "focus:border-[#111827]");
+      inp.classList.add("border-emerald-500", "text-emerald-700");
+
+      fbMain.textContent = currentKanaCard.romaji[0];
+      fbMain.className = "text-base font-semibold text-emerald-600";
+
+      updateKanaHeader();
+      renderInlineKanaChart();
+      updateRoadProgress();
+
+      kanaAutoNextTimer = setTimeout(() => {
+        pickNextKanaCard();
+      }, 340);
+    }
+
+    function revealKanaAnswer() {
+      if (!currentKanaCard || kanaPhase === "revealed") return;
+      kanaPhase = "revealed";
+      const k = currentKanaCard.kana;
+      kanaState.boxes[k] = Math.max(0, getKanaBox(k) - 1);
+      kanaState.totalCount++;
+      saveKanaState();
+
+      stopJapaneseSpeech();
+      playErrorTunTun();
+
+      const disp = document.getElementById("kana-display");
+      const inp = document.getElementById("answer-input");
+      const fbMain = document.getElementById("feedback-main");
+      const fbSub = document.getElementById("feedback-sub");
+      const btnNext = document.getElementById("btn-next-inline");
+
+      disp.className = "font-jp font-bold text-[124px] sm:text-[140px] leading-none text-rose-600 tracking-tight select-none transition-colors duration-200";
+      inp.disabled = true;
+      inp.classList.remove("border-[#D1D5DB]", "focus:border-[#111827]");
+      inp.classList.add("border-rose-400", "text-rose-600", "animate-shake");
+
+      fbMain.textContent = currentKanaCard.romaji.join(" / ");
+      fbMain.className = "text-3xl sm:text-4xl font-bold tracking-tight text-rose-600";
+      fbSub.textContent = currentKanaCard.hint || "";
+      fbSub.className = "text-sm sm:text-base font-medium text-zinc-600 mt-1.5 max-w-xs leading-relaxed";
+      btnNext.classList.remove("hidden");
+
+      updateKanaHeader();
+      renderInlineKanaChart();
+      updateRoadProgress();
+
+      kanaAutoNextTimer = setTimeout(() => {
+        pickNextKanaCard();
+      }, 1350);
     }
 
     function handleKanaLiveInput(e) {
-      if (!currentKanaCard || kanaPhase !== "answering") return;
-      const val = e.target.value.trim();
-      if (!val) return;
-      if (isRomajiMatch(val, currentKanaCard.romaji, currentKanaCard._normRomaji)) {
+      if (!currentKanaCard || kanaPhase === "revealed") return;
+      const val = e.target.value;
+      if (!val.trim()) return;
+
+      if (isRomajiMatch(val, currentKanaCard.romaji)) {
         completeKanaSuccess();
-      } else if (!isRomajiPrefix(val, currentKanaCard.romaji)) {
+        return;
+      }
+
+      if (!isRomajiPrefix(val, currentKanaCard.romaji)) {
         revealKanaAnswer();
       }
     }
@@ -1117,299 +1313,138 @@
         pickNextKanaCard();
         return;
       }
-      const val = document.getElementById("answer-input").value.trim();
-      if (isRomajiMatch(val, currentKanaCard.romaji, currentKanaCard._normRomaji)) {
+      const val = document.getElementById("answer-input").value;
+      if (isRomajiMatch(val, currentKanaCard.romaji)) {
         completeKanaSuccess();
       } else {
         revealKanaAnswer();
       }
     }
 
-    function completeKanaSuccess() {
-      kanaPhase = "revealed";
-      const k = currentKanaCard.kana;
-      kanaState.boxes[k] = Math.min(3, getKanaBox(k) + 1);
-      kanaState.goodCount++;
-      kanaState.totalCount++;
-      maybeUnlockMoreKana();
-      saveKanaState();
-
-      playDingSound();
-
-      const disp = document.getElementById("kana-display");
-      disp.className = "font-jp font-bold text-[124px] sm:text-[140px] leading-none text-emerald-600 tracking-tight select-none cursor-pointer transition-colors duration-200";
-
-      const inp = document.getElementById("answer-input");
-      inp.disabled = true;
-      inp.className = "w-full text-center text-[26px] font-medium text-emerald-600 py-2 px-2 bg-transparent border-0 border-b-2 border-emerald-400 focus:outline-none rounded-none transition-colors duration-150";
-
-      const fbMain = document.getElementById("feedback-main");
-      fbMain.textContent = currentKanaCard.romaji.join(" / ");
-      fbMain.className = "text-lg font-semibold text-emerald-600";
-
-      document.getElementById("feedback-sub").textContent = "";
-      updateKanaHeader();
-
-      kanaAutoNextTimer = setTimeout(() => {
-        pickNextKanaCard();
-      }, 480);
-    }
-
-    function revealKanaAnswer() {
-      if (!currentKanaCard || kanaPhase === "revealed") return;
-      kanaPhase = "revealed";
-      const k = currentKanaCard.kana;
-      kanaState.boxes[k] = Math.max(0, getKanaBox(k) - 1);
-      kanaState.totalCount++;
-      saveKanaState();
-
-      playErrorTunTun();
-
-      const disp = document.getElementById("kana-display");
-      disp.className = "font-jp font-bold text-[124px] sm:text-[140px] leading-none text-rose-600 tracking-tight select-none cursor-pointer transition-colors duration-200 animate-shake";
-
-      const inp = document.getElementById("answer-input");
-      inp.disabled = true;
-      inp.className = "w-full text-center text-[26px] font-medium text-rose-600 py-2 px-2 bg-transparent border-0 border-b-2 border-rose-400 focus:outline-none rounded-none transition-colors duration-150 animate-shake";
-
-      const fbMain = document.getElementById("feedback-main");
-      fbMain.textContent = currentKanaCard.romaji.join(" / ");
-      fbMain.className = "text-3xl sm:text-4xl font-bold tracking-tight text-rose-600";
-
-      const fbSub = document.getElementById("feedback-sub");
-      fbSub.textContent = getKanaHintText(currentKanaCard);
-      fbSub.className = "text-sm sm:text-base font-medium text-zinc-600 mt-1.5 max-w-sm leading-relaxed";
-
-      const nextBtn = document.getElementById("btn-next-inline");
-      nextBtn.textContent = t("nextBtn");
-      nextBtn.classList.remove("hidden");
-
-      updateKanaHeader();
-
-      kanaAutoNextTimer = setTimeout(() => {
-        pickNextKanaCard();
-      }, 1550);
-    }
-
     // =========================================================================
-    // 2. DATOS Y MOTOR DE FRASES E HISTORIAS
+    // 2. DATOS Y MOTOR DE FRASES E HISTORIAS (6 CATEGORÍAS)
     // =========================================================================
     const PHRASES_DATA = [
-      // SOCIAL (Niveles 1-5)
+      // SOCIAL (Niveles 1-3)
       { id: "soc_1", cat: "social", level: 1, jp: "おはよう", romaji: ["ohayou", "ohayo"], es: "Buenos días (informal)", en: "Good morning (casual)" },
       { id: "soc_2", cat: "social", level: 1, jp: "こんにちは", romaji: ["konnichiwa", "konnichiha"], es: "Hola / Buenas tardes", en: "Hello / Good afternoon" },
       { id: "soc_3", cat: "social", level: 1, jp: "こんばんは", romaji: ["konbanwa", "konbanha"], es: "Buenas noches (al llegar)", en: "Good evening" },
       { id: "soc_4", cat: "social", level: 1, jp: "ありがとう", romaji: ["arigatou", "arigato"], es: "Gracias", en: "Thank you" },
-      { id: "soc_5", cat: "social", level: 1, jp: "はい", romaji: ["hai"], es: "Sí", en: "Yes" },
-      { id: "soc_6", cat: "social", level: 1, jp: "いいえ", romaji: ["iie"], es: "No", en: "No" },
+      { id: "soc_5", cat: "social", level: 1, jp: "すみません", romaji: ["sumimasen"], es: "Disculpe / Perdón", en: "Excuse me / Sorry" },
+      { id: "soc_6", cat: "social", level: 1, jp: "はい", romaji: ["hai"], es: "Sí", en: "Yes" },
+      { id: "soc_7", cat: "social", level: 1, jp: "いいえ", romaji: ["iie"], es: "No", en: "No" },
 
-      { id: "soc_7", cat: "social", level: 2, jp: "すみません", romaji: ["sumimasen"], es: "Disculpa / Perdón", en: "Excuse me / Sorry" },
-      { id: "soc_8", cat: "social", level: 2, jp: "おねがいします", romaji: ["onegaishimasu"], es: "Por favor", en: "Please" },
-      { id: "soc_9", cat: "social", level: 2, jp: "さようなら", romaji: ["sayounara", "sayonara"], es: "Adiós", en: "Goodbye" },
-      { id: "soc_10", cat: "social", level: 2, jp: "おやすみなさい", romaji: ["oyasuminasai"], es: "Buenas noches (al dormir)", en: "Good night" },
-      { id: "soc_11", cat: "social", level: 2, jp: "はじめまして", romaji: ["hajimemashite"], es: "Mucho gusto", en: "Nice to meet you" },
-      { id: "soc_12", cat: "social", level: 2, jp: "げんきですか", romaji: ["genkidesuka"], es: "¿Cómo estás?", en: "How are you?" },
+      { id: "soc_8", cat: "social", level: 2, jp: "おやすみなさい", romaji: ["oyasuminasai"], es: "Buenas noches (al dormir)", en: "Good night" },
+      { id: "soc_9", cat: "social", level: 2, jp: "はじめまして", romaji: ["hajimemashite"], es: "Mucho gusto", en: "Nice to meet you" },
+      { id: "soc_10", cat: "social", level: 2, jp: "よろしくおねがいします", romaji: ["yoroshikuonegaishimasu", "yoroshiku onegaishimasu"], es: "Encantado / Por favor cuida de mí", en: "Pleased to meet you / Please" },
+      { id: "soc_11", cat: "social", level: 2, jp: "おげんきですか", romaji: ["ogenkidesuka", "o genki desu ka"], es: "¿Cómo estás?", en: "How are you?" },
+      { id: "soc_12", cat: "social", level: 2, jp: "げんきです", romaji: ["genkidesu", "genki desu"], es: "Estoy bien", en: "I am fine" },
+      { id: "soc_13", cat: "social", level: 2, jp: "またあした", romaji: ["mataashita", "mata ashita"], es: "Hasta mañana", en: "See you tomorrow" },
 
-      { id: "soc_13", cat: "social", level: 3, jp: "ありがとうございます", romaji: ["arigatougozaimasu", "arigatogozaimasu"], es: "Muchas gracias", en: "Thank you very much" },
-      { id: "soc_14", cat: "social", level: 3, jp: "どういたしまして", romaji: ["douitashimashite", "doitashimashite"], es: "De nada", en: "You're welcome" },
-      { id: "soc_15", cat: "social", level: 3, jp: "ごめんなさい", romaji: ["gomennasai"], es: "Lo siento mucho", en: "I'm very sorry" },
-      { id: "soc_16", cat: "social", level: 3, jp: "だいじょうぶです", romaji: ["daijoubudesu", "daijobudesu"], es: "Estoy bien / No hay problema", en: "I'm okay / No problem" },
+      { id: "soc_14", cat: "social", level: 3, jp: "えきはどこですか", romaji: ["ekihadokodesuka", "ekiwa dokodesuka", "eki wa doko desu ka"], es: "¿Dónde está la estación?", en: "Where is the station?" },
+      { id: "soc_15", cat: "social", level: 3, jp: "これをおねがいします", romaji: ["koreoonegaishimasu", "korewoonegaishimasu", "kore o onegaishimasu"], es: "Este, por favor", en: "This one, please" },
+      { id: "soc_16", cat: "social", level: 3, jp: "おかいけいおねがいします", romaji: ["okaikeionegaishimasu", "okaikei onegaishimasu"], es: "La cuenta, por favor", en: "The check, please" },
       { id: "soc_17", cat: "social", level: 3, jp: "わかりました", romaji: ["wakarimashita"], es: "Entendido", en: "Understood" },
       { id: "soc_18", cat: "social", level: 3, jp: "わかりません", romaji: ["wakarimasen"], es: "No entiendo", en: "I don't understand" },
 
-      { id: "soc_19", cat: "social", level: 4, jp: "えきはどこですか", romaji: ["ekihadokodesuka", "ekiwadokodesuka"], es: "¿Dónde está la estación?", en: "Where is the station?" },
-      { id: "soc_20", cat: "social", level: 4, jp: "トイレはどこですか", romaji: ["toirehadokodesuka", "toirewadokodesuka"], es: "¿Dónde está el baño?", en: "Where is the restroom?" },
-      { id: "soc_21", cat: "social", level: 4, jp: "これをおねがいします", romaji: ["korewoonegaishimasu", "koreoonegaishimasu"], es: "Esto, por favor", en: "This one, please" },
-      { id: "soc_22", cat: "social", level: 4, jp: "おかいけいおねがいします", romaji: ["okaikeionegaishimasu"], es: "La cuenta, por favor", en: "The check, please" },
-      { id: "soc_23", cat: "social", level: 4, jp: "ちょっとまってください", romaji: ["chottomattekudasai"], es: "Espera un momento, por favor", en: "Please wait a moment" },
-      { id: "soc_24", cat: "social", level: 4, jp: "もういちどおねがいします", romaji: ["mouichidoonegaishimasu", "moichidoonegaishimasu"], es: "Otra vez, por favor", en: "One more time, please" },
-
-      { id: "soc_25", cat: "social", level: 5, jp: "わたしはがくせいです", romaji: ["watashihagakuseidesu", "watashiwagakuseidesu"], es: "Soy estudiante", en: "I am a student" },
-      { id: "soc_26", cat: "social", level: 5, jp: "にほんごをべんきょうしています", romaji: ["nihongowobenkyoushiteimasu", "nihongoobenkyoshiteimasu"], es: "Estoy estudiando japonés", en: "I am studying Japanese" },
-      { id: "soc_27", cat: "social", level: 5, jp: "えいごをはなせますか", romaji: ["eigowohanasemasuka", "eigoohanasemasuka"], es: "¿Hablas inglés?", en: "Can you speak English?" },
-      { id: "soc_28", cat: "social", level: 5, jp: "いっしょにいきませんか", romaji: ["isshoniikimasenka"], es: "¿Vamos juntos?", en: "Shall we go together?" },
-      { id: "soc_29", cat: "social", level: 5, jp: "またあしたあいましょう", romaji: ["mataashitaaimashou", "mataashitaaimasho"], es: "Nos vemos mañana", en: "See you tomorrow" },
-      { id: "soc_30", cat: "social", level: 5, jp: "おせわになりました", romaji: ["osewaninarimashita"], es: "Muchas gracias por tu ayuda", en: "Thank you for everything" },
-
-      // MUNDO (Niveles 1-5)
+      // MUNDO (Niveles 1-3)
       { id: "mun_1", cat: "mundo", level: 1, jp: "ねこ", romaji: ["neko"], es: "Gato", en: "Cat" },
       { id: "mun_2", cat: "mundo", level: 1, jp: "いぬ", romaji: ["inu"], es: "Perro", en: "Dog" },
-      { id: "mun_3", cat: "mundo", level: 1, jp: "あめ", romaji: ["ame"], es: "Lluvia", en: "Rain" },
-      { id: "mun_4", cat: "mundo", level: 1, jp: "そら", romaji: ["sora"], es: "Cielo", en: "Sky" },
-      { id: "mun_5", cat: "mundo", level: 1, jp: "うみ", romaji: ["umi"], es: "Mar", en: "Sea" },
+      { id: "mun_3", cat: "mundo", level: 1, jp: "とり", romaji: ["tori"], es: "Pájaro", en: "Bird" },
+      { id: "mun_4", cat: "mundo", level: 1, jp: "さかな", romaji: ["sakana"], es: "Pez / Pescado", en: "Fish" },
+      { id: "mun_5", cat: "mundo", level: 1, jp: "あめ", romaji: ["ame"], es: "Lluvia", en: "Rain" },
       { id: "mun_6", cat: "mundo", level: 1, jp: "やま", romaji: ["yama"], es: "Montaña", en: "Mountain" },
 
-      { id: "mun_7", cat: "mundo", level: 2, jp: "きょう", romaji: ["kyou", "kyo"], es: "Hoy", en: "Today" },
-      { id: "mun_8", cat: "mundo", level: 2, jp: "あした", romaji: ["ashita"], es: "Mañana", en: "Tomorrow" },
-      { id: "mun_9", cat: "mundo", level: 2, jp: "きのう", romaji: ["kinou", "kino"], es: "Ayer", en: "Yesterday" },
-      { id: "mun_10", cat: "mundo", level: 2, jp: "あつい", romaji: ["atsui"], es: "Caluroso / Caliente", en: "Hot" },
-      { id: "mun_11", cat: "mundo", level: 2, jp: "さむい", romaji: ["samui"], es: "Frío (clima)", en: "Cold (weather)" },
-      { id: "mun_12", cat: "mundo", level: 2, jp: "てんき", romaji: ["tenki"], es: "Clima / Tiempo", en: "Weather" },
+      { id: "mun_7", cat: "mundo", level: 2, jp: "きょうはあめです", romaji: ["kyouhaamedesu", "kyowaamedesu", "kyou wa ame desu"], es: "Hoy llueve", en: "Today it is raining" },
+      { id: "mun_8", cat: "mundo", level: 2, jp: "あしたははれです", romaji: ["ashitahaharedesu", "ashitawaharedesu", "ashita wa hare desu"], es: "Mañana estará soleado", en: "Tomorrow will be sunny" },
+      { id: "mun_9", cat: "mundo", level: 2, jp: "いいてんきですね", romaji: ["iitenkidesune", "ii tenki desu ne"], es: "Hace buen tiempo, ¿verdad?", en: "Nice weather, isn't it?" },
+      { id: "mun_10", cat: "mundo", level: 2, jp: "とてもさむいです", romaji: ["totemosamuidesu", "totemo samui desu"], es: "Hace mucho frío", en: "It is very cold" },
+      { id: "mun_11", cat: "mundo", level: 2, jp: "きょうはあついです", romaji: ["kyouhaatsuidesu", "kyowaatsuidesu", "kyou wa atsui desu"], es: "Hoy hace calor", en: "Today is hot" },
 
-      { id: "mun_13", cat: "mundo", level: 3, jp: "えき", romaji: ["eki"], es: "Estación de tren", en: "Train station" },
-      { id: "mun_14", cat: "mundo", level: 3, jp: "がっこう", romaji: ["gakkou", "gakko"], es: "Escuela", en: "School" },
-      { id: "mun_15", cat: "mundo", level: 3, jp: "うち", romaji: ["uchi"], es: "Casa / Hogar", en: "Home / House" },
-      { id: "mun_16", cat: "mundo", level: 3, jp: "みせ", romaji: ["mise"], es: "Tienda", en: "Shop / Store" },
-      { id: "mun_17", cat: "mundo", level: 3, jp: "でんしゃ", romaji: ["densha"], es: "Tren", en: "Train" },
-      { id: "mun_18", cat: "mundo", level: 3, jp: "くうこう", romaji: ["kuukou", "kuko"], es: "Aeropuerto", en: "Airport" },
+      { id: "mun_12", cat: "mundo", level: 3, jp: "でんしゃにのります", romaji: ["denshaninorimasu", "densha ni norimasu"], es: "Subo al tren", en: "I get on the train" },
+      { id: "mun_13", cat: "mundo", level: 3, jp: "にほんにいきたいです", romaji: ["nihonniikitaidesu", "nihon ni ikitai desu"], es: "Quiero ir a Japón", en: "I want to go to Japan" },
+      { id: "mun_14", cat: "mundo", level: 3, jp: "いまなんじですか", romaji: ["imananjidesuka", "ima nanji desu ka"], es: "¿Qué hora es ahora?", en: "What time is it now?" },
 
-      { id: "mun_19", cat: "mundo", level: 4, jp: "きょうはあめです", romaji: ["kyouhaamedesu", "kyowaamedesu"], es: "Hoy llueve", en: "Today it is raining" },
-      { id: "mun_20", cat: "mundo", level: 4, jp: "あしたははれです", romaji: ["ashitahaharedesu", "ashitawaharedesu"], es: "Mañana estará despejado", en: "Tomorrow will be sunny" },
-      { id: "mun_21", cat: "mundo", level: 4, jp: "いまなんじですか", romaji: ["imananjidesuka"], es: "¿Qué hora es ahora?", en: "What time is it now?" },
-      { id: "mun_22", cat: "mundo", level: 4, jp: "いいてんきですね", romaji: ["iitenkidesune"], es: "Hace buen tiempo, ¿verdad?", en: "Nice weather, isn't it?" },
-      { id: "mun_23", cat: "mundo", level: 4, jp: "とてもさむいです", romaji: ["totemosamuidesu"], es: "Hace mucho frío", en: "It is very cold" },
-      { id: "mun_24", cat: "mundo", level: 4, jp: "さくらがきれいです", romaji: ["sakuragakireidesu"], es: "Los cerezos son hermosos", en: "The cherry blossoms are pretty" },
-
-      { id: "mun_25", cat: "mundo", level: 5, jp: "つぎのえきでおります", romaji: ["tsuginoekideorimasu"], es: "Me bajo en la próxima estación", en: "I get off at the next station" },
-      { id: "mun_26", cat: "mundo", level: 5, jp: "とうきょうにすんでいます", romaji: ["toukyounisundeimasu", "tokyonisundeimasu"], es: "Vivo en Tokio", en: "I live in Tokyo" },
-      { id: "mun_27", cat: "mundo", level: 5, jp: "うみまであるきます", romaji: ["umimadearukimasu"], es: "Camino hasta el mar", en: "I walk to the sea" },
-      { id: "mun_28", cat: "mundo", level: 5, jp: "やまのうえにゆきがあります", romaji: ["yamanoueniyukigaarimasu"], es: "Hay nieve en la cima de la montaña", en: "There is snow on top of the mountain" },
-      { id: "mun_29", cat: "mundo", level: 5, jp: "でんしゃがきました", romaji: ["denshagakimashita"], es: "Llegó el tren", en: "The train arrived" },
-      { id: "mun_30", cat: "mundo", level: 5, jp: "ここはしずかです", romaji: ["kokohashizukadesu", "kokowashizukadesu"], es: "Aquí es tranquilo", en: "It is quiet here" },
-
-      // COSAS (Niveles 1-5)
+      // COSAS (Niveles 1-3)
       { id: "cos_1", cat: "cosas", level: 1, jp: "みず", romaji: ["mizu"], es: "Agua", en: "Water" },
-      { id: "cos_2", cat: "cosas", level: 1, jp: "パン", romaji: ["pan"], es: "Pan", en: "Bread" },
-      { id: "cos_3", cat: "cosas", level: 1, jp: "おちゃ", romaji: ["ocha"], es: "Té verde", en: "Green tea" },
-      { id: "cos_4", cat: "cosas", level: 1, jp: "ほん", romaji: ["hon"], es: "Libro", en: "Book" },
-      { id: "cos_5", cat: "cosas", level: 1, jp: "ごはん", romaji: ["gohan"], es: "Arroz cocido / Comida", en: "Cooked rice / Meal" },
-      { id: "cos_6", cat: "cosas", level: 1, jp: "さかな", romaji: ["sakana"], es: "Pescado", en: "Fish" },
+      { id: "cos_2", cat: "cosas", level: 1, jp: "おちゃ", romaji: ["ocha"], es: "Té verde", en: "Green tea" },
+      { id: "cos_3", cat: "cosas", level: 1, jp: "パン", romaji: ["pan"], es: "Pan", en: "Bread" },
+      { id: "cos_4", cat: "cosas", level: 1, jp: "ごはん", romaji: ["gohan"], es: "Arroz / Comida", en: "Rice / Meal" },
+      { id: "cos_5", cat: "cosas", level: 1, jp: "ほん", romaji: ["hon"], es: "Libro", en: "Book" },
+      { id: "cos_6", cat: "cosas", level: 1, jp: "コーヒー", romaji: ["koohii", "kohi"], es: "Café", en: "Coffee" },
 
-      { id: "cos_7", cat: "cosas", level: 2, jp: "コーヒー", romaji: ["koohii", "kohi"], es: "Café", en: "Coffee" },
-      { id: "cos_8", cat: "cosas", level: 2, jp: "りんご", romaji: ["ringo"], es: "Manzana", en: "Apple" },
-      { id: "cos_9", cat: "cosas", level: 2, jp: "たまご", romaji: ["tamago"], es: "Huevo", en: "Egg" },
-      { id: "cos_10", cat: "cosas", level: 2, jp: "にく", romaji: ["niku"], es: "Carne", en: "Meat" },
-      { id: "cos_11", cat: "cosas", level: 2, jp: "おかね", romaji: ["okane"], es: "Dinero", en: "Money" },
-      { id: "cos_12", cat: "cosas", level: 2, jp: "かばん", romaji: ["kaban"], es: "Bolso / Mochila", en: "Bag" },
+      { id: "cos_7", cat: "cosas", level: 2, jp: "おいしいです", romaji: ["oishiidesu", "oishii desu"], es: "Está delicioso", en: "It is delicious" },
+      { id: "cos_8", cat: "cosas", level: 2, jp: "これはいくらですか", romaji: ["korehaikuradesuka", "korewaikuradesuka", "kore wa ikura desu ka"], es: "¿Cuánto cuesta esto?", en: "How much is this?" },
+      { id: "cos_9", cat: "cosas", level: 2, jp: "すしがすきです", romaji: ["sushigasukidesu", "sushi ga suki desu"], es: "Me gusta el sushi", en: "I like sushi" },
+      { id: "cos_10", cat: "cosas", level: 2, jp: "つめたいみず", romaji: ["tsumetaimizu", "tsumetai mizu"], es: "Agua fría", en: "Cold water" },
+      { id: "cos_11", cat: "cosas", level: 2, jp: "あたらしいほん", romaji: ["atarashiihon", "atarashii hon"], es: "Libro nuevo", en: "New book" },
 
-      { id: "cos_13", cat: "cosas", level: 3, jp: "おいしい", romaji: ["oishii"], es: "Delicioso", en: "Delicious" },
-      { id: "cos_14", cat: "cosas", level: 3, jp: "おおきい", romaji: ["ookii", "okii"], es: "Grande", en: "Big" },
-      { id: "cos_15", cat: "cosas", level: 3, jp: "ちいさい", romaji: ["chiisai"], es: "Pequeño", en: "Small" },
-      { id: "cos_16", cat: "cosas", level: 3, jp: "あたらしい", romaji: ["atarashii"], es: "Nuevo", en: "New" },
-      { id: "cos_17", cat: "cosas", level: 3, jp: "たかい", romaji: ["takai"], es: "Caro / Alto", en: "Expensive / Tall" },
-      { id: "cos_18", cat: "cosas", level: 3, jp: "やすい", romaji: ["yasui"], es: "Barato", en: "Cheap" },
+      { id: "cos_12", cat: "cosas", level: 3, jp: "メニューをください", romaji: ["menyuokudasai", "menyu o kudasai"], es: "El menú, por favor", en: "The menu, please" },
+      { id: "cos_13", cat: "cosas", level: 3, jp: "おなかがすきました", romaji: ["onakagasukimashita", "onaka ga sukimashita"], es: "Tengo hambre", en: "I am hungry" },
 
-      { id: "cos_19", cat: "cosas", level: 4, jp: "これはいくらですか", romaji: ["korehaikuradesuka", "korewaikuradesuka"], es: "¿Cuánto cuesta esto?", en: "How much is this?" },
-      { id: "cos_20", cat: "cosas", level: 4, jp: "ラーメンがすきです", romaji: ["raamengasukidesu", "ramengasukidesu"], es: "Me gusta el ramen", en: "I like ramen" },
-      { id: "cos_21", cat: "cosas", level: 4, jp: "つめたいみず", romaji: ["tsumetaimizu"], es: "Agua fría", en: "Cold water" },
-      { id: "cos_22", cat: "cosas", level: 4, jp: "あついコーヒー", romaji: ["atsuikoohii", "atsuikohi"], es: "Café caliente", en: "Hot coffee" },
-      { id: "cos_23", cat: "cosas", level: 4, jp: "おもしろいほん", romaji: ["omoshiroihon"], es: "Libro interesante", en: "Interesting book" },
-      { id: "cos_24", cat: "cosas", level: 4, jp: "おなかがすきました", romaji: ["onakagasukimashita"], es: "Tengo hambre", en: "I am hungry" },
+      // ACCIONES (Niveles 1-3)
+      { id: "acc_1", cat: "acciones", level: 1, jp: "たべます", romaji: ["tabemasu"], es: "Comer", en: "To eat" },
+      { id: "acc_2", cat: "acciones", level: 1, jp: "のみます", romaji: ["nomimasu"], es: "Beber", en: "To drink" },
+      { id: "acc_3", cat: "acciones", level: 1, jp: "いきます", romaji: ["ikimasu"], es: "Ir", en: "To go" },
+      { id: "acc_4", cat: "acciones", level: 1, jp: "みます", romaji: ["mimasu"], es: "Ver / Mirar", en: "To see / watch" },
+      { id: "acc_5", cat: "acciones", level: 1, jp: "よみます", romaji: ["yomimasu"], es: "Leer", en: "To read" },
+      { id: "acc_6", cat: "acciones", level: 1, jp: "ねます", romaji: ["nemasu"], es: "Dormir", en: "To sleep" },
 
-      { id: "cos_25", cat: "cosas", level: 5, jp: "このケーキはとてもおいしいです", romaji: ["konokeekiwatotemooishiidesu", "konokekihatotemooishiidesu"], es: "Este pastel está muy delicioso", en: "This cake is very delicious" },
-      { id: "cos_26", cat: "cosas", level: 5, jp: "あたらしいくつをかいました", romaji: ["atarashiikutsuwokaimashita", "atarashiikutsuokaimashita"], es: "Compré zapatos nuevos", en: "I bought new shoes" },
-      { id: "cos_27", cat: "cosas", level: 5, jp: "テーブルのうえにりんごがあります", romaji: ["teeburunoueniringogaarimasu", "teburunoueniringogaarimasu"], es: "Hay una manzana sobre la mesa", en: "There is an apple on the table" },
-      { id: "cos_28", cat: "cosas", level: 5, jp: "わたしはちゃいろいかばんをもっています", romaji: ["watashihachairoikabanwomotteimasu", "watashiwachairoikabanomotteimasu"], es: "Tengo un bolso marrón", en: "I have a brown bag" },
-      { id: "cos_29", cat: "cosas", level: 5, jp: "みずをもういっぱいください", romaji: ["mizuwomouippaikudasai", "mizuomoippaikudasai"], es: "Dame otro vaso de agua, por favor", en: "Please give me another glass of water" },
-      { id: "cos_30", cat: "cosas", level: 5, jp: "のどがかわきました", romaji: ["nodogakawakimashita"], es: "Tengo sed", en: "I am thirsty" },
+      { id: "acc_7", cat: "acciones", level: 2, jp: "みずをのみます", romaji: ["mizuonomimasu", "mizuwonomimasu", "mizu o nomimasu"], es: "Bebo agua", en: "I drink water" },
+      { id: "acc_8", cat: "acciones", level: 2, jp: "パンをたべます", romaji: ["panotabemasu", "panwotabemasu", "pan o tabemasu"], es: "Como pan", en: "I eat bread" },
+      { id: "acc_9", cat: "acciones", level: 2, jp: "ほんをよみます", romaji: ["honoyomimasu", "honwoyomimasu", "hon o yomimasu"], es: "Leo un libro", en: "I read a book" },
+      { id: "acc_10", cat: "acciones", level: 2, jp: "がっこうにいきます", romaji: ["gakkouniikimasu", "gakko ni ikimasu"], es: "Voy a la escuela", en: "I go to school" },
+      { id: "acc_11", cat: "acciones", level: 2, jp: "うちにかえります", romaji: ["uchinikaerimasu", "uchi ni kaerimasu"], es: "Vuelvo a casa", en: "I return home" },
 
-      // ACCIONES (Niveles 1-5)
-      { id: "acc_1", cat: "acciones", level: 1, jp: "いきます", romaji: ["ikimasu"], es: "Ir / Voy", en: "To go / I go" },
-      { id: "acc_2", cat: "acciones", level: 1, jp: "きます", romaji: ["kimasu"], es: "Venir / Vengo", en: "To come / I come" },
-      { id: "acc_3", cat: "acciones", level: 1, jp: "たべます", romaji: ["tabemasu"], es: "Comer / Como", en: "To eat / I eat" },
-      { id: "acc_4", cat: "acciones", level: 1, jp: "のみます", romaji: ["nomimasu"], es: "Beber / Bebo", en: "To drink / I drink" },
-      { id: "acc_5", cat: "acciones", level: 1, jp: "みます", romaji: ["mimasu"], es: "Mirar / Ver", en: "To watch / To see" },
-      { id: "acc_6", cat: "acciones", level: 1, jp: "ねます", romaji: ["nemasu"], es: "Dormir / Duermo", en: "To sleep / I sleep" },
+      { id: "acc_12", cat: "acciones", level: 3, jp: "いっしょにいきませんか", romaji: ["isshoniikimasenka", "issho ni ikimasen ka"], es: "¿Vamos juntos?", en: "Shall we go together?" },
+      { id: "acc_13", cat: "acciones", level: 3, jp: "にほんごをべんきょうします", romaji: ["nihongoobenkyoushimasu", "nihongowobenkyoushimasu", "nihongo o benkyou shimasu"], es: "Estudio japonés", en: "I study Japanese" },
 
-      { id: "acc_7", cat: "acciones", level: 2, jp: "よみます", romaji: ["yomimasu"], es: "Leer / Leo", en: "To read / I read" },
-      { id: "acc_8", cat: "acciones", level: 2, jp: "かきます", romaji: ["kakimasu"], es: "Escribir / Escribo", en: "To write / I write" },
-      { id: "acc_9", cat: "acciones", level: 2, jp: "ききます", romaji: ["kikimasu"], es: "Escuchar / Oír", en: "To listen / To hear" },
-      { id: "acc_10", cat: "acciones", level: 2, jp: "はなします", romaji: ["hanashimasu"], es: "Hablar / Conversar", en: "To speak / To talk" },
-      { id: "acc_11", cat: "acciones", level: 2, jp: "かいます", romaji: ["kaimasu"], es: "Comprar / Compro", en: "To buy / I buy" },
-      { id: "acc_12", cat: "acciones", level: 2, jp: "かえります", romaji: ["kaerimasu"], es: "Regresar a casa", en: "To return home" },
+      // NÚMEROS (Niveles 1-2)
+      { id: "num_1", cat: "numeros", level: 1, jp: "いち", romaji: ["ichi"], es: "Uno (1)", en: "One (1)" },
+      { id: "num_2", cat: "numeros", level: 1, jp: "に", romaji: ["ni"], es: "Dos (2)", en: "Two (2)" },
+      { id: "num_3", cat: "numeros", level: 1, jp: "さん", romaji: ["san"], es: "Tres (3)", en: "Three (3)" },
+      { id: "num_4", cat: "numeros", level: 1, jp: "よん", romaji: ["yon", "shi"], es: "Cuatro (4)", en: "Four (4)" },
+      { id: "num_5", cat: "numeros", level: 1, jp: "ご", romaji: ["go"], es: "Cinco (5)", en: "Five (5)" },
+      { id: "num_6", cat: "numeros", level: 1, jp: "ろく", romaji: ["roku"], es: "Seis (6)", en: "Six (6)" },
+      { id: "num_7", cat: "numeros", level: 1, jp: "なな", romaji: ["nana", "shichi"], es: "Siete (7)", en: "Seven (7)" },
+      { id: "num_8", cat: "numeros", level: 1, jp: "はち", romaji: ["hachi"], es: "Ocho (8)", en: "Eight (8)" },
+      { id: "num_9", cat: "numeros", level: 1, jp: "きゅう", romaji: ["kyuu", "kyu", "ku"], es: "Nueve (9)", en: "Nine (9)" },
+      { id: "num_10", cat: "numeros", level: 1, jp: "じゅう", romaji: ["juu", "ju"], es: "Diez (10)", en: "Ten (10)" },
 
-      { id: "acc_13", cat: "acciones", level: 3, jp: "みずをのみます", romaji: ["mizuwonomimasu", "mizuonomimasu"], es: "Bebo agua", en: "I drink water" },
-      { id: "acc_14", cat: "acciones", level: 3, jp: "パンをたべます", romaji: ["panwotabemasu", "panotabemasu"], es: "Como pan", en: "I eat bread" },
-      { id: "acc_15", cat: "acciones", level: 3, jp: "ほんをよみます", romaji: ["honwoyomimasu", "honoyomimasu"], es: "Leo un libro", en: "I read a book" },
-      { id: "acc_16", cat: "acciones", level: 3, jp: "えきにいきます", romaji: ["ekiniikimasu"], es: "Voy a la estación", en: "I go to the station" },
-      { id: "acc_17", cat: "acciones", level: 3, jp: "テレビをみます", romaji: ["terebiwomimasu", "terebiomimasu"], es: "Veo la televisión", en: "I watch TV" },
-      { id: "acc_18", cat: "acciones", level: 3, jp: "おんがくをききます", romaji: ["ongakuwokikimasu", "ongakuokikimasu"], es: "Escucho música", en: "I listen to music" },
+      { id: "num_11", cat: "numeros", level: 2, jp: "ひゃく", romaji: ["hyaku"], es: "Cien (100)", en: "One hundred (100)" },
+      { id: "num_12", cat: "numeros", level: 2, jp: "せん", romaji: ["sen"], es: "Mil (1.000)", en: "One thousand (1,000)" },
+      { id: "num_13", cat: "numeros", level: 2, jp: "いちまん", romaji: ["ichiman"], es: "Diez mil (10.000)", en: "Ten thousand (10,000)" },
+      { id: "num_14", cat: "numeros", level: 2, jp: "ひとつ", romaji: ["hitotsu"], es: "Una unidad / cosa", en: "One item" },
+      { id: "num_15", cat: "numeros", level: 2, jp: "ふたつ", romaji: ["futatsu"], es: "Dos unidades / cosas", en: "Two items" },
 
-      { id: "acc_19", cat: "acciones", level: 4, jp: "にほんにいきます", romaji: ["nihonniikimasu"], es: "Voy a Japón", en: "I go to Japan" },
-      { id: "acc_20", cat: "acciones", level: 4, jp: "すしをたべたいです", romaji: ["sushiwotabetaidesu", "sushiotabetaidesu"], es: "Quiero comer sushi", en: "I want to eat sushi" },
-      { id: "acc_21", cat: "acciones", level: 4, jp: "コーヒーをのみません", romaji: ["koohiiwonomimasen", "kohionomimasen"], es: "No bebo café", en: "I don't drink coffee" },
-      { id: "acc_22", cat: "acciones", level: 4, jp: "きのうえいがをみました", romaji: ["kinoueigawomimashita", "kinoeigaomimashita"], es: "Ayer vi una película", en: "Yesterday I watched a movie" },
-      { id: "acc_23", cat: "acciones", level: 4, jp: "ともだちとあそびます", romaji: ["tomodachitoasobimasu"], es: "Paso el rato con un amigo", en: "I hang out with a friend" },
-      { id: "acc_24", cat: "acciones", level: 4, jp: "まいにちはしります", romaji: ["mainichihashirimasu"], es: "Corro todos los días", en: "I run every day" },
+      // HISTORIAS (Niveles 1-2)
+      { id: "his_1", cat: "historias", level: 1, storyTitle: "El gato hambriento", scene: 1, jp: "ちいさいねこがいます", romaji: ["chiisainekogaimasu", "chiisai neko ga imasu"], es: "Hay un gato pequeño", en: "There is a small cat" },
+      { id: "his_2", cat: "historias", level: 1, storyTitle: "El gato hambriento", scene: 2, jp: "ねこはおなかがすきました", romaji: ["nekohaonakagasukimashita", "nekowaonakagasukimashita", "neko wa onaka ga sukimashita"], es: "El gato tiene hambre", en: "The cat is hungry" },
+      { id: "his_3", cat: "historias", level: 1, storyTitle: "El gato hambriento", scene: 3, jp: "さかなをたべます", romaji: ["sakanaotabemasu", "sakanawotabemasu", "sakana o tabemasu"], es: "Come pescado", en: "It eats fish" },
+      { id: "his_4", cat: "historias", level: 1, storyTitle: "El gato hambriento", scene: 4, jp: "うちでねます", romaji: ["uchidenemasu", "uchi de nemasu"], es: "Duerme en casa", en: "It sleeps at home" },
 
-      { id: "acc_25", cat: "acciones", level: 5, jp: "あさごはんをたべてからでかけます", romaji: ["asagohanwotabetekaradekakeimasu", "asagohanotabetekaradekakeimasu", "asagohanwotabetekaradekakemasu", "asagohanotabetekaradekakemasu"], es: "Salgo después de desayunar", en: "I go out after eating breakfast" },
-      { id: "acc_26", cat: "acciones", level: 5, jp: "しゃしんをとってもいいですか", romaji: ["shashinwotottemoiidesuka", "shashinotottemoiidesuka"], es: "¿Puedo tomar una foto?", en: "May I take a photo?" },
-      { id: "acc_27", cat: "acciones", level: 5, jp: "なまえをかいてください", romaji: ["namaewokaitekudasai", "namaeokaitekudasai"], es: "Escribe tu nombre, por favor", en: "Please write your name" },
-      { id: "acc_28", cat: "acciones", level: 5, jp: "でんしゃでおんがくをききます", romaji: ["denshadeongakuwokikimasu", "denshadeongakuokikimasu"], es: "Escucho música en el tren", en: "I listen to music on the train" },
-      { id: "acc_29", cat: "acciones", level: 5, jp: "きょうははやくねます", romaji: ["kyouhahayakunemasu", "kyowahayakunemasu"], es: "Hoy me duermo temprano", en: "Today I go to sleep early" },
-      { id: "acc_30", cat: "acciones", level: 5, jp: "にほんごがすこしわかります", romaji: ["nihongogasukoshiwakarimasu"], es: "Entiendo un poco de japonés", en: "I understand a little Japanese" },
-
-      // NÚMEROS (Niveles 1-5)
-      { id: "num_1", cat: "numeros", level: 1, jp: "いち", romaji: ["ichi"], es: "1 (uno)", en: "1 (one)" },
-      { id: "num_2", cat: "numeros", level: 1, jp: "に", romaji: ["ni"], es: "2 (dos)", en: "2 (two)" },
-      { id: "num_3", cat: "numeros", level: 1, jp: "さん", romaji: ["san"], es: "3 (tres)", en: "3 (three)" },
-      { id: "num_4", cat: "numeros", level: 1, jp: "よん", romaji: ["yon", "shi"], es: "4 (cuatro)", en: "4 (four)" },
-      { id: "num_5", cat: "numeros", level: 1, jp: "ご", romaji: ["go"], es: "5 (cinco)", en: "5 (five)" },
-
-      { id: "num_6", cat: "numeros", level: 2, jp: "ろく", romaji: ["roku"], es: "6 (seis)", en: "6 (six)" },
-      { id: "num_7", cat: "numeros", level: 2, jp: "なな", romaji: ["nana", "shichi"], es: "7 (siete)", en: "7 (seven)" },
-      { id: "num_8", cat: "numeros", level: 2, jp: "はち", romaji: ["hachi"], es: "8 (ocho)", en: "8 (eight)" },
-      { id: "num_9", cat: "numeros", level: 2, jp: "きゅう", romaji: ["kyuu", "kyu", "ku"], es: "9 (nueve)", en: "9 (nine)" },
-      { id: "num_10", cat: "numeros", level: 2, jp: "じゅう", romaji: ["juu", "ju"], es: "10 (diez)", en: "10 (ten)" },
-
-      { id: "num_11", cat: "numeros", level: 3, jp: "じゅういち", romaji: ["juuichi", "juichi"], es: "11 (once)", en: "11 (eleven)" },
-      { id: "num_12", cat: "numeros", level: 3, jp: "じゅうに", romaji: ["juuni", "juni"], es: "12 (doce)", en: "12 (twelve)" },
-      { id: "num_13", cat: "numeros", level: 3, jp: "じゅうご", romaji: ["juugo", "jugo"], es: "15 (quince)", en: "15 (fifteen)" },
-      { id: "num_14", cat: "numeros", level: 3, jp: "にじゅう", romaji: ["nijuu", "niju"], es: "20 (veinte)", en: "20 (twenty)" },
-      { id: "num_15", cat: "numeros", level: 3, jp: "さんじゅう", romaji: ["sanjuu", "sanju"], es: "30 (treinta)", en: "30 (thirty)" },
-
-      { id: "num_16", cat: "numeros", level: 4, jp: "ひゃく", romaji: ["hyaku"], es: "100 (cien)", en: "100 (one hundred)" },
-      { id: "num_17", cat: "numeros", level: 4, jp: "さんびゃく", romaji: ["sanbyaku"], es: "300 (trescientos)", en: "300 (three hundred)" },
-      { id: "num_18", cat: "numeros", level: 4, jp: "ろっぴゃく", romaji: ["roppyaku"], es: "600 (seiscientos)", en: "600 (six hundred)" },
-      { id: "num_19", cat: "numeros", level: 4, jp: "せん", romaji: ["sen"], es: "1.000 (mil)", en: "1,000 (one thousand)" },
-      { id: "num_20", cat: "numeros", level: 4, jp: "いちまん", romaji: ["ichiman"], es: "10.000 (diez mil)", en: "10,000 (ten thousand)" },
-
-      { id: "num_21", cat: "numeros", level: 5, jp: "ひとり", romaji: ["hitori"], es: "1 persona / solo", en: "1 person / alone" },
-      { id: "num_22", cat: "numeros", level: 5, jp: "ふたり", romaji: ["futari"], es: "2 personas", en: "2 people" },
-      { id: "num_23", cat: "numeros", level: 5, jp: "ひとつ", romaji: ["hitotsu"], es: "1 cosa / unidad", en: "1 item" },
-      { id: "num_24", cat: "numeros", level: 5, jp: "ふたつ", romaji: ["futatsu"], es: "2 cosas / unidades", en: "2 items" },
-      { id: "num_25", cat: "numeros", level: 5, jp: "みっつ", romaji: ["mittsu"], es: "3 cosas / unidades", en: "3 items" },
-
-      // HISTORIAS (5 relatos · 20 escenas)
-      { id: "his_1", cat: "historias", level: 1, storyIndex: 1, scene: 1, storyTitleEs: "El gato hambriento", storyTitleEn: "The hungry cat", jp: "ちいさいねこがいます", romaji: ["chiisainekogaimasu"], es: "Hay un gato pequeño.", en: "There is a small cat." },
-      { id: "his_2", cat: "historias", level: 1, storyIndex: 1, scene: 2, storyTitleEs: "El gato hambriento", storyTitleEn: "The hungry cat", jp: "ねこはおなかがすきました", romaji: ["nekohaonakagasukimashita", "nekowaonakagasukimashita"], es: "El gato tiene hambre.", en: "The cat is hungry." },
-      { id: "his_3", cat: "historias", level: 1, storyIndex: 1, scene: 3, storyTitleEs: "El gato hambriento", storyTitleEn: "The hungry cat", jp: "さかなをたべます", romaji: ["sakanawotabemasu", "sakanaotabemasu"], es: "Come pescado.", en: "It eats fish." },
-      { id: "his_4", cat: "historias", level: 1, storyIndex: 1, scene: 4, storyTitleEs: "El gato hambriento", storyTitleEn: "The hungry cat", jp: "いまうちでねます", romaji: ["imauchidenemasu"], es: "Ahora duerme en casa.", en: "Now it sleeps at home." },
-
-      { id: "his_5", cat: "historias", level: 2, storyIndex: 2, scene: 1, storyTitleEs: "En la cafetería", storyTitleEn: "At the café", jp: "あさみせにいきます", romaji: ["asamiseniikimasu"], es: "Por la mañana voy a la tienda.", en: "In the morning I go to the shop." },
-      { id: "his_6", cat: "historias", level: 2, storyIndex: 2, scene: 2, storyTitleEs: "En la cafetería", storyTitleEn: "At the café", jp: "コーヒーとパンをかいます", romaji: ["koohiitopanwokaimasu", "kohitopanokaimasu"], es: "Compro café y pan.", en: "I buy coffee and bread." },
-      { id: "his_7", cat: "historias", level: 2, storyIndex: 2, scene: 3, storyTitleEs: "En la cafetería", storyTitleEn: "At the café", jp: "とてもおいしいです", romaji: ["totemooishiidesu"], es: "Está muy delicioso.", en: "It is very delicious." },
-      { id: "his_8", cat: "historias", level: 2, storyIndex: 2, scene: 4, storyTitleEs: "En la cafetería", storyTitleEn: "At the café", jp: "ほんをよみます", romaji: ["honwoyomimasu", "honoyomimasu"], es: "Leo un libro.", en: "I read a book." },
-
-      { id: "his_9", cat: "historias", level: 3, storyIndex: 3, scene: 1, storyTitleEs: "Viaje en tren", storyTitleEn: "Train trip", jp: "きょうはいいてんきです", romaji: ["kyouhaiitenkidesu", "kyowaiitenkidesu"], es: "Hoy hace buen tiempo.", en: "Today the weather is nice." },
-      { id: "his_10", cat: "historias", level: 3, storyIndex: 3, scene: 2, storyTitleEs: "Viaje en tren", storyTitleEn: "Train trip", jp: "えきまであるきます", romaji: ["ekimadearukimasu"], es: "Camino hasta la estación.", en: "I walk to the station." },
-      { id: "his_11", cat: "historias", level: 3, storyIndex: 3, scene: 3, storyTitleEs: "Viaje en tren", storyTitleEn: "Train trip", jp: "でんしゃでうみにいきます", romaji: ["denshadeuminiikimasu"], es: "Voy al mar en tren.", en: "I go to the sea by train." },
-      { id: "his_12", cat: "historias", level: 3, storyIndex: 3, scene: 4, storyTitleEs: "Viaje en tren", storyTitleEn: "Train trip", jp: "うみはとてもきれいです", romaji: ["umihatotemokireidesu", "umiwatotemokireidesu"], es: "El mar es muy hermoso.", en: "The sea is very beautiful." },
-
-      { id: "his_13", cat: "historias", level: 4, storyIndex: 4, scene: 1, storyTitleEs: "Día de lluvia", storyTitleEn: "Rainy day", jp: "そとはあめです", romaji: ["sotohaamedesu", "sotowaamedesu"], es: "Afuera está lloviendo.", en: "Outside it is raining." },
-      { id: "his_14", cat: "historias", level: 4, storyIndex: 4, scene: 2, storyTitleEs: "Día de lluvia", storyTitleEn: "Rainy day", jp: "うちでおちゃをのみます", romaji: ["uchideochawonomimasu", "uchideochaonomimasu"], es: "Bebo té verde en casa.", en: "I drink green tea at home." },
-      { id: "his_15", cat: "historias", level: 4, storyIndex: 4, scene: 3, storyTitleEs: "Día de lluvia", storyTitleEn: "Rainy day", jp: "おんがくをききます", romaji: ["ongakuwokikimasu", "ongakuokikimasu"], es: "Escucho música.", en: "I listen to music." },
-      { id: "his_16", cat: "historias", level: 4, storyIndex: 4, scene: 4, storyTitleEs: "Día de lluvia", storyTitleEn: "Rainy day", jp: "あしたははれです", romaji: ["ashitahaharedesu", "ashitawaharedesu"], es: "Mañana estará despejado.", en: "Tomorrow will be sunny." },
-
-      { id: "his_17", cat: "historias", level: 5, storyIndex: 5, scene: 1, storyTitleEs: "Cena con amigos", storyTitleEn: "Dinner with friends", jp: "ともだちとえきであいます", romaji: ["tomodachitoekideaimasu"], es: "Me encuentro con un amigo en la estación.", en: "I meet a friend at the station." },
-      { id: "his_18", cat: "historias", level: 5, storyIndex: 5, scene: 2, storyTitleEs: "Cena con amigos", storyTitleEn: "Dinner with friends", jp: "いっしょにラーメンをたべます", romaji: ["isshoniraamenwotabemasu", "isshoniramenotabemasu"], es: "Comemos ramen juntos.", en: "We eat ramen together." },
-      { id: "his_19", cat: "historias", level: 5, storyIndex: 5, scene: 3, storyTitleEs: "Cena con amigos", storyTitleEn: "Dinner with friends", jp: "たくさんのはなしをします", romaji: ["takusannohanashiwoshimasu", "takusannohanashioshimasu"], es: "Conversamos mucho.", en: "We talk a lot." },
-      { id: "his_20", cat: "historias", level: 5, storyIndex: 5, scene: 4, storyTitleEs: "Cena con amigos", storyTitleEn: "Dinner with friends", jp: "たのしいよるでした", romaji: ["tanoshiiyorudeshita"], es: "Fue una noche divertida.", en: "It was a fun night." }
+      { id: "his_5", cat: "historias", level: 2, storyTitle: "Mañana de café", scene: 1, jp: "あさろくじにおきます", romaji: ["asarokujiniokimasu", "asa rokuji ni okimasu"], es: "Me despierto a las 6 de la mañana", en: "I wake up at 6 AM" },
+      { id: "his_6", cat: "historias", level: 2, storyTitle: "Mañana de café", scene: 2, jp: "あついコーヒーをのみます", romaji: ["atsuikoohiionomimasu", "atsui koohii o nomimasu"], es: "Bebo café caliente", en: "I drink hot coffee" },
+      { id: "his_7", cat: "historias", level: 2, storyTitle: "Mañana de café", scene: 3, jp: "しんぶんをよみます", romaji: ["shinbunoyomimasu", "shinbunwoyomimasu", "shinbun o yomimasu"], es: "Leo el periódico", en: "I read the newspaper" },
+      { id: "his_8", cat: "historias", level: 2, storyTitle: "Mañana de café", scene: 4, jp: "えきにあるきます", romaji: ["ekiniarukimasu", "eki ni arukimasu"], es: "Camino hacia la estación", en: "I walk to the station" }
     ];
 
-    PHRASES_DATA.forEach(p => { p._normRomaji = buildPreNormalized(p.romaji); });
+    PHRASES_DATA.forEach(item => {
+      item._pre = buildPreNormalized(item.romaji);
+    });
 
     const PHRASE_CATS = ["social", "mundo", "cosas", "acciones", "numeros", "historias"];
+
     let phraseState = {
       unlockedLevels: { social: 1, mundo: 1, cosas: 1, acciones: 1, numeros: 1, historias: 1 },
       boxes: {},
       goodCount: 0,
       totalCount: 0
     };
-    let activePhraseCategory = "all";
+    let activePhraseCat = "all";
     let currentPhraseCard = null;
-    let phrasePhase = "answering"; // answering | hinted | revealed
-    let phraseSaveTimer = null;
+    let phrasePhase = "question";
+    let phraseEnterCount = 0;
     let phraseAutoNextTimer = null;
 
     function loadPhraseState() {
@@ -1418,7 +1453,10 @@
         if (raw) {
           const parsed = JSON.parse(raw);
           phraseState = {
-            unlockedLevels: { social: 1, mundo: 1, cosas: 1, acciones: 1, numeros: 1, historias: 1, ...(parsed.unlockedLevels || {}) },
+            unlockedLevels: Object.assign(
+              { social: 1, mundo: 1, cosas: 1, acciones: 1, numeros: 1, historias: 1 },
+              parsed.unlockedLevels || {}
+            ),
             boxes: parsed.boxes || {},
             goodCount: parsed.goodCount || 0,
             totalCount: parsed.totalCount || 0
@@ -1428,22 +1466,43 @@
     }
 
     function savePhraseState() {
-      if (phraseSaveTimer) clearTimeout(phraseSaveTimer);
-      phraseSaveTimer = setTimeout(flushPhraseSave, 350);
-    }
-
-    function flushPhraseSave() {
-      try { localStorage.setItem(PHRASES_V3_STORAGE_KEY, JSON.stringify(phraseState)); } catch (e) {}
+      try {
+        localStorage.setItem(PHRASES_V3_STORAGE_KEY, JSON.stringify(phraseState));
+      } catch (e) {}
     }
 
     function getPhraseBox(id) {
       return phraseState.boxes[id] || 0;
     }
 
+    function getActivePhrasePool(catFilter = activePhraseCat) {
+      return PHRASES_DATA.filter(p => {
+        const maxLvl = phraseState.unlockedLevels[p.cat] || 1;
+        if (p.level > maxLvl) return false;
+        if (catFilter !== "all" && p.cat !== catFilter) return false;
+        return true;
+      });
+    }
+
+    function maybeUnlockPhraseLevel(cat) {
+      const curLvl = phraseState.unlockedLevels[cat] || 1;
+      const lvlCards = PHRASES_DATA.filter(p => p.cat === cat && p.level === curLvl);
+      if (!lvlCards.length) return;
+      const mastered = lvlCards.filter(p => getPhraseBox(p.id) >= 2).length;
+      if (mastered / lvlCards.length >= 0.80) {
+        const nextCards = PHRASES_DATA.filter(p => p.cat === cat && p.level === curLvl + 1);
+        if (nextCards.length > 0) {
+          phraseState.unlockedLevels[cat] = curLvl + 1;
+          const catLabel = (UI_I18N[uiLang].cats && UI_I18N[uiLang].cats[cat]) || cat;
+          showUnlockNotification(`${t("unlockedMsg")} ${catLabel} · ${t("levelLabel")} ${curLvl + 1}`);
+        }
+      }
+    }
+
     function selectPhraseCategory(cat) {
-      activePhraseCategory = cat;
+      activePhraseCat = cat;
       document.querySelectorAll("#phrase-categories button").forEach(btn => {
-        const isSel = btn.dataset.cat === cat;
+        const isSel = btn.getAttribute("data-cat") === cat;
         btn.className = isSel
           ? "px-3 py-1 rounded-full text-xs font-medium bg-zinc-900 text-white transition cursor-pointer"
           : "px-3 py-1 rounded-full text-xs font-medium text-zinc-500 hover:text-zinc-800 bg-white border border-zinc-200 transition cursor-pointer";
@@ -1451,114 +1510,164 @@
       pickNextPhraseCard();
     }
 
-    function getActivePhraseDeck(catFilter = activePhraseCategory) {
-      return PHRASES_DATA.filter(p => {
-        if (catFilter !== "all" && p.cat !== catFilter) return false;
-        const maxLv = phraseState.unlockedLevels[p.cat] || 1;
-        return p.level <= maxLv;
-      });
-    }
-
     function updatePhraseHeader() {
-      const deck = getActivePhraseDeck("all");
-      const label = UI_I18N[uiLang].cats[activePhraseCategory] || t("tabPhrases");
-      document.getElementById("script-label").textContent = label;
-      document.getElementById("deck-count").textContent = `${deck.length}/${PHRASES_DATA.length}`;
+      if (activeTab !== "phrases") return;
+      const pool = getActivePhrasePool(activePhraseCat);
+      const totalCat = activePhraseCat === "all"
+        ? PHRASES_DATA.length
+        : PHRASES_DATA.filter(p => p.cat === activePhraseCat).length;
+      const catLabel = (UI_I18N[uiLang].cats && UI_I18N[uiLang].cats[activePhraseCat]) || activePhraseCat;
+
+      document.getElementById("script-label").textContent = catLabel;
+      document.getElementById("deck-count").textContent = `${pool.length}/${totalCat} ${t("activeFem")}`;
       document.getElementById("score-counter").textContent = `${phraseState.goodCount}/${phraseState.totalCount}`;
-      if (currentPhraseCard) updateDots(getPhraseBox(currentPhraseCard.id));
-    }
-
-    function maybeUnlockPhraseLevel(cat) {
-      const curLv = phraseState.unlockedLevels[cat] || 1;
-      const itemsInLevel = PHRASES_DATA.filter(p => p.cat === cat && p.level === curLv);
-      if (!itemsInLevel.length) return;
-      const maxLevelInCat = Math.max(...PHRASES_DATA.filter(p => p.cat === cat).map(p => p.level));
-      if (curLv >= maxLevelInCat) return;
-
-      const mastered = itemsInLevel.filter(p => getPhraseBox(p.id) >= 2).length;
-      if (mastered / itemsInLevel.length >= 0.8) {
-        phraseState.unlockedLevels[cat] = curLv + 1;
-        const catName = UI_I18N[uiLang].cats[cat] || cat;
-        showUnlockPill(`${t("unlockedMsg")} ${catName} · ${t("levelLabel")} ${curLv + 1}`);
-      }
+      updateDots(currentPhraseCard ? getPhraseBox(currentPhraseCard.id) : 0);
     }
 
     function pickNextPhraseCard() {
-      if (phraseAutoNextTimer) {
-        clearTimeout(phraseAutoNextTimer);
-        phraseAutoNextTimer = null;
-      }
-      const deck = getActivePhraseDeck();
-      if (!deck.length) return;
+      clearTimeout(phraseAutoNextTimer);
+      stopJapaneseSpeech();
+      phrasePhase = "question";
+      phraseEnterCount = 0;
 
-      let chosen = null;
-      if (activePhraseCategory === "historias") {
-        // En Historias avanza en orden de escena dentro de la historia activa
-        const maxLv = phraseState.unlockedLevels.historias || 1;
-        const storyItems = PHRASES_DATA.filter(p => p.cat === "historias" && p.level <= maxLv);
-        if (currentPhraseCard && currentPhraseCard.cat === "historias") {
-          const idx = storyItems.findIndex(p => p.id === currentPhraseCard.id);
-          chosen = storyItems[(idx + 1) % storyItems.length];
+      const pool = getActivePhrasePool(activePhraseCat);
+      if (!pool.length) return;
+
+      let chosen = pool[0];
+      if (activePhraseCat === "historias") {
+        // Avanza secuencialmente dentro de la historia activa
+        const unmastered = pool.filter(p => getPhraseBox(p.id) < 2);
+        const candidates = unmastered.length ? unmastered : pool;
+        if (currentPhraseCard) {
+          const idx = candidates.findIndex(p => p.id === currentPhraseCard.id);
+          chosen = candidates[(idx + 1) % candidates.length];
         } else {
-          chosen = storyItems.find(p => getPhraseBox(p.id) < 2) || storyItems[0];
+          chosen = candidates[0];
         }
       } else {
-        const pool = [];
-        deck.forEach(card => {
-          const box = getPhraseBox(card.id);
-          const weight = box === 0 ? 6 : box === 1 ? 3.5 : box === 2 ? 1.4 : 0.6;
-          const repeats = Math.max(1, Math.round(weight * 2));
-          for (let i = 0; i < repeats; i++) pool.push(card);
+        const weights = pool.map(c => {
+          const box = getPhraseBox(c.id);
+          let w = box === 0 ? 6 : (box === 1 ? 3.5 : (box === 2 ? 1.4 : 0.6));
+          if (currentPhraseCard && c.id === currentPhraseCard.id && pool.length > 1) w *= 0.12;
+          return w;
         });
-        chosen = pool[Math.floor(Math.random() * pool.length)];
-        if (deck.length > 1 && currentPhraseCard && chosen.id === currentPhraseCard.id) {
-          const alt = deck.filter(c => c.id !== currentPhraseCard.id);
-          chosen = alt[Math.floor(Math.random() * alt.length)];
+        const totalW = weights.reduce((a, b) => a + b, 0);
+        let r = Math.random() * totalW;
+        for (let i = 0; i < pool.length; i++) {
+          r -= weights[i];
+          if (r <= 0) {
+            chosen = pool[i];
+            break;
+          }
         }
       }
 
       currentPhraseCard = chosen;
-      phrasePhase = "answering";
 
       const badge = document.getElementById("phrase-context-badge");
-      if (chosen.cat === "historias") {
-        const sTitle = uiLang === "en" ? chosen.storyTitleEn : chosen.storyTitleEs;
-        badge.textContent = `${t("storyLabel")} ${chosen.storyIndex}: ${sTitle} · ${t("sceneLabel")} ${chosen.scene}/4`;
-      } else {
-        const cLabel = UI_I18N[uiLang].cats[chosen.cat] || chosen.cat;
-        badge.textContent = `${cLabel} · ${t("levelLabel")} ${chosen.level}`;
-      }
-
       const disp = document.getElementById("phrase-display");
-      disp.textContent = chosen.jp;
-      disp.className = "font-jp font-bold text-3xl sm:text-5xl leading-snug text-[#111827] tracking-tight select-none cursor-pointer transition-colors duration-200 hover:opacity-85";
-
-      document.getElementById("phrase-clue").textContent = "";
-
+      const clue = document.getElementById("phrase-clue");
       const inp = document.getElementById("phrase-input");
-      inp.value = "";
+      const fbMain = document.getElementById("phrase-fb-main");
+      const fbSub = document.getElementById("phrase-fb-sub");
+      const btnNext = document.getElementById("phrase-btn-next");
+
+      const catName = (UI_I18N[uiLang].cats && UI_I18N[uiLang].cats[chosen.cat]) || chosen.cat;
+      badge.textContent = chosen.storyTitle
+        ? `${chosen.storyTitle} · ${t("sceneLabel")} ${chosen.scene}`
+        : `${catName} · ${t("levelLabel")} ${chosen.level}`;
+
+      disp.textContent = chosen.jp;
+      disp.className = "font-jp font-bold text-3xl sm:text-5xl leading-snug text-[#111827] tracking-tight select-none transition-colors duration-200";
+      clue.textContent = "";
+
       inp.disabled = false;
+      inp.value = "";
       inp.className = "w-full text-center text-xl sm:text-2xl font-medium text-[#111827] placeholder:text-zinc-300 py-2 px-2 bg-transparent border-0 border-b-2 border-[#D1D5DB] focus:border-[#111827] focus:outline-none rounded-none transition-colors duration-150";
 
-      const fbMain = document.getElementById("phrase-fb-main");
       fbMain.textContent = "·";
       fbMain.className = "text-base sm:text-lg font-semibold text-transparent select-none";
-      document.getElementById("phrase-fb-sub").textContent = "";
-      document.getElementById("phrase-btn-next").classList.add("hidden");
+      fbSub.textContent = "";
+      fbSub.className = "text-xs text-zinc-500 mt-1";
+      btnNext.classList.add("hidden");
 
       updatePhraseHeader();
-      inp.focus();
+      if (activeTab === "phrases") {
+        setTimeout(() => inp.focus(), 10);
+      }
     }
 
-    function speakCurrentPhrase() {
-      if (currentPhraseCard) speakJapanese(currentPhraseCard.jp, 0.94);
+    function completePhraseSuccess() {
+      if (!currentPhraseCard || phrasePhase === "revealed") return;
+      phrasePhase = "revealed";
+      const id = currentPhraseCard.id;
+      phraseState.boxes[id] = Math.min(3, getPhraseBox(id) + 1);
+      phraseState.goodCount++;
+      phraseState.totalCount++;
+      maybeUnlockPhraseLevel(currentPhraseCard.cat);
+      savePhraseState();
+
+      stopJapaneseSpeech();
+      playDingSound();
+
+      const disp = document.getElementById("phrase-display");
+      const inp = document.getElementById("phrase-input");
+      const fbMain = document.getElementById("phrase-fb-main");
+      const fbSub = document.getElementById("phrase-fb-sub");
+
+      disp.className = "font-jp font-bold text-3xl sm:text-5xl leading-snug text-emerald-600 tracking-tight select-none transition-colors duration-200";
+      inp.classList.remove("border-[#D1D5DB]", "focus:border-[#111827]");
+      inp.classList.add("border-emerald-500", "text-emerald-700");
+
+      fbMain.textContent = uiLang === "en" ? currentPhraseCard.en : currentPhraseCard.es;
+      fbMain.className = "text-base sm:text-lg font-semibold text-emerald-600";
+      fbSub.textContent = currentPhraseCard.romaji[0];
+
+      updatePhraseHeader();
+      updateRoadProgress();
+
+      phraseAutoNextTimer = setTimeout(() => {
+        pickNextPhraseCard();
+      }, 650);
+    }
+
+    function revealPhraseAnswer() {
+      if (!currentPhraseCard || phrasePhase === "revealed") return;
+      phrasePhase = "revealed";
+      const id = currentPhraseCard.id;
+      phraseState.boxes[id] = Math.max(0, getPhraseBox(id) - 1);
+      phraseState.totalCount++;
+      savePhraseState();
+
+      stopJapaneseSpeech();
+      playErrorTunTun();
+
+      const disp = document.getElementById("phrase-display");
+      const inp = document.getElementById("phrase-input");
+      const fbMain = document.getElementById("phrase-fb-main");
+      const fbSub = document.getElementById("phrase-fb-sub");
+      const btnNext = document.getElementById("phrase-btn-next");
+
+      disp.className = "font-jp font-bold text-3xl sm:text-5xl leading-snug text-rose-600 tracking-tight select-none transition-colors duration-200";
+      inp.disabled = true;
+      inp.classList.remove("border-[#D1D5DB]", "focus:border-[#111827]");
+      inp.classList.add("border-rose-400", "text-rose-600", "animate-shake");
+
+      fbMain.textContent = currentPhraseCard.romaji[0];
+      fbMain.className = "text-2xl sm:text-3xl font-bold tracking-tight text-rose-600";
+      fbSub.textContent = uiLang === "en" ? currentPhraseCard.en : currentPhraseCard.es;
+      fbSub.className = "text-sm font-medium text-zinc-600 mt-1";
+      btnNext.classList.remove("hidden");
+
+      updatePhraseHeader();
+      updateRoadProgress();
     }
 
     function handlePhraseLiveInput(e) {
       if (!currentPhraseCard || phrasePhase === "revealed") return;
-      const val = e.target.value.trim();
-      if (!val) return;
-      if (isRomajiMatch(val, currentPhraseCard.romaji, currentPhraseCard._normRomaji)) {
+      const val = e.target.value;
+      if (!val.trim()) return;
+      if (isRomajiMatch(val, currentPhraseCard.romaji, currentPhraseCard._pre)) {
         completePhraseSuccess();
       }
     }
@@ -1570,326 +1679,74 @@
         pickNextPhraseCard();
         return;
       }
-      const val = document.getElementById("phrase-input").value.trim();
-      if (isRomajiMatch(val, currentPhraseCard.romaji, currentPhraseCard._normRomaji)) {
+      const val = document.getElementById("phrase-input").value;
+      if (isRomajiMatch(val, currentPhraseCard.romaji, currentPhraseCard._pre)) {
         completePhraseSuccess();
         return;
       }
-      if (!val && phrasePhase === "answering") {
-        phrasePhase = "hinted";
-        const firstRomaji = currentPhraseCard.romaji[0];
-        const preview = firstRomaji.slice(0, Math.max(2, Math.ceil(firstRomaji.length * 0.35))) + "...";
-        document.getElementById("phrase-clue").textContent = `${preview} (${t("hintPhrasePressAgain")})`;
-        return;
+      phraseEnterCount++;
+      if (phraseEnterCount === 1) {
+        const clue = document.getElementById("phrase-clue");
+        clue.textContent = `${currentPhraseCard.romaji[0].slice(0, 3)}... (${t("hintPhrasePressAgain")})`;
+        const inp = document.getElementById("phrase-input");
+        inp.classList.remove("animate-shake");
+        void inp.offsetWidth;
+        inp.classList.add("animate-shake");
+      } else {
+        revealPhraseAnswer();
       }
-      revealPhraseAnswer();
-    }
-
-    function completePhraseSuccess() {
-      phrasePhase = "revealed";
-      const id = currentPhraseCard.id;
-      phraseState.boxes[id] = Math.min(3, getPhraseBox(id) + 1);
-      phraseState.goodCount++;
-      phraseState.totalCount++;
-      maybeUnlockPhraseLevel(currentPhraseCard.cat);
-      savePhraseState();
-
-      playDingSound();
-
-      const disp = document.getElementById("phrase-display");
-      disp.className = "font-jp font-bold text-3xl sm:text-5xl leading-snug text-emerald-600 tracking-tight select-none cursor-pointer transition-colors duration-200";
-
-      const inp = document.getElementById("phrase-input");
-      inp.disabled = true;
-      inp.className = "w-full text-center text-xl sm:text-2xl font-medium text-emerald-600 py-2 px-2 bg-transparent border-0 border-b-2 border-emerald-400 focus:outline-none rounded-none transition-colors duration-150";
-
-      const fbMain = document.getElementById("phrase-fb-main");
-      fbMain.textContent = currentPhraseCard.romaji[0];
-      fbMain.className = "text-base sm:text-lg font-semibold text-emerald-600";
-
-      document.getElementById("phrase-fb-sub").textContent = uiLang === "en" ? currentPhraseCard.en : currentPhraseCard.es;
-      updatePhraseHeader();
-
-      phraseAutoNextTimer = setTimeout(() => {
-        pickNextPhraseCard();
-      }, 720);
-    }
-
-    function revealPhraseAnswer() {
-      if (!currentPhraseCard || phrasePhase === "revealed") return;
-      phrasePhase = "revealed";
-      const id = currentPhraseCard.id;
-      phraseState.boxes[id] = Math.max(0, getPhraseBox(id) - 1);
-      phraseState.totalCount++;
-      savePhraseState();
-
-      playErrorTunTun();
-
-      const disp = document.getElementById("phrase-display");
-      disp.className = "font-jp font-bold text-3xl sm:text-5xl leading-snug text-rose-600 tracking-tight select-none cursor-pointer transition-colors duration-200 animate-shake";
-
-      const inp = document.getElementById("phrase-input");
-      inp.disabled = true;
-      inp.className = "w-full text-center text-xl sm:text-2xl font-medium text-rose-600 py-2 px-2 bg-transparent border-0 border-b-2 border-rose-400 focus:outline-none rounded-none transition-colors duration-150 animate-shake";
-
-      const fbMain = document.getElementById("phrase-fb-main");
-      fbMain.textContent = currentPhraseCard.romaji[0];
-      fbMain.className = "text-2xl sm:text-3xl font-bold tracking-tight text-rose-600";
-
-      const fbSub = document.getElementById("phrase-fb-sub");
-      fbSub.textContent = uiLang === "en" ? currentPhraseCard.en : currentPhraseCard.es;
-      fbSub.className = "text-sm font-medium text-zinc-600 mt-1";
-
-      const nextBtn = document.getElementById("phrase-btn-next");
-      nextBtn.textContent = t("nextBtn");
-      nextBtn.classList.remove("hidden");
-
-      updatePhraseHeader();
     }
 
     // =========================================================================
-    // 3. DATOS Y MOTOR DE GRAMÁTICA (7 MODOS)
+    // 3. DATOS Y MOTOR DE GRAMÁTICA (7 MODOS + KANJI EN CONTEXTO)
     // =========================================================================
     const GRAMMAR_DATA = [
-      // Nivel 1: Partículas + Orden SOV
-      {
-        id: "g_part_1", mode: "particles", level: 1,
-        es: "Bebo agua en casa", en: "I drink water at home",
-        prefixJp: "うち", suffixJp: "みずを のみます",
-        prefixKanji: "家", suffixKanji: "水を飲みます",
-        answerJp: "で", fullJp: "うちで みずを のみます", fullKanji: "家で水を飲みます",
-        answerRomaji: ["de", "uchidemizuwonomimasu", "uchidemizuonomimasu"],
-        fullRomaji: "uchi de mizu o nomimasu",
-        whyEs: "で (de) marca el lugar donde ocurre una acción.",
-        whyEn: "で (de) marks the location where an action takes place."
-      },
-      {
-        id: "g_part_2", mode: "particles", level: 1,
-        es: "Voy a la escuela", en: "I go to school",
-        prefixJp: "がっこう", suffixJp: "いきます",
-        prefixKanji: "学校", suffixKanji: "行きます",
-        answerJp: "に", fullJp: "がっこうに いきます", fullKanji: "学校に行きます",
-        answerRomaji: ["ni", "gakkouniikimasu", "gakkoniikimasu"],
-        fullRomaji: "gakkou ni ikimasu",
-        whyEs: "に (ni) indica el destino hacia el que te diriges.",
-        whyEn: "に (ni) indicates the destination you are heading to."
-      },
-      {
-        id: "g_part_3", mode: "particles", level: 1,
-        es: "El gato come pescado", en: "The cat eats fish",
-        prefixJp: "ねこが さかな", suffixJp: "たべます",
-        prefixKanji: "猫が魚", suffixKanji: "食べます",
-        answerJp: "を", fullJp: "ねこが さかなを たべます", fullKanji: "猫が魚を食べます",
-        answerRomaji: ["o", "wo", "nekogasakanawotabemasu", "nekogasakanaotabemasu"],
-        fullRomaji: "neko ga sakana o tabemasu",
-        whyEs: "を (o/wo) marca el objeto directo que recibe la acción.",
-        whyEn: "を (o/wo) marks the direct object receiving the action."
-      },
-      {
-        id: "g_part_4", mode: "particles", level: 1,
-        es: "Voy a Tokio con un amigo", en: "I go to Tokyo with a friend",
-        prefixJp: "ともだち", suffixJp: "とうきょうに いきます",
-        prefixKanji: "友達", suffixKanji: "東京に行きます",
-        answerJp: "と", fullJp: "ともだちと とうきょうに いきます", fullKanji: "友達と東京に行きます",
-        answerRomaji: ["to", "tomodachitotoukyouniikimasu", "tomodachitotokyoniikimasu"],
-        fullRomaji: "tomodachi to toukyou ni ikimasu",
-        whyEs: "と (to) significa 'junto con' una persona.",
-        whyEn: "と (to) means 'together with' a person."
-      },
-      {
-        id: "g_sov_1", mode: "sov", level: 1,
-        es: "El perro bebe agua", en: "The dog drinks water",
-        chunks: [
-          { jp: "いぬが", kanji: "犬が", romaji: ["inuga"] },
-          { jp: "みずを", kanji: "水を", romaji: ["mizuw", "mizuwo", "mizuo"] },
-          { jp: "のみます", kanji: "飲みます", romaji: ["nomimasu"] }
-        ],
-        scrambledIndices: [2, 0, 1],
-        fullJp: "いぬが みずを のみます", fullKanji: "犬が水を飲みます",
-        fullRomaji: "inu ga mizu o nomimasu",
-        whyEs: "Sujeto (いぬが) + Objeto (みずを) + Verbo al final (のみます).",
-        whyEn: "Subject (いぬが) + Object (みずを) + Verb at the end (のみます)."
-      },
-      {
-        id: "g_sov_2", mode: "sov", level: 1,
-        es: "Leo un libro en casa", en: "I read a book at home",
-        chunks: [
-          { jp: "うちで", kanji: "家で", romaji: ["uchide"] },
-          { jp: "ほんを", kanji: "本を", romaji: ["honwo", "hono"] },
-          { jp: "よみます", kanji: "読みます", romaji: ["yomimasu"] }
-        ],
-        scrambledIndices: [1, 2, 0],
-        fullJp: "うちで ほんを よみます", fullKanji: "家で本を読みます",
-        fullRomaji: "uchi de hon o yomimasu",
-        whyEs: "Lugar (うちで) + Objeto (ほんを) + Verbo al final (よみます).",
-        whyEn: "Location (うちで) + Object (ほんを) + Verb at the end (よみます)."
-      },
+      // NIVEL 1: Partículas y Orden SOV
+      { id: "gr_p1", mode: "particles", level: 1, promptEs: "Bebo agua en casa", promptEn: "I drink water at home", before: "うち", after: "みずを のみます", kanjiBefore: "家", kanjiAfter: "水を 飲みます", answer: "de", answerAlts: ["de", "uchi de mizu o nomimasu", "uchidemizuonomimasu"], fullJp: "うちで みずを のみます", fullRomaji: "uchi de mizu o nomimasu", whyEs: "で (de) marca el lugar donde ocurre una acción.", whyEn: "で (de) marks the location where an action takes place." },
+      { id: "gr_p2", mode: "particles", level: 1, promptEs: "Voy a la escuela", promptEn: "I go to school", before: "がっこう", after: "いきます", kanjiBefore: "学校", kanjiAfter: "行きます", answer: "ni", answerAlts: ["ni", "he", "e", "gakkou ni ikimasu", "gakkouniikimasu"], fullJp: "がっこうに いきます", fullRomaji: "gakkou ni ikimasu", whyEs: "に (ni) señala el destino hacia el que te mueves.", whyEn: "に (ni) marks the destination you move toward." },
+      { id: "gr_p3", mode: "particles", level: 1, promptEs: "Como pan", promptEn: "I eat bread", before: "パン", after: "たべます", kanjiBefore: "パン", kanjiAfter: "食べます", answer: "o", answerAlts: ["o", "wo", "pan o tabemasu", "panotabemasu"], fullJp: "パンを たべます", fullRomaji: "pan o tabemasu", whyEs: "を (o) marca el objeto directo que recibe la acción.", whyEn: "を (o) marks the direct object receiving the action." },
+      { id: "gr_p4", mode: "particles", level: 1, promptEs: "Hoy hace calor", promptEn: "Today is hot", before: "きょう", after: "あついです", kanjiBefore: "今日", kanjiAfter: "暑いです", answer: "wa", answerAlts: ["wa", "ha", "kyou wa atsui desu", "kyouhaatsuidesu"], fullJp: "きょうは あついです", fullRomaji: "kyou wa atsui desu", whyEs: "は (wa) presenta el tema principal de la oración.", whyEn: "は (wa) introduces the main topic of the sentence." },
+      { id: "gr_p5", mode: "particles", level: 1, promptEs: "Me gusta el sushi", promptEn: "I like sushi", before: "すし", after: "すきです", kanjiBefore: "寿司", kanjiAfter: "好きです", answer: "ga", answerAlts: ["ga", "sushi ga suki desu", "sushigasukidesu"], fullJp: "すしが すきです", fullRomaji: "sushi ga suki desu", whyEs: "が (ga) marca lo que te gusta o disgusta con すきです.", whyEn: "が (ga) marks what you like or dislike with すきです." },
+      { id: "gr_s1", mode: "sov", level: 1, promptEs: "El gato pequeño duerme en casa", promptEn: "The small cat sleeps at home", chunks: [
+        { jp: "ちいさいねこが", kanji: "小さい猫が", romaji: ["chiisainekoga"] },
+        { jp: "うちで", kanji: "家で", romaji: ["uchide"] },
+        { jp: "ねます", kanji: "寝ます", romaji: ["nemasu"] }
+      ], fullJp: "ちいさいねこが うちで ねます", fullRomaji: "chiisai neko ga uchi de nemasu", whyEs: "Orden SOV: Sujeto (ねこが) + Lugar (うちで) + Verbo al final (ねます).", whyEn: "SOV order: Subject (ねこが) + Place (うちで) + Verb at the end (ねます)." },
+      { id: "gr_s2", mode: "sov", level: 1, promptEs: "Leo un libro en la estación", promptEn: "I read a book at the station", chunks: [
+        { jp: "えきで", kanji: "駅で", romaji: ["ekide"] },
+        { jp: "ほんを", kanji: "本を", romaji: ["honwo", "hono"] },
+        { jp: "よみます", kanji: "読みます", romaji: ["yomimasu"] }
+      ], fullJp: "えきで ほんを よみます", fullRomaji: "eki de hon o yomimasu", whyEs: "Lugar (えきで) + Objeto (ほんを) + Verbo al final (よみます).", whyEn: "Place (えきで) + Object (ほんを) + Verb at the end (よみます)." },
 
-      // Nivel 2: Tiempos + Diálogos
-      {
-        id: "g_tense_1", mode: "tense", level: 2,
-        es: "No bebo café", en: "I don't drink coffee",
-        tagEs: "Negativo (-masen)", tagEn: "Negative (-masen)",
-        baseJp: "コーヒーを のみます", baseKanji: "コーヒーを飲みます",
-        fullJp: "コーヒーを のみません", fullKanji: "コーヒーを飲みません",
-        answerRomaji: ["koohiiwonomimasen", "kohionomimasen"],
-        fullRomaji: "koohii o nomimasen",
-        whyEs: "Cambia 〜ます por 〜ません para negar en presente.",
-        whyEn: "Change 〜ます to 〜ません for polite present negative."
-      },
-      {
-        id: "g_tense_2", mode: "tense", level: 2,
-        es: "Fui a la estación", en: "I went to the station",
-        tagEs: "Pasado (-mashita)", tagEn: "Past (-mashita)",
-        baseJp: "えきに いきます", baseKanji: "駅に行きます",
-        fullJp: "えきに いきました", fullKanji: "駅に行きました",
-        answerRomaji: ["ekiniikimashita"],
-        fullRomaji: "eki ni ikimashita",
-        whyEs: "Cambia 〜ます por 〜ました para formar el pasado cortés.",
-        whyEn: "Change 〜ます to 〜ました for polite past tense."
-      },
-      {
-        id: "g_tense_3", mode: "tense", level: 2,
-        es: "Quiero comer sushi", en: "I want to eat sushi",
-        tagEs: "Deseo (-tai desu)", tagEn: "Want (-tai desu)",
-        baseJp: "すしを たべます", baseKanji: "寿司を食べます",
-        fullJp: "すしを たべたいです", fullKanji: "寿司を食べたいです",
-        answerRomaji: ["sushiwotabetaidesu", "sushiotabetaidesu"],
-        fullRomaji: "sushi o tabetaidesu",
-        whyEs: "Raíz del verbo (たべ) + たいです expresa deseo propio.",
-        whyEn: "Verb stem (たべ) + たいです expresses personal desire."
-      },
-      {
-        id: "g_dial_1", mode: "dialogue", level: 2,
-        es: "Responde: Como pan", en: "Reply: I eat bread",
-        tagEs: "Diálogo", tagEn: "Dialogue",
-        baseJp: "なにを たべますか。", baseKanji: "何を食べますか。",
-        fullJp: "パンを たべます", fullKanji: "パンを食べます",
-        answerRomaji: ["panwotabemasu", "panotabemasu"],
-        fullRomaji: "pan o tabemasu",
-        whyEs: "なにを (¿qué?) se responde sustituyendo なに por el objeto + を.",
-        whyEn: "なにを (what?) is answered by replacing なに with object + を."
-      },
-      {
-        id: "g_dial_2", mode: "dialogue", level: 2,
-        es: "Responde: Voy a Japón", en: "Reply: I go to Japan",
-        tagEs: "Diálogo", tagEn: "Dialogue",
-        baseJp: "どこに いきますか。", baseKanji: "どこに行きますか。",
-        fullJp: "にほんに いきます", fullKanji: "日本に行きます",
-        answerRomaji: ["nihonniikimasu"],
-        fullRomaji: "nihon ni ikimasu",
-        whyEs: "どこに (¿a dónde?) se responde con el lugar + に.",
-        whyEn: "どこに (where to?) is answered with place + に."
-      },
+      // NIVEL 2: Tiempos y Diálogos
+      { id: "gr_t1", mode: "tense", level: 2, promptEs: "No bebo café [Negativo]", promptEn: "I don't drink coffee [Negative]", baseJp: "コーヒーを のみます", baseKanji: "コーヒーを 飲みます", tagEs: "Negativo", tagEn: "Negative", romaji: ["koohii o nomimasen", "koohiionomimasen", "nomimasen"], fullJp: "コーヒーを のみません", fullRomaji: "koohii o nomimasen", whyEs: "Cambia 〜ます por 〜ません para negar en presente.", whyEn: "Change 〜ます to 〜ません for polite present negative." },
+      { id: "gr_t2", mode: "tense", level: 2, promptEs: "Comí pescado [Pasado]", promptEn: "I ate fish [Past]", baseJp: "さかなを たべます", baseKanji: "魚を 食べます", tagEs: "Pasado", tagEn: "Past", romaji: ["sakana o tabemashita", "sakanaotabemashita", "sakanawotabemashita", "tabemashita"], fullJp: "さかなを たべました", fullRomaji: "sakana o tabemashita", whyEs: "Cambia 〜ます por 〜ました para el pasado cortés.", whyEn: "Change 〜ます to 〜ました for polite past tense." },
+      { id: "gr_t3", mode: "tense", level: 2, promptEs: "Quiero ir a Japón [Deseo]", promptEn: "I want to go to Japan [Want]", baseJp: "にほんに いきます", baseKanji: "日本に 行きます", tagEs: "Deseo (-tai)", tagEn: "Want (-tai)", romaji: ["nihon ni ikitai desu", "nihonniikitaidesu", "ikitaidesu"], fullJp: "にほんに いきたいです", fullRomaji: "nihon ni ikitai desu", whyEs: "Raíz en -i (いき) + たいです expresa deseo propio.", whyEn: "The -i stem (いき) + たいです expresses personal desire." },
+      { id: "gr_d1", mode: "dialogue", level: 2, promptEs: "Responde: Bebo agua fría", promptEn: "Reply: I drink cold water", baseJp: "Q: なにを のみますか。", baseKanji: "Q: 何を 飲みますか。", tagEs: "Respuesta", tagEn: "Reply", romaji: ["tsumetai mizu o nomimasu", "tsumetaimizuonomimasu", "tsumetaimizuwonomimasu"], fullJp: "つめたい みずを のみます", fullRomaji: "tsumetai mizu o nomimasu", whyEs: "Responde directo con [Adjetivo + Sustantivo + を + Verbo].", whyEn: "Reply directly using [Adjective + Noun + を + Verb]." },
+      { id: "gr_d2", mode: "dialogue", level: 2, promptEs: "Responde: Voy a la estación", promptEn: "Reply: I go to the station", baseJp: "Q: どこに いきますか。", baseKanji: "Q: どこに 行きますか。", tagEs: "Respuesta", tagEn: "Reply", romaji: ["eki ni ikimasu", "ekiniikimasu"], fullJp: "えきに いきます", fullRomaji: "eki ni ikimasu", whyEs: "Reemplaza どこ (dónde) por el destino + に.", whyEn: "Replace どこ (where) with your destination + に." },
 
-      // Nivel 3: Raíces Verbales + Forma -te
-      {
-        id: "g_stem_1", mode: "stems", level: 3,
-        es: "Transforma a forma -te (beber)", en: "Convert to -te form (drink)",
-        tagEs: "Raíz -mimasu → -nde", tagEn: "Stem -mimasu → -nde",
-        baseJp: "のみます", baseKanji: "飲みます",
-        fullJp: "のんで", fullKanji: "飲んで",
-        answerRomaji: ["nonde"],
-        fullRomaji: "nonde",
-        whyEs: "Los verbos terminados en みます / びます / にます pasan a 〜んで.",
-        whyEn: "Verbs ending in みます / びます / にます change to 〜んで."
-      },
-      {
-        id: "g_stem_2", mode: "stems", level: 3,
-        es: "Transforma a forma -te (escribir)", en: "Convert to -te form (write)",
-        tagEs: "Raíz -kimasu → -ite", tagEn: "Stem -kimasu → -ite",
-        baseJp: "かきます", baseKanji: "書きます",
-        fullJp: "かいて", fullKanji: "書いて",
-        answerRomaji: ["kaite"],
-        fullRomaji: "kaite",
-        whyEs: "Los verbos terminados en きます pasan a 〜いて (excepción: いきます → いって).",
-        whyEn: "Verbs ending in きます change to 〜いて (exception: いきます → いって)."
-      },
-      {
-        id: "g_stem_3", mode: "stems", level: 3,
-        es: "Transforma a forma -te (comprar)", en: "Convert to -te form (buy)",
-        tagEs: "Raíz -imasu → -tte", tagEn: "Stem -imasu → -tte",
-        baseJp: "かいます", baseKanji: "買います",
-        fullJp: "かって", fullKanji: "買って",
-        answerRomaji: ["katte"],
-        fullRomaji: "katte",
-        whyEs: "Los verbos terminados en います / ちます / ります pasan a 〜って.",
-        whyEn: "Verbs ending in います / ちます / ります change to 〜って."
-      },
-      {
-        id: "g_te_1", mode: "te_form", level: 3,
-        es: "Por favor, mira", en: "Please look",
-        tagEs: "Petición (〜てください)", tagEn: "Request (〜てください)",
-        baseJp: "みます → ?", baseKanji: "見ます → ?",
-        fullJp: "みてください", fullKanji: "見てください",
-        answerRomaji: ["mitekudasai"],
-        fullRomaji: "mite kudasai",
-        whyEs: "Forma -te (みて) + ください sirve para pedir un favor con cortesía.",
-        whyEn: "-te form (みて) + ください makes a polite request."
-      },
-      {
-        id: "g_te_2", mode: "te_form", level: 3,
-        es: "¿Puedo comer esto?", en: "May I eat this?",
-        tagEs: "Permiso (〜てもいいですか)", tagEn: "Permission (〜てもいいですか)",
-        baseJp: "これを たべます → ?", baseKanji: "これを食べます → ?",
-        fullJp: "これを たべてもいいですか", fullKanji: "これを食べてもいいですか",
-        answerRomaji: ["korewotabetemoiidesuka", "koreotabetemoiidesuka"],
-        fullRomaji: "kore o tabete mo ii desu ka",
-        whyEs: "Forma -te + もいいですか significa '¿está bien si...?' / '¿puedo...?'.",
-        whyEn: "-te form + もいいですか means 'is it okay if...?' / 'may I...?'."
-      },
+      // NIVEL 3: Raíces Verbales y Forma -te
+      { id: "gr_st1", mode: "stems", level: 3, promptEs: "Pasa a forma -te (beber)", promptEn: "Convert to -te form (drink)", baseJp: "のみます → ?", baseKanji: "飲みます → ?", tagEs: "Raíz -te", tagEn: "-te stem", romaji: ["nonde"], fullJp: "のんで", fullRomaji: "nonde", whyEs: "Los verbos en -mimasu cambian a -nde (のみます → のんで).", whyEn: "Verbs ending in -mimasu shift to -nde (のみます → のんで)." },
+      { id: "gr_st2", mode: "stems", level: 3, promptEs: "Pasa a forma -te (escribir)", promptEn: "Convert to -te form (write)", baseJp: "かきます → ?", baseKanji: "書きます → ?", tagEs: "Raíz -te", tagEn: "-te stem", romaji: ["kaite"], fullJp: "かいて", fullRomaji: "kaite", whyEs: "Los verbos en -kimasu cambian a -ite (かきます → かいて).", whyEn: "Verbs ending in -kimasu shift to -ite (かきます → かいて)." },
+      { id: "gr_st3", mode: "stems", level: 3, promptEs: "Pasa a forma -te (comprar)", promptEn: "Convert to -te form (buy)", baseJp: "かいます → ?", baseKanji: "買います → ?", tagEs: "Raíz -te", tagEn: "-te stem", romaji: ["katte"], fullJp: "かって", fullRomaji: "katte", whyEs: "Los verbos en -imasu / -chimasu / -rimasu toman doble t (かって).", whyEn: "Verbs in -imasu / -chimasu / -rimasu take a double t (かって)." },
+      { id: "gr_te1", mode: "te_form", level: 3, promptEs: "Mira, por favor", promptEn: "Please look", baseJp: "みます + ください", baseKanji: "見ます + ください", tagEs: "Petición", tagEn: "Request", romaji: ["mite kudasai", "mitekudasai"], fullJp: "みてください", fullRomaji: "mite kudasai", whyEs: "Forma -te (みて) + ください sirve para pedir un favor amable.", whyEn: "The -te form (みて) + ください makes a polite request." },
+      { id: "gr_te2", mode: "te_form", level: 3, promptEs: "Como pan y bebo café", promptEn: "I eat bread and drink coffee", baseJp: "パンを たべます ＋ コーヒーを のみます", baseKanji: "パンを 食べます ＋ コーヒーを 飲みます", tagEs: "Conectar", tagEn: "Chain", romaji: ["pan o tabete koohii o nomimasu", "panotabetekoohiionomimasu", "panwotabetekoohiionomimasu"], fullJp: "パンを たべて コーヒーを のみます", fullRomaji: "pan o tabete koohii o nomimasu", whyEs: "La forma -te (たべて) une acciones consecutivas en orden.", whyEn: "The -te form (たべて) links sequential actions in order." },
 
-      // Nivel 4: Registro Informal
-      {
-        id: "g_inf_1", mode: "informal", level: 4,
-        es: "Forma diccionario informal (comer)", en: "Casual dictionary form (eat)",
-        tagEs: "Informal · Presente", tagEn: "Casual · Present",
-        baseJp: "たべます", baseKanji: "食べます",
-        fullJp: "たべる", fullKanji: "食べる",
-        answerRomaji: ["taberu"],
-        fullRomaji: "taberu",
-        whyEs: "Los verbos Ichidan cambian 〜ます por 〜る en registro informal.",
-        whyEn: "Ichidan verbs replace 〜ます with 〜る in casual speech."
-      },
-      {
-        id: "g_inf_2", mode: "informal", level: 4,
-        es: "Pasado informal (bebí)", en: "Casual past (drank)",
-        tagEs: "Informal · Pasado", tagEn: "Casual · Past",
-        baseJp: "のみました", baseKanji: "飲みました",
-        fullJp: "のんだ", fullKanji: "飲んだ",
-        answerRomaji: ["nonda"],
-        fullRomaji: "nonda",
-        whyEs: "Igual que la forma -te (のんで), pero cambiando la 'e' final por 'a' (のんだ).",
-        whyEn: "Just like -te form (のんで), changing the final 'e' to 'a' (のんだ)."
-      },
-      {
-        id: "g_inf_3", mode: "informal", level: 4,
-        es: "Negativo informal (no voy)", en: "Casual negative (don't go)",
-        tagEs: "Informal · Negativo", tagEn: "Casual · Negative",
-        baseJp: "いきません", baseKanji: "行きません",
-        fullJp: "いかない", fullKanji: "行かない",
-        answerRomaji: ["ikanai"],
-        fullRomaji: "ikanai",
-        whyEs: "Cambia la vocal 'i' antes de ます por 'a' + ない (いきます → いかない).",
-        whyEn: "Shift the 'i' before ます to 'a' + ない (いきます → いかない)."
-      }
+      // NIVEL 4: Registro Informal
+      { id: "gr_in1", mode: "informal", level: 4, promptEs: "Beber agua (informal / diccionario)", promptEn: "Drink water (casual / dictionary)", baseJp: "みずを のみます", baseKanji: "水を 飲みます", tagEs: "Informal", tagEn: "Casual", romaji: ["mizu o nomu", "mizuonomu", "mizuwo nomu", "nomu"], fullJp: "みずを のむ", fullRomaji: "mizu o nomu", whyEs: "のみます pasa a forma diccionario のむ entre amigos.", whyEn: "のみます becomes dictionary form のむ with friends." },
+      { id: "gr_in2", mode: "informal", level: 4, promptEs: "Comí pan (pasado informal)", promptEn: "I ate bread (casual past)", baseJp: "パンを たべました", baseKanji: "パンを 食べました", tagEs: "Pasado corto", tagEn: "Casual past", romaji: ["pan o tabeta", "panotabeta", "panwotabeta", "tabeta"], fullJp: "パンを たべた", fullRomaji: "pan o tabeta", whyEs: "Verbos Ichidan: quita ます y añade た (たべた).", whyEn: "Ichidan verbs: drop ます and add た (たべた)." },
+      { id: "gr_in3", mode: "informal", level: 4, promptEs: "No voy (negativo informal)", promptEn: "I won't go (casual negative)", baseJp: "いきません", baseKanji: "行きません", tagEs: "Negativo corto", tagEn: "Casual negative", romaji: ["ikanai"], fullJp: "いかない", fullRomaji: "ikanai", whyEs: "いきません pasa a いかない en conversación informal.", whyEn: "いきません shifts to いかない in casual speech." }
     ];
 
-    GRAMMAR_DATA.forEach(g => {
-      if (g.answerRomaji) g._normRomaji = buildPreNormalized(g.answerRomaji);
-      if (g.chunks) {
-        g.chunks.forEach(ch => { ch._normRomaji = buildPreNormalized(ch.romaji); });
-      }
-    });
-
+    const GRAMMAR_MODES = ["particles", "sov", "tense", "dialogue", "stems", "te_form", "informal"];
     let grammarState = { unlockedLevel: 1, boxes: {}, goodCount: 0, totalCount: 0 };
     let activeGrammarMode = "auto";
-    let grammarGuideVisible = true;
     let currentGrammarCard = null;
-    let grammarPhase = "answering"; // answering | hinted | revealed
-    let sovSnappedCount = 0;
-    let grammarSaveTimer = null;
+    let grammarPhase = "question";
+    let grammarEnterCount = 0;
     let grammarAutoNextTimer = null;
+    let sovMatchedCount = 0;
+    let sovOrderPool = [];
 
     function loadGrammarState() {
       try {
@@ -1907,41 +1764,52 @@
     }
 
     function saveGrammarState() {
-      if (grammarSaveTimer) clearTimeout(grammarSaveTimer);
-      grammarSaveTimer = setTimeout(flushGrammarSave, 350);
-    }
-
-    function flushGrammarSave() {
-      try { localStorage.setItem(GRAMMAR_STORAGE_KEY, JSON.stringify(grammarState)); } catch (e) {}
+      try {
+        localStorage.setItem(GRAMMAR_STORAGE_KEY, JSON.stringify(grammarState));
+      } catch (e) {}
     }
 
     function getGrammarBox(id) {
       return grammarState.boxes[id] || 0;
     }
 
+    function maybeUnlockGrammarLevel() {
+      const cur = grammarState.unlockedLevel;
+      if (cur >= 4) return;
+      const lvlCards = GRAMMAR_DATA.filter(g => g.level === cur);
+      if (!lvlCards.length) return;
+      const mastered = lvlCards.filter(g => getGrammarBox(g.id) >= 2).length;
+      if (mastered / lvlCards.length >= 0.80) {
+        grammarState.unlockedLevel = cur + 1;
+        showUnlockNotification(`${t("unlockedMsg")} ${t("tabGrammar")} · ${t("levelLabel")} ${cur + 1}`);
+      }
+    }
+
+    function getActiveGrammarPool() {
+      if (activeGrammarMode === "auto") {
+        return GRAMMAR_DATA.filter(g => g.level <= grammarState.unlockedLevel);
+      }
+      return GRAMMAR_DATA.filter(g => g.mode === activeGrammarMode);
+    }
+
     function selectGrammarMode(mode) {
       activeGrammarMode = mode;
       document.querySelectorAll("#grammar-modes button").forEach(btn => {
-        const isSel = btn.dataset.gmode === mode;
+        const isSel = btn.getAttribute("data-gmode") === mode;
         btn.className = isSel
           ? "px-3 py-1 rounded-full text-xs font-medium bg-zinc-900 text-white transition cursor-pointer"
           : "px-3 py-1 rounded-full text-xs font-medium text-zinc-500 hover:text-zinc-800 bg-white border border-zinc-200 transition cursor-pointer";
       });
-      renderGrammarGuide();
+      const guideEl = document.getElementById("grammar-guide-content");
+      if (guideEl && UI_I18N[uiLang].guides[mode]) {
+        guideEl.innerHTML = UI_I18N[uiLang].guides[mode];
+      }
       pickNextGrammarCard();
     }
 
     function toggleGrammarGuide() {
-      grammarGuideVisible = !grammarGuideVisible;
       const box = document.getElementById("grammar-mini-guide");
-      if (box) box.classList.toggle("hidden", !grammarGuideVisible);
-    }
-
-    function renderGrammarGuide() {
-      const el = document.getElementById("grammar-guide-content");
-      if (!el) return;
-      const guides = UI_I18N[uiLang].guides;
-      el.innerHTML = guides[activeGrammarMode] || guides.auto;
+      if (box) box.classList.toggle("hidden");
     }
 
     function toggleKanjiMode() {
@@ -1952,242 +1820,127 @@
           ? "px-2 py-0.5 rounded-full text-[11px] font-jp font-semibold border border-zinc-900 bg-zinc-900 text-white transition cursor-pointer ml-0.5"
           : "px-2 py-0.5 rounded-full text-[11px] font-jp font-semibold border border-zinc-200 bg-white text-zinc-400 hover:text-zinc-800 transition cursor-pointer ml-0.5";
       }
-      if (currentGrammarCard) renderGrammarSentence(grammarPhase === "revealed");
-    }
-
-    function getActiveGrammarDeck() {
-      if (activeGrammarMode !== "auto") {
-        return GRAMMAR_DATA.filter(g => g.mode === activeGrammarMode);
+      if (activeTab === "grammar" && currentGrammarCard) {
+        renderGrammarCardDisplay(currentGrammarCard);
       }
-      return GRAMMAR_DATA.filter(g => g.level <= grammarState.unlockedLevel);
     }
 
     function updateGrammarHeader() {
-      const deck = getActiveGrammarDeck();
-      const modeName = UI_I18N[uiLang].gmodes[activeGrammarMode] || t("tabGrammar");
+      if (activeTab !== "grammar") return;
+      const pool = getActiveGrammarPool();
+      const modeName = (UI_I18N[uiLang].gmodes && UI_I18N[uiLang].gmodes[activeGrammarMode]) || activeGrammarMode;
       document.getElementById("script-label").textContent = modeName;
-      document.getElementById("deck-count").textContent = `${deck.length}/${GRAMMAR_DATA.length}`;
+      document.getElementById("deck-count").textContent = `${pool.length}/${GRAMMAR_DATA.length} ${t("activeFem")}`;
       document.getElementById("score-counter").textContent = `${grammarState.goodCount}/${grammarState.totalCount}`;
-      if (currentGrammarCard) updateDots(getGrammarBox(currentGrammarCard.id));
+      updateDots(currentGrammarCard ? getGrammarBox(currentGrammarCard.id) : 0);
     }
 
-    function maybeUnlockGrammarLevel() {
-      if (grammarState.unlockedLevel >= 4) return;
-      const curItems = GRAMMAR_DATA.filter(g => g.level === grammarState.unlockedLevel);
-      if (!curItems.length) return;
-      const mastered = curItems.filter(g => getGrammarBox(g.id) >= 2).length;
-      if (mastered / curItems.length >= 0.8) {
-        grammarState.unlockedLevel++;
-        showUnlockPill(`${t("unlockedMsg")} ${t("tabGrammar")} · ${t("levelLabel")} ${grammarState.unlockedLevel}`);
-      }
-    }
-
-    function renderGrammarSentence(solved = false) {
-      if (!currentGrammarCard) return;
-      const g = currentGrammarCard;
+    function renderGrammarCardDisplay(card) {
       const disp = document.getElementById("grammar-sentence-display");
-      const chipsBox = document.getElementById("grammar-sov-chips");
+      const chips = document.getElementById("grammar-sov-chips");
+      chips.classList.add("hidden");
+      chips.innerHTML = "";
 
-      if (g.mode === "particles") {
-        chipsBox.classList.add("hidden");
-        const pre = kanjiMode && g.prefixKanji ? g.prefixKanji : g.prefixJp;
-        const suf = kanjiMode && g.suffixKanji ? g.suffixKanji : g.suffixJp;
-        const pillCls = solved
-          ? "px-2.5 py-0.5 rounded-xl bg-emerald-100 text-emerald-700 text-xl sm:text-2xl"
-          : "px-2.5 py-0.5 rounded-xl bg-zinc-200/80 text-zinc-500 text-xl sm:text-2xl";
-        disp.innerHTML = `${pre} <span class="${pillCls}">${solved ? g.answerJp : "?"}</span> ${suf}`;
-        return;
-      }
-
-      if (g.mode === "sov") {
-        const slots = g.chunks.map((ch, idx) => {
-          const snapped = solved || idx < sovSnappedCount;
-          const label = kanjiMode && ch.kanji ? ch.kanji : ch.jp;
-          return snapped
-            ? `<span class="px-2.5 py-1 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-xl sm:text-2xl">${label}</span>`
-            : `<span class="px-3 py-1 rounded-xl border border-dashed border-zinc-300 text-zinc-300 text-lg sm:text-xl">___</span>`;
+      if (card.mode === "particles") {
+        const b = kanjiMode && card.kanjiBefore ? card.kanjiBefore : card.before;
+        const a = kanjiMode && card.kanjiAfter ? card.kanjiAfter : card.after;
+        disp.innerHTML = `<span>${b}</span> <span id="grammar-blank" class="px-2.5 py-0.5 rounded-xl bg-zinc-200/80 text-zinc-500 text-xl sm:text-2xl">?</span> <span>${a}</span>`;
+      } else if (card.mode === "sov") {
+        const slots = card.chunks.map((c, idx) => {
+          if (idx < sovMatchedCount) {
+            const label = kanjiMode && c.kanji ? c.kanji : c.jp;
+            return `<span class="px-2.5 py-1 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 text-xl sm:text-2xl">${label}</span>`;
+          }
+          return `<span class="px-3 py-1 rounded-xl bg-zinc-100 text-zinc-300 border border-dashed border-zinc-300 text-lg sm:text-xl">___</span>`;
         }).join(" ");
         disp.innerHTML = slots;
 
-        chipsBox.classList.remove("hidden");
-        chipsBox.innerHTML = g.scrambledIndices.map(origIdx => {
-          const ch = g.chunks[origIdx];
-          const used = solved || origIdx < sovSnappedCount;
-          const label = kanjiMode && ch.kanji ? ch.kanji : ch.jp;
-          return `<span class="font-jp px-3 py-1 rounded-xl text-base sm:text-lg font-semibold border transition ${
-            used
-              ? "bg-zinc-100 text-zinc-300 border-zinc-100 line-through"
-              : "bg-white text-zinc-800 border-zinc-200 shadow-xs"
-          }">${label}</span>`;
-        }).join("");
-        return;
-      }
-
-      // tense, dialogue, stems, te_form, informal
-      chipsBox.classList.add("hidden");
-      if (solved) {
-        disp.textContent = kanjiMode && g.fullKanji ? g.fullKanji : g.fullJp;
+        chips.classList.remove("hidden");
+        sovOrderPool.forEach(item => {
+          const isUsed = item.origIdx < sovMatchedCount;
+          const label = kanjiMode && item.kanji ? item.kanji : item.jp;
+          const chip = document.createElement("span");
+          chip.className = isUsed
+            ? "px-3 py-1.5 rounded-xl text-sm sm:text-base font-jp bg-zinc-100 text-zinc-300 line-through"
+            : "px-3 py-1.5 rounded-xl text-sm sm:text-base font-jp font-medium bg-white border border-zinc-200 text-zinc-700 shadow-2xs";
+          chip.textContent = label;
+          chips.appendChild(chip);
+        });
       } else {
-        disp.textContent = kanjiMode && g.baseKanji ? g.baseKanji : g.baseJp;
+        const txt = kanjiMode && card.baseKanji ? card.baseKanji : card.baseJp;
+        const tag = uiLang === "en" ? card.tagEn : card.tagEs;
+        disp.innerHTML = `<span>${txt}</span> <span class="px-2.5 py-0.5 rounded-full bg-zinc-100 text-zinc-500 font-sans text-xs font-semibold">${tag}</span>`;
       }
     }
 
     function pickNextGrammarCard() {
-      if (grammarAutoNextTimer) {
-        clearTimeout(grammarAutoNextTimer);
-        grammarAutoNextTimer = null;
-      }
-      const deck = getActiveGrammarDeck();
-      if (!deck.length) return;
+      clearTimeout(grammarAutoNextTimer);
+      stopJapaneseSpeech();
+      grammarPhase = "question";
+      grammarEnterCount = 0;
+      sovMatchedCount = 0;
 
-      const pool = [];
-      deck.forEach(card => {
-        const box = getGrammarBox(card.id);
-        const weight = box === 0 ? 6 : box === 1 ? 3.5 : box === 2 ? 1.4 : 0.6;
-        const repeats = Math.max(1, Math.round(weight * 2));
-        for (let i = 0; i < repeats; i++) pool.push(card);
+      const pool = getActiveGrammarPool();
+      if (!pool.length) return;
+
+      const weights = pool.map(c => {
+        const box = getGrammarBox(c.id);
+        let w = box === 0 ? 6 : (box === 1 ? 3.5 : (box === 2 ? 1.4 : 0.6));
+        if (currentGrammarCard && c.id === currentGrammarCard.id && pool.length > 1) w *= 0.12;
+        return w;
       });
-      let chosen = pool[Math.floor(Math.random() * pool.length)];
-      if (deck.length > 1 && currentGrammarCard && chosen.id === currentGrammarCard.id) {
-        const alt = deck.filter(c => c.id !== currentGrammarCard.id);
-        chosen = alt[Math.floor(Math.random() * alt.length)];
+      const totalW = weights.reduce((a, b) => a + b, 0);
+      let r = Math.random() * totalW;
+      let chosen = pool[0];
+      for (let i = 0; i < pool.length; i++) {
+        r -= weights[i];
+        if (r <= 0) {
+          chosen = pool[i];
+          break;
+        }
+      }
+      currentGrammarCard = chosen;
+
+      if (chosen.mode === "sov") {
+        sovOrderPool = chosen.chunks.map((c, idx) => ({ ...c, origIdx: idx }));
+        for (let i = sovOrderPool.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [sovOrderPool[i], sovOrderPool[j]] = [sovOrderPool[j], sovOrderPool[i]];
+        }
       }
 
-      currentGrammarCard = chosen;
-      grammarPhase = "answering";
-      sovSnappedCount = 0;
-
-      const modeName = UI_I18N[uiLang].gmodes[chosen.mode] || chosen.mode;
-      const tag = uiLang === "en" ? chosen.tagEn : chosen.tagEs;
-      document.getElementById("grammar-context-badge").textContent = tag
-        ? `${t("levelLabel")} ${chosen.level} · ${tag}`
-        : `${t("levelLabel")} ${chosen.level} · ${modeName}`;
-
-      document.getElementById("grammar-prompt-es").textContent = uiLang === "en" ? chosen.en : chosen.es;
-      document.getElementById("grammar-romaji-hint").textContent = "";
-
-      const disp = document.getElementById("grammar-sentence-display");
-      disp.className = "font-jp font-bold text-2xl sm:text-4xl leading-relaxed text-[#111827] tracking-tight select-none cursor-pointer transition-opacity hover:opacity-80 flex flex-wrap items-center justify-center gap-1.5";
-      renderGrammarSentence(false);
-
+      const badge = document.getElementById("grammar-context-badge");
+      const promptEl = document.getElementById("grammar-prompt-es");
+      const hintEl = document.getElementById("grammar-romaji-hint");
       const inp = document.getElementById("grammar-input");
-      inp.value = "";
+      const fbMain = document.getElementById("grammar-fb-main");
+      const fbSub = document.getElementById("grammar-fb-sub");
+      const btnNext = document.getElementById("grammar-btn-next");
+
+      const modeLabel = (UI_I18N[uiLang].gmodes && UI_I18N[uiLang].gmodes[chosen.mode]) || chosen.mode;
+      badge.textContent = `${t("levelLabel")} ${chosen.level} · ${modeLabel}`;
+      promptEl.textContent = uiLang === "en" ? chosen.promptEn : chosen.promptEs;
+      hintEl.textContent = "";
+
+      renderGrammarCardDisplay(chosen);
+
       inp.disabled = false;
-      inp.placeholder = chosen.mode === "particles"
-        ? t("hintGrammarParticle")
-        : chosen.mode === "sov"
-          ? t("hintGrammarSov")
-          : chosen.mode === "stems"
-            ? t("hintGrammarStem")
-            : t("phrasePlaceholder");
+      inp.value = "";
       inp.className = "w-full text-center text-xl sm:text-2xl font-medium text-[#111827] placeholder:text-zinc-300 py-2 px-2 bg-transparent border-0 border-b-2 border-[#D1D5DB] focus:border-[#111827] focus:outline-none rounded-none transition-colors duration-150";
 
-      const fbMain = document.getElementById("grammar-fb-main");
       fbMain.textContent = "·";
       fbMain.className = "font-jp text-lg sm:text-xl font-bold text-transparent select-none";
-      document.getElementById("grammar-fb-sub").textContent = "";
-      document.getElementById("grammar-btn-next").classList.add("hidden");
+      fbSub.textContent = "";
+      btnNext.classList.add("hidden");
 
       updateGrammarHeader();
-      inp.focus();
-    }
-
-    function speakCurrentGrammar() {
-      if (!currentGrammarCard) return;
-      const text = grammarPhase === "revealed"
-        ? currentGrammarCard.fullJp
-        : (currentGrammarCard.baseJp || currentGrammarCard.fullJp);
-      speakJapanese(text, 0.94);
-    }
-
-    function handleGrammarLiveInput(e) {
-      if (!currentGrammarCard || grammarPhase === "revealed") return;
-      const val = e.target.value.trim();
-      if (!val) return;
-      const g = currentGrammarCard;
-
-      if (g.mode === "sov") {
-        const clean = val.toLowerCase().replace(/[^a-z0-9]/g, "");
-        const norm = phoneticNormalize(clean);
-
-        // Detectar si intenta poner el verbo final primero
-        const verbChunk = g.chunks[g.chunks.length - 1];
-        if (sovSnappedCount === 0 && clean.length >= 4 && isRomajiMatch(clean, verbChunk.romaji, verbChunk._normRomaji)) {
-          document.getElementById("grammar-romaji-hint").textContent = t("verbLastHint");
-          e.target.classList.add("animate-shake");
-          setTimeout(() => e.target.classList.remove("animate-shake"), 300);
-          return;
-        }
-
-        // Verificar bloques acumulados hasta sovSnappedCount
-        const targetChunks = g.chunks.slice(0, sovSnappedCount + 1);
-        const prefixVariants = buildCombinedChunkVariants(targetChunks);
-        for (const v of prefixVariants) {
-          if (clean === v || norm === phoneticNormalize(v)) {
-            sovSnappedCount++;
-            renderGrammarSentence(false);
-            if (sovSnappedCount >= g.chunks.length) {
-              completeGrammarSuccess();
-            }
-            return;
-          }
-        }
-        return;
+      if (activeTab === "grammar") {
+        setTimeout(() => inp.focus(), 10);
       }
-
-      if (isRomajiMatch(val, g.answerRomaji, g._normRomaji)) {
-        completeGrammarSuccess();
-      }
-    }
-
-    function buildCombinedChunkVariants(chunks) {
-      let acc = [""];
-      for (const ch of chunks) {
-        const next = [];
-        for (const prev of acc) {
-          for (const r of ch.romaji) {
-            next.push(prev + r.toLowerCase().replace(/[^a-z0-9]/g, ""));
-          }
-        }
-        acc = next;
-      }
-      return acc;
-    }
-
-    function handleGrammarSubmit(e) {
-      e.preventDefault();
-      if (!currentGrammarCard) return;
-      if (grammarPhase === "revealed") {
-        pickNextGrammarCard();
-        return;
-      }
-      const g = currentGrammarCard;
-      const val = document.getElementById("grammar-input").value.trim();
-
-      if (g.mode === "sov") {
-        const allVariants = buildCombinedChunkVariants(g.chunks);
-        if (isRomajiMatch(val, allVariants)) {
-          sovSnappedCount = g.chunks.length;
-          completeGrammarSuccess();
-          return;
-        }
-      } else if (isRomajiMatch(val, g.answerRomaji, g._normRomaji)) {
-        completeGrammarSuccess();
-        return;
-      }
-
-      if (!val && grammarPhase === "answering") {
-        grammarPhase = "hinted";
-        const hintSrc = g.mode === "particles" ? g.answerRomaji[0] : g.fullRomaji;
-        const preview = hintSrc.slice(0, Math.max(2, Math.ceil(hintSrc.length * 0.3))) + "...";
-        document.getElementById("grammar-romaji-hint").textContent = `${preview} (${t("hintPhrasePressAgain")})`;
-        return;
-      }
-
-      revealGrammarAnswer();
     }
 
     function completeGrammarSuccess() {
+      if (!currentGrammarCard || grammarPhase === "revealed") return;
       grammarPhase = "revealed";
       const id = currentGrammarCard.id;
       grammarState.boxes[id] = Math.min(3, getGrammarBox(id) + 1);
@@ -2196,19 +1949,22 @@
       maybeUnlockGrammarLevel();
       saveGrammarState();
 
+      stopJapaneseSpeech();
       playDingSound();
-      renderGrammarSentence(true);
 
       const inp = document.getElementById("grammar-input");
-      inp.disabled = true;
-      inp.className = "w-full text-center text-xl sm:text-2xl font-medium text-emerald-600 py-2 px-2 bg-transparent border-0 border-b-2 border-emerald-400 focus:outline-none rounded-none transition-colors duration-150";
-
       const fbMain = document.getElementById("grammar-fb-main");
-      fbMain.textContent = currentGrammarCard.fullRomaji;
-      fbMain.className = "text-base sm:text-lg font-semibold text-emerald-600";
+      const fbSub = document.getElementById("grammar-fb-sub");
 
-      document.getElementById("grammar-fb-sub").textContent = uiLang === "en" ? currentGrammarCard.whyEn : currentGrammarCard.whyEs;
+      inp.classList.remove("border-[#D1D5DB]", "focus:border-[#111827]");
+      inp.classList.add("border-emerald-500", "text-emerald-700");
+
+      fbMain.textContent = currentGrammarCard.fullJp;
+      fbMain.className = "font-jp text-lg sm:text-xl font-bold text-emerald-600";
+      fbSub.textContent = uiLang === "en" ? currentGrammarCard.whyEn : currentGrammarCard.whyEs;
+
       updateGrammarHeader();
+      updateRoadProgress();
 
       grammarAutoNextTimer = setTimeout(() => {
         pickNextGrammarCard();
@@ -2223,46 +1979,173 @@
       grammarState.totalCount++;
       saveGrammarState();
 
+      stopJapaneseSpeech();
       playErrorTunTun();
-      renderGrammarSentence(true);
 
       const inp = document.getElementById("grammar-input");
-      inp.disabled = true;
-      inp.className = "w-full text-center text-xl sm:text-2xl font-medium text-rose-600 py-2 px-2 bg-transparent border-0 border-b-2 border-rose-400 focus:outline-none rounded-none transition-colors duration-150 animate-shake";
-
       const fbMain = document.getElementById("grammar-fb-main");
+      const fbSub = document.getElementById("grammar-fb-sub");
+      const btnNext = document.getElementById("grammar-btn-next");
+
+      inp.disabled = true;
+      inp.classList.remove("border-[#D1D5DB]", "focus:border-[#111827]");
+      inp.classList.add("border-rose-400", "text-rose-600", "animate-shake");
+
       fbMain.textContent = `${currentGrammarCard.fullJp} (${currentGrammarCard.fullRomaji})`;
       fbMain.className = "font-jp text-2xl sm:text-3xl font-bold text-rose-600";
-
-      const fbSub = document.getElementById("grammar-fb-sub");
       fbSub.textContent = uiLang === "en" ? currentGrammarCard.whyEn : currentGrammarCard.whyEs;
-      fbSub.className = "text-xs sm:text-sm font-medium text-zinc-600 mt-1.5 leading-relaxed";
-
-      const nextBtn = document.getElementById("grammar-btn-next");
-      nextBtn.textContent = t("nextBtn");
-      nextBtn.classList.remove("hidden");
+      btnNext.classList.remove("hidden");
 
       updateGrammarHeader();
+      updateRoadProgress();
+    }
+
+    function handleGrammarLiveInput(e) {
+      if (!currentGrammarCard || grammarPhase === "revealed") return;
+      const val = e.target.value;
+      if (!val.trim()) return;
+
+      if (currentGrammarCard.mode === "particles") {
+        if (isRomajiMatch(val, currentGrammarCard.answerAlts)) {
+          const blank = document.getElementById("grammar-blank");
+          if (blank) {
+            blank.textContent = currentGrammarCard.answer;
+            blank.className = "px-2.5 py-0.5 rounded-xl bg-emerald-100 text-emerald-700 text-xl sm:text-2xl";
+          }
+          completeGrammarSuccess();
+        }
+      } else if (currentGrammarCard.mode === "sov") {
+        const clean = val.toLowerCase().replace(/[^a-z0-9]/g, "");
+        const norm = phoneticNormalize(clean);
+
+        // Construye las combinaciones válidas hasta el bloque actual
+        const buildPrefixes = (count) => {
+          let acc = [""];
+          for (let i = 0; i < count; i++) {
+            const next = [];
+            for (const base of acc) {
+              for (const r of currentGrammarCard.chunks[i].romaji) {
+                next.push(base + r);
+              }
+            }
+            acc = next;
+          }
+          return acc;
+        };
+
+        // Si empezó directamente por el verbo final en el primer bloque, avisa sin penalizar
+        if (sovMatchedCount === 0) {
+          const lastChunk = currentGrammarCard.chunks[currentGrammarCard.chunks.length - 1];
+          if (lastChunk.romaji.some(r => clean === r || norm === phoneticNormalize(r))) {
+            document.getElementById("grammar-romaji-hint").textContent = t("verbLastHint");
+            const inp = document.getElementById("grammar-input");
+            inp.classList.remove("animate-shake");
+            void inp.offsetWidth;
+            inp.classList.add("animate-shake");
+            return;
+          }
+        }
+
+        const nextTarget = buildPrefixes(sovMatchedCount + 1);
+        if (nextTarget.some(tStr => clean === tStr || norm === phoneticNormalize(tStr))) {
+          sovMatchedCount++;
+          document.getElementById("grammar-romaji-hint").textContent = "";
+          renderGrammarCardDisplay(currentGrammarCard);
+          if (sovMatchedCount >= currentGrammarCard.chunks.length) {
+            completeGrammarSuccess();
+          }
+        }
+      } else {
+        if (isRomajiMatch(val, currentGrammarCard.romaji)) {
+          completeGrammarSuccess();
+        }
+      }
+    }
+
+    function handleGrammarSubmit(e) {
+      e.preventDefault();
+      if (!currentGrammarCard) return;
+      if (grammarPhase === "revealed") {
+        pickNextGrammarCard();
+        return;
+      }
+
+      const val = document.getElementById("grammar-input").value;
+      const candidates = currentGrammarCard.mode === "particles"
+        ? currentGrammarCard.answerAlts
+        : (currentGrammarCard.mode === "sov" ? [currentGrammarCard.fullRomaji] : currentGrammarCard.romaji);
+
+      if (isRomajiMatch(val, candidates)) {
+        if (currentGrammarCard.mode === "sov") {
+          sovMatchedCount = currentGrammarCard.chunks.length;
+          renderGrammarCardDisplay(currentGrammarCard);
+        }
+        completeGrammarSuccess();
+        return;
+      }
+
+      grammarEnterCount++;
+      const hintEl = document.getElementById("grammar-romaji-hint");
+      if (grammarEnterCount === 1) {
+        if (currentGrammarCard.mode === "particles") {
+          hintEl.textContent = t("hintGrammarParticle");
+        } else if (currentGrammarCard.mode === "sov") {
+          hintEl.textContent = `${t("hintGrammarSov")} (${currentGrammarCard.chunks[sovMatchedCount].romaji[0]}...)`;
+        } else {
+          hintEl.textContent = `${currentGrammarCard.fullRomaji.slice(0, 4)}... (${t("hintPhrasePressAgain")})`;
+        }
+      } else {
+        revealGrammarAnswer();
+      }
     }
 
     // =========================================================================
-    // 4. NAVEGACIÓN, PANTALLA DE INICIO, I18N Y MODAL DE PROGRESO
+    // 4. NAVEGACIÓN ENTRE PESTAÑAS, INICIO, IDIOMA Y MODAL DE PROGRESO
     // =========================================================================
+    function updateRoadProgress() {
+      const kanaMastered = KANA_DATA.filter(c => getKanaBox(c.kana) >= 2).length;
+      const kanaPct = Math.round((kanaMastered / KANA_DATA.length) * 100);
+
+      const phraseMastered = PHRASES_DATA.filter(p => getPhraseBox(p.id) >= 2).length;
+      const phrasePct = Math.round((phraseMastered / PHRASES_DATA.length) * 100);
+
+      const grammarMastered = GRAMMAR_DATA.filter(g => getGrammarBox(g.id) >= 2).length;
+      const grammarPct = Math.round((grammarMastered / GRAMMAR_DATA.length) * 100);
+
+      const elK = document.getElementById("road-pct-kana");
+      const elP = document.getElementById("road-pct-phrases");
+      const elG = document.getElementById("road-pct-grammar");
+      if (elK) elK.textContent = `${kanaPct}%`;
+      if (elP) elP.textContent = `${phrasePct}%`;
+      if (elG) elG.textContent = `${grammarPct}%`;
+
+      const cta = document.getElementById("road-cta");
+      if (cta) {
+        if (kanaMastered === 0) cta.textContent = t("ctaStartKana");
+        else if (kanaPct < 80) cta.textContent = t("ctaContKana");
+        else if (phrasePct < 80) cta.textContent = t("ctaContPhrases");
+        else cta.textContent = t("ctaContGrammar");
+      }
+    }
+
     function switchTab(tab) {
       activeTab = tab;
       try { localStorage.setItem(TAB_STORAGE_KEY, tab); } catch (e) {}
+      stopJapaneseSpeech();
 
       const tabs = ["inicio", "kana", "phrases", "grammar"];
-      tabs.forEach(tb => {
-        const btn = document.getElementById(`tab-${tb}`);
-        const view = document.getElementById(`view-${tb}`);
-        const isCurrent = tb === tab;
+      tabs.forEach(name => {
+        const btn = document.getElementById(`tab-${name}`);
+        const view = document.getElementById(`view-${name}`);
+        const isCurrent = name === tab;
         if (btn) {
           btn.className = isCurrent
             ? "pb-1 border-b-2 border-zinc-900 text-zinc-900 transition cursor-pointer"
             : "pb-1 border-b-2 border-transparent text-zinc-400 hover:text-zinc-700 transition cursor-pointer";
         }
-        if (view) view.classList.toggle("hidden", !isCurrent);
+        if (view) {
+          view.classList.toggle("hidden", !isCurrent);
+        }
       });
 
       const isHome = tab === "inicio";
@@ -2271,72 +2154,42 @@
       document.getElementById("status-sep-2").classList.toggle("hidden", isHome);
       document.getElementById("dots-container").classList.toggle("hidden", isHome);
       document.getElementById("kanji-toggle").classList.toggle("hidden", tab !== "grammar");
-
-      // En Kana el progreso ya está integrado abajo
       document.getElementById("app-footer").classList.toggle("hidden", isHome || tab === "kana");
 
       if (tab === "inicio") {
         document.getElementById("script-label").textContent = t("tabInicio");
         document.getElementById("deck-count").textContent = t("homeOverview");
-        updateHomeOverview();
+        updateRoadProgress();
       } else if (tab === "kana") {
         if (!currentKanaCard) pickNextKanaCard();
         else {
           updateKanaHeader();
-          document.getElementById("answer-input").focus();
+          renderInlineKanaChart();
+          setTimeout(() => document.getElementById("answer-input").focus(), 10);
         }
       } else if (tab === "phrases") {
         if (!currentPhraseCard) pickNextPhraseCard();
         else {
           updatePhraseHeader();
-          document.getElementById("phrase-input").focus();
+          setTimeout(() => document.getElementById("phrase-input").focus(), 10);
         }
       } else if (tab === "grammar") {
-        renderGrammarGuide();
+        const guideEl = document.getElementById("grammar-guide-content");
+        if (guideEl) guideEl.innerHTML = UI_I18N[uiLang].guides[activeGrammarMode];
         if (!currentGrammarCard) pickNextGrammarCard();
         else {
           updateGrammarHeader();
-          document.getElementById("grammar-input").focus();
+          setTimeout(() => document.getElementById("grammar-input").focus(), 10);
         }
       }
     }
 
-    function updateHomeOverview() {
-      const kanaMastered = ALL_KANA_LIST.filter(c => getKanaBox(c.kana) >= 2).length;
-      const kanaPct = Math.round((kanaMastered / TOTAL_KANA_COUNT) * 100);
-
-      const phrasesMastered = PHRASES_DATA.filter(p => getPhraseBox(p.id) >= 2).length;
-      const phrasesPct = Math.round((phrasesMastered / PHRASES_DATA.length) * 100);
-
-      const grammarMastered = GRAMMAR_DATA.filter(g => getGrammarBox(g.id) >= 2).length;
-      const grammarPct = Math.round((grammarMastered / GRAMMAR_DATA.length) * 100);
-
-      document.getElementById("road-pct-kana").textContent = `${kanaPct}%`;
-      document.getElementById("road-pct-phrases").textContent = `${phrasesPct}%`;
-      document.getElementById("road-pct-grammar").textContent = `${grammarPct}%`;
-
-      const cta = document.getElementById("road-cta");
-      if (kanaState.totalCount === 0) {
-        cta.textContent = t("ctaStartKana");
-        cta.onclick = () => switchTab("kana");
-      } else if (kanaPct < 80) {
-        cta.textContent = t("ctaContKana");
-        cta.onclick = () => switchTab("kana");
-      } else if (phrasesPct < 80) {
-        cta.textContent = t("ctaContPhrases");
-        cta.onclick = () => switchTab("phrases");
-      } else {
-        cta.textContent = t("ctaContGrammar");
-        cta.onclick = () => switchTab("grammar");
-      }
-    }
-
-    function applyStaticTranslations() {
-      document.getElementById("lang-toggle").textContent = uiLang.toUpperCase();
+    function applyUiLanguage() {
       document.getElementById("tab-inicio").textContent = t("tabInicio");
       document.getElementById("tab-kana").textContent = t("tabKana");
       document.getElementById("tab-phrases").textContent = t("tabPhrases");
       document.getElementById("tab-grammar").textContent = t("tabGrammar");
+      document.getElementById("lang-toggle").textContent = uiLang.toUpperCase();
 
       document.getElementById("road-title-phrases").textContent = t("roadTitlePhrases");
       document.getElementById("road-title-grammar").textContent = t("roadTitleGrammar");
@@ -2346,82 +2199,145 @@
 
       document.getElementById("answer-input").placeholder = t("kanaPlaceholder");
       document.getElementById("phrase-input").placeholder = t("phrasePlaceholder");
+      document.getElementById("grammar-input").placeholder = t("phrasePlaceholder");
+      document.getElementById("btn-next-inline").textContent = t("nextBtn");
+      document.getElementById("phrase-btn-next").textContent = t("nextBtn");
+      document.getElementById("grammar-btn-next").textContent = t("nextBtn");
       document.getElementById("btn-view-progress").textContent = t("viewProgress");
 
-      const M = UI_I18N[uiLang].modal;
-      document.getElementById("inline-leg-1").textContent = M.masteredM;
-      document.getElementById("inline-leg-2").textContent = M.learning;
-      document.getElementById("inline-leg-3").textContent = M.newM;
-      document.getElementById("modal-yoon-title").textContent = M.yoonTitle;
+      document.getElementById("inline-leg-1").textContent = t("modal").masteredM;
+      document.getElementById("inline-leg-2").textContent = t("modal").learning;
+      document.getElementById("inline-leg-3").textContent = t("modal").newM;
+      document.getElementById("modal-yoon-title").textContent = t("modal").yoonTitle;
       document.getElementById("btn-reset-kana-inline").textContent = uiLang === "en" ? "Reset" : "Reiniciar";
 
       document.querySelectorAll("#phrase-categories button").forEach(btn => {
-        const c = btn.dataset.cat;
-        if (UI_I18N[uiLang].cats[c]) btn.textContent = UI_I18N[uiLang].cats[c];
+        const cat = btn.getAttribute("data-cat");
+        if (UI_I18N[uiLang].cats[cat]) btn.textContent = UI_I18N[uiLang].cats[cat];
       });
       document.querySelectorAll("#grammar-modes button").forEach(btn => {
-        const m = btn.dataset.gmode;
-        if (UI_I18N[uiLang].gmodes[m]) btn.textContent = UI_I18N[uiLang].gmodes[m];
+        const gm = btn.getAttribute("data-gmode");
+        if (UI_I18N[uiLang].gmodes[gm]) btn.textContent = UI_I18N[uiLang].gmodes[gm];
       });
 
-      document.getElementById("leg-p-1").textContent = M.masteredF;
-      document.getElementById("leg-p-2").textContent = M.learning;
-      document.getElementById("leg-p-3").textContent = M.newF;
-      document.getElementById("leg-p-tap").textContent = M.tapExpand;
-
-      document.getElementById("leg-g-1").textContent = M.masteredF;
-      document.getElementById("leg-g-2").textContent = M.learning;
-      document.getElementById("leg-g-3").textContent = M.newF;
-      document.getElementById("leg-g-tap").textContent = M.tapExpand;
-
-      document.getElementById("btn-reset").textContent = M.reset;
-      document.getElementById("btn-close-modal").textContent = M.close;
-    }
-
-    function refreshActiveViewTexts() {
+      updateRoadProgress();
+      renderInlineKanaChart();
       if (activeTab === "inicio") {
         document.getElementById("script-label").textContent = t("tabInicio");
         document.getElementById("deck-count").textContent = t("homeOverview");
-        updateHomeOverview();
       } else if (activeTab === "kana") {
         updateKanaHeader();
       } else if (activeTab === "phrases") {
-        pickNextPhraseCard();
+        updatePhraseHeader();
       } else if (activeTab === "grammar") {
-        renderGrammarGuide();
-        pickNextGrammarCard();
+        const guideEl = document.getElementById("grammar-guide-content");
+        if (guideEl) guideEl.innerHTML = UI_I18N[uiLang].guides[activeGrammarMode];
+        updateGrammarHeader();
       }
     }
 
-    function openProgressModal() {
-      const modal = document.getElementById("progress-modal");
-      const M = UI_I18N[uiLang].modal;
-      resetPending = false;
-      document.getElementById("btn-reset").textContent = M.reset;
-      document.getElementById("btn-reset").className = "text-xs text-zinc-400 hover:text-rose-600 transition cursor-pointer";
+    function toggleUiLanguage() {
+      uiLang = uiLang === "es" ? "en" : "es";
+      try { localStorage.setItem(LANG_STORAGE_KEY, uiLang); } catch (e) {}
+      applyUiLanguage();
+    }
 
-      const bodyP = document.getElementById("modal-body-phrases");
-      const bodyG = document.getElementById("modal-body-grammar");
-      bodyP.classList.add("hidden");
-      bodyG.classList.add("hidden");
+    function toggleAudioMode() {
+      audioEnabled = !audioEnabled;
+      document.getElementById("icon-sound-on").classList.toggle("hidden", !audioEnabled);
+      document.getElementById("icon-sound-off").classList.toggle("hidden", audioEnabled);
+    }
+
+    function openProgressModal() {
+      resetPending = false;
+      const m = t("modal");
+      document.getElementById("btn-reset").textContent = m.reset;
+      document.getElementById("btn-close-modal").textContent = m.close;
+
+      const bodyPhrases = document.getElementById("modal-body-phrases");
+      const bodyGrammar = document.getElementById("modal-body-grammar");
+      bodyPhrases.classList.add("hidden");
+      bodyGrammar.classList.add("hidden");
 
       if (activeTab === "phrases") {
-        bodyP.classList.remove("hidden");
-        document.getElementById("modal-title").textContent = M.phrasesTitle;
-        const deck = getActivePhraseDeck("all");
-        const mastered = deck.filter(p => getPhraseBox(p.id) >= 2).length;
-        document.getElementById("modal-summary").textContent = `${deck.length} ${M.ofLabel} ${PHRASES_DATA.length} ${t("activeFem")} · ${mastered} ${t("masteredFem")}`;
-        renderPhrasesProgressModal();
+        document.getElementById("modal-title").textContent = m.phrasesTitle;
+        const activePool = getActivePhrasePool("all");
+        const mastered = PHRASES_DATA.filter(p => getPhraseBox(p.id) >= 2).length;
+        document.getElementById("modal-summary").textContent = `${activePool.length}/${PHRASES_DATA.length} ${t("activeFem")} · ${mastered} ${t("masteredFem")}`;
+
+        document.getElementById("leg-p-1").textContent = m.masteredF;
+        document.getElementById("leg-p-2").textContent = m.learning;
+        document.getElementById("leg-p-3").textContent = m.newF;
+        document.getElementById("leg-p-tap").textContent = m.tapExpand;
+
+        const list = document.getElementById("phrases-progress-list");
+        list.innerHTML = "";
+        PHRASE_CATS.forEach(cat => {
+          const items = PHRASES_DATA.filter(p => p.cat === cat);
+          const catMastered = items.filter(p => getPhraseBox(p.id) >= 2).length;
+          const catLabel = UI_I18N[uiLang].cats[cat] || cat;
+          const det = document.createElement("details");
+          det.className = "rounded-2xl border border-zinc-200/80 bg-zinc-50/50 px-3.5 py-2.5";
+          det.innerHTML = `
+            <summary class="flex items-center justify-between text-xs font-medium text-zinc-800 cursor-pointer select-none">
+              <span>${catLabel}</span>
+              <span class="text-zinc-400 tabular-nums">${catMastered}/${items.length}</span>
+            </summary>
+            <div class="mt-2.5 space-y-1.5 border-t border-zinc-200/60 pt-2">
+              ${items.map(it => {
+                const b = getPhraseBox(it.id);
+                const dot = b >= 2 ? "bg-emerald-500" : (b === 1 ? "bg-amber-400" : "bg-zinc-300");
+                return `<div class="flex items-center justify-between text-xs py-0.5">
+                  <span class="font-jp text-zinc-800">${it.jp}</span>
+                  <span class="flex items-center gap-2 text-zinc-400">${it.romaji[0]} <span class="w-2 h-2 rounded-full ${dot}"></span></span>
+                </div>`;
+              }).join("")}
+            </div>
+          `;
+          list.appendChild(det);
+        });
+        bodyPhrases.classList.remove("hidden");
       } else if (activeTab === "grammar") {
-        bodyG.classList.remove("hidden");
-        document.getElementById("modal-title").textContent = M.grammarTitle;
-        const deck = GRAMMAR_DATA.filter(g => g.level <= grammarState.unlockedLevel);
-        const mastered = deck.filter(g => getGrammarBox(g.id) >= 2).length;
-        document.getElementById("modal-summary").textContent = `${deck.length} ${M.ofLabel} ${GRAMMAR_DATA.length} ${t("activeFem")} · ${mastered} ${t("masteredFem")}`;
-        renderGrammarProgressModal();
+        document.getElementById("modal-title").textContent = m.grammarTitle;
+        const activePool = GRAMMAR_DATA.filter(g => g.level <= grammarState.unlockedLevel);
+        const mastered = GRAMMAR_DATA.filter(g => getGrammarBox(g.id) >= 2).length;
+        document.getElementById("modal-summary").textContent = `${activePool.length}/${GRAMMAR_DATA.length} ${t("activeFem")} · ${mastered} ${t("masteredFem")}`;
+
+        document.getElementById("leg-g-1").textContent = m.masteredF;
+        document.getElementById("leg-g-2").textContent = m.learning;
+        document.getElementById("leg-g-3").textContent = m.newF;
+        document.getElementById("leg-g-tap").textContent = m.tapExpand;
+
+        const list = document.getElementById("grammar-progress-list");
+        list.innerHTML = "";
+        [1, 2, 3, 4].forEach(lvl => {
+          const items = GRAMMAR_DATA.filter(g => g.level === lvl);
+          const lvlMastered = items.filter(g => getGrammarBox(g.id) >= 2).length;
+          const locked = lvl > grammarState.unlockedLevel;
+          const det = document.createElement("details");
+          det.className = "rounded-2xl border border-zinc-200/80 bg-zinc-50/50 px-3.5 py-2.5";
+          det.innerHTML = `
+            <summary class="flex items-center justify-between text-xs font-medium text-zinc-800 cursor-pointer select-none">
+              <span>${t("levelLabel")} ${lvl} ${locked ? `· <span class="text-zinc-400">${m.lockedTag}</span>` : ""}</span>
+              <span class="text-zinc-400 tabular-nums">${lvlMastered}/${items.length}</span>
+            </summary>
+            <div class="mt-2.5 space-y-1.5 border-t border-zinc-200/60 pt-2">
+              ${items.map(it => {
+                const b = getGrammarBox(it.id);
+                const dot = b >= 2 ? "bg-emerald-500" : (b === 1 ? "bg-amber-400" : "bg-zinc-300");
+                return `<div class="flex items-center justify-between text-xs py-0.5 gap-2">
+                  <span class="font-jp text-zinc-800 truncate">${it.fullJp}</span>
+                  <span class="w-2 h-2 rounded-full shrink-0 ${dot}"></span>
+                </div>`;
+              }).join("")}
+            </div>
+          `;
+          list.appendChild(det);
+        });
+        bodyGrammar.classList.remove("hidden");
       }
 
-      modal.classList.remove("hidden");
+      document.getElementById("progress-modal").classList.remove("hidden");
     }
 
     function closeProgressModal() {
@@ -2429,75 +2345,12 @@
       resetPending = false;
     }
 
-    function renderPhrasesProgressModal() {
-      const container = document.getElementById("phrases-progress-list");
-      const M = UI_I18N[uiLang].modal;
-      container.innerHTML = PHRASE_CATS.map(cat => {
-        const items = PHRASES_DATA.filter(p => p.cat === cat);
-        const maxLv = phraseState.unlockedLevels[cat] || 1;
-        const mastered = items.filter(p => getPhraseBox(p.id) >= 2).length;
-        const catName = UI_I18N[uiLang].cats[cat] || cat;
-        const rows = items.map(p => {
-          const unlocked = p.level <= maxLv;
-          const box = getPhraseBox(p.id);
-          const dotCls = !unlocked ? "bg-zinc-200" : box >= 2 ? "bg-emerald-500" : box === 1 ? "bg-amber-400" : "bg-zinc-300";
-          const meaning = uiLang === "en" ? p.en : p.es;
-          return `<div class="flex items-center justify-between gap-2 py-1.5 px-2 rounded-xl ${unlocked ? "text-zinc-700" : "text-zinc-300"}">
-            <div class="flex items-center gap-2 min-w-0">
-              <span class="w-2 h-2 rounded-full shrink-0 ${dotCls}"></span>
-              <span class="font-jp text-xs font-semibold truncate">${p.jp}</span>
-            </div>
-            <span class="text-[11px] truncate">${unlocked ? meaning : M.lockedTag}</span>
-          </div>`;
-        }).join("");
-
-        return `<details class="rounded-2xl border border-zinc-200/80 bg-zinc-50/40 px-3.5 py-2.5">
-          <summary class="flex items-center justify-between text-xs font-semibold text-zinc-800 cursor-pointer select-none">
-            <span>${catName} (${t("levelLabel")} ${maxLv})</span>
-            <span class="text-[11px] font-normal text-zinc-400 tabular-nums">${mastered}/${items.length}</span>
-          </summary>
-          <div class="mt-2 pt-2 border-t border-zinc-100 space-y-1">${rows}</div>
-        </details>`;
-      }).join("");
-    }
-
-    function renderGrammarProgressModal() {
-      const container = document.getElementById("grammar-progress-list");
-      const M = UI_I18N[uiLang].modal;
-      container.innerHTML = [1, 2, 3, 4].map(lv => {
-        const items = GRAMMAR_DATA.filter(g => g.level === lv);
-        const unlocked = lv <= grammarState.unlockedLevel;
-        const mastered = items.filter(g => getGrammarBox(g.id) >= 2).length;
-        const rows = items.map(g => {
-          const box = getGrammarBox(g.id);
-          const dotCls = !unlocked ? "bg-zinc-200" : box >= 2 ? "bg-emerald-500" : box === 1 ? "bg-amber-400" : "bg-zinc-300";
-          const meaning = uiLang === "en" ? g.en : g.es;
-          return `<div class="flex items-center justify-between gap-2 py-1.5 px-2 rounded-xl ${unlocked ? "text-zinc-700" : "text-zinc-300"}">
-            <div class="flex items-center gap-2 min-w-0">
-              <span class="w-2 h-2 rounded-full shrink-0 ${dotCls}"></span>
-              <span class="font-jp text-xs font-semibold truncate">${g.fullJp}</span>
-            </div>
-            <span class="text-[11px] truncate">${unlocked ? meaning : M.lockedTag}</span>
-          </div>`;
-        }).join("");
-
-        return `<details class="rounded-2xl border border-zinc-200/80 bg-zinc-50/40 px-3.5 py-2.5" ${unlocked ? "open" : ""}>
-          <summary class="flex items-center justify-between text-xs font-semibold text-zinc-800 cursor-pointer select-none">
-            <span>${t("levelLabel")} ${lv}</span>
-            <span class="text-[11px] font-normal text-zinc-400 tabular-nums">${mastered}/${items.length}</span>
-          </summary>
-          <div class="mt-2 pt-2 border-t border-zinc-100 space-y-1">${rows}</div>
-        </details>`;
-      }).join("");
-    }
-
     function handleResetClick() {
-      const M = UI_I18N[uiLang].modal;
       const btn = document.getElementById("btn-reset");
       if (!resetPending) {
         resetPending = true;
-        btn.textContent = M.resetConfirm;
-        btn.className = "text-xs font-semibold text-rose-600 transition cursor-pointer";
+        btn.textContent = t("modal").resetConfirm;
+        btn.classList.add("text-rose-600", "font-semibold");
         return;
       }
       resetPending = false;
@@ -2508,42 +2361,36 @@
           goodCount: 0,
           totalCount: 0
         };
-        flushPhraseSave();
-        closeProgressModal();
+        savePhraseState();
+        currentPhraseCard = null;
         pickNextPhraseCard();
       } else if (activeTab === "grammar") {
         grammarState = { unlockedLevel: 1, boxes: {}, goodCount: 0, totalCount: 0 };
-        flushGrammarSave();
-        closeProgressModal();
+        saveGrammarState();
+        currentGrammarCard = null;
         pickNextGrammarCard();
       }
+      updateRoadProgress();
+      closeProgressModal();
     }
 
     // =========================================================================
-    // 5. INICIALIZACIÓN
+    // 5. INICIALIZACIÓN AL CARGAR LA PÁGINA
     // =========================================================================
     window.addEventListener("DOMContentLoaded", () => {
       try {
         const savedLang = localStorage.getItem(LANG_STORAGE_KEY);
         if (savedLang === "en" || savedLang === "es") uiLang = savedLang;
+        const savedTab = localStorage.getItem(TAB_STORAGE_KEY);
+        if (["inicio", "kana", "phrases", "grammar"].includes(savedTab)) activeTab = savedTab;
       } catch (e) {}
 
       loadKanaState();
       loadPhraseState();
       loadGrammarState();
       warmUpJapaneseVoice();
-      applyStaticTranslations();
-      renderInlineKanaChart();
-
-      let initialTab = "inicio";
-      try {
-        const savedTab = localStorage.getItem(TAB_STORAGE_KEY);
-        if (["inicio", "kana", "phrases", "grammar"].includes(savedTab)) {
-          initialTab = savedTab;
-        }
-      } catch (e) {}
-
-      switchTab(initialTab);
+      applyUiLanguage();
+      switchTab(activeTab);
     });
   </script>
 </body>
