@@ -631,15 +631,6 @@
 
     function unlockAudioEngine() {
       getAudioContext();
-      if ("speechSynthesis" in window) {
-        try {
-          if (window.speechSynthesis.paused) window.speechSynthesis.resume();
-          const voices = window.speechSynthesis.getVoices();
-          if (voices.length && !cachedJaVoice) {
-            cachedJaVoice = voices.find(v => v.lang === "ja-JP") || voices.find(v => v.lang && v.lang.startsWith("ja")) || null;
-          }
-        } catch (e) {}
-      }
     }
 
     window.addEventListener("pointerdown", unlockAudioEngine, { passive: true });
@@ -710,26 +701,6 @@
           sub.stop(now + p.start + p.dur + 0.01);
         });
       } catch (e) {}
-    }
-
-    function playKanaFallbackTone(text) {
-      const ctx = getAudioContext();
-      if (!ctx || !text) return;
-      const now = ctx.currentTime;
-      const code = text.codePointAt(0) || 12354;
-      const baseFreq = 260 + (code % 14) * 22;
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = "sine";
-      osc.frequency.setValueAtTime(baseFreq, now);
-      osc.frequency.exponentialRampToValueAtTime(baseFreq * 1.12, now + 0.18);
-      gain.gain.setValueAtTime(0.001, now);
-      gain.gain.exponentialRampToValueAtTime(0.14, now + 0.02);
-      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.24);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(now);
-      osc.stop(now + 0.25);
     }
 
     function warmUpJapaneseVoice() {
@@ -1125,7 +1096,7 @@
     }
 
     function speakCurrentKana() {
-      if (currentKanaCard) speakJapanese(currentKanaCard.kana, 0.92, currentKanaCard.romaji[0]);
+      if (currentKanaCard) speakJapanese(currentKanaCard.kana, 0.92);
     }
 
     function handleKanaLiveInput(e) {
@@ -1193,7 +1164,6 @@
       saveKanaState();
 
       playErrorTunTun();
-      speakJapanese(k, 0.88);
 
       const disp = document.getElementById("kana-display");
       disp.className = "font-jp font-bold text-[124px] sm:text-[140px] leading-none text-rose-600 tracking-tight select-none cursor-pointer transition-colors duration-200 animate-shake";
@@ -1654,7 +1624,6 @@
       savePhraseState();
 
       playErrorTunTun();
-      speakJapanese(currentPhraseCard.jp, 0.9);
 
       const disp = document.getElementById("phrase-display");
       disp.className = "font-jp font-bold text-3xl sm:text-5xl leading-snug text-rose-600 tracking-tight select-none cursor-pointer transition-colors duration-200 animate-shake";
@@ -2121,10 +2090,6 @@
 
       updateGrammarHeader();
       inp.focus();
-
-      if (chosen.mode === "dialogue") {
-        speakJapanese(chosen.baseJp, 0.94);
-      }
     }
 
     function speakCurrentGrammar() {
@@ -2259,7 +2224,6 @@
       saveGrammarState();
 
       playErrorTunTun();
-      speakJapanese(currentGrammarCard.fullJp, 0.9);
       renderGrammarSentence(true);
 
       const inp = document.getElementById("grammar-input");
